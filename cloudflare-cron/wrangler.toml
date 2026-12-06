@@ -1,0 +1,9 @@
+name = "radar-morning-cron"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = [
+  "15 0 * * *", # 北京时间 08:15 准点触发 github-star-radar
+  "30 0 * * *", # 北京时间 08:30 准点触发 global-hot-radar
+]

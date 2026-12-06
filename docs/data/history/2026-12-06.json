@@ -1,0 +1,620 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:43:21.638230+08:00",
+  "site": {
+    "title": "全网热点情报雷达",
+    "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
+  },
+  "meta": {
+    "global_count": 10,
+    "cn_count": 10,
+    "global_engine": "hackernews_fallback",
+    "ai_providers_used": []
+  },
+  "sections": {
+    "global": [
+      {
+        "id": "hn-f5e41ddb9e63",
+        "rank": 1,
+        "section": "global",
+        "topic": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "why_spiking": "Hacker News 热门讨论（102 赞 / 17 条评论）",
+        "momentum": "building",
+        "velocity_score": 102,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hn_score": 102,
+          "hn_comments": 17
+        },
+        "top_comment": "",
+        "evidence_urls": [
+          "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "https://news.ycombinator.com/item?id=50781297"
+        ],
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "origin": "hackernews_fallback",
+        "summary": {
+          "title_zh": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "category": "综合热点",
+          "one_liner": "Hacker News 热门讨论（102 赞 / 17 条评论）",
+          "why_hot": "Hacker News 热门讨论（102 赞 / 17 条评论）",
+          "top_comment_zh": "",
+          "tags": [],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "hn-a7b75afcef81",
+        "rank": 2,
+        "section": "global",
+        "topic": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "why_spiking": "Hacker News 热门讨论（185 赞 / 49 条评论）",
+        "momentum": "new-this-week",
+        "velocity_score": 185,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hn_score": 185,
+          "hn_comments": 49
+        },
+        "top_comment": "",
+        "evidence_urls": [
+          "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "https://news.ycombinator.com/item?id=50780836"
+        ],
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "origin": "hackernews_fallback",
+        "summary": {
+          "title_zh": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "category": "综合热点",
+          "one_liner": "Hacker News 热门讨论（185 赞 / 49 条评论）",
+          "why_hot": "Hacker News 热门讨论（185 赞 / 49 条评论）",
+          "top_comment_zh": "",
+          "tags": [],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "hn-71b33a2aebee",
+        "rank": 3,
+        "section": "global",
+        "topic": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "why_spiking": "Hacker News 热门讨论（1084 赞 / 730 条评论）",
+        "momentum": "new-this-week",
+        "velocity_score": 1084,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hn_score": 1084,
+          "hn_comments": 730
+        },
+        "top_comment": "",
+        "evidence_urls": [
+          "https://www.anthropic.com/news/joint-statement-cryptography",
+          "https://news.ycombinator.com/item?id=50775641"
+        ],
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "origin": "hackernews_fallback",
+        "summary": {
+          "title_zh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "category": "综合热点",
+          "one_liner": "Hacker News 热门讨论（1084 赞 / 730 条评论）",
+          "why_hot": "Hacker News 热门讨论（1084 赞 / 730 条评论）",
+          "top_comment_zh": "",
+          "tags": [],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "hn-a9f9b02a2adc",
+        "rank": 4,
+        "section": "global",
+        "topic": "Minisign 2 Is Here",
+        "why_spiking": "Hacker News 热门讨论（31 赞 / 2 条评论）",
+        "momentum": "building",
+        "velocity_score": 31,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hn_score": 31,
+          "hn_comments": 2
+        },
+        "top_comment": "",
+        "evidence_urls": [
+          "https://00f.net/2026/12/04/minisign2/",
+          "https://news.ycombinator.com/item?id=50781605"
+        ],
+        "url": "https://00f.net/2026/12/04/minisign2/",
+        "origin": "hackernews_fallback",
+        "summary": {
+          "title_zh": "Minisign 2 Is Here",
+          "category": "综合热点",
+          "one_liner": "Hacker News 热门讨论（31 赞 / 2 条评论）",
+          "why_hot": "Hacker News 热门讨论（31 赞 / 2 条评论）",
+          "top_comment_zh": "",
+          "tags": [],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "hn-f6e040f8a8b4",
+        "rank": 5,
+        "section": "global",
+        "topic": "The bitter lesson for agent memory",
+        "why_spiking": "Hacker News 热门讨论（290 赞 / 98 条评论）",
+        "momentum": "new-this-week",
+        "velocity_score": 290,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hn_score": 290,
+          "hn_comments": 98
+        },
+        "top_comment": "",
+        "evidence_urls": [
+          "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "https://news.ycombinator.com/item?id=50779419"
+        ],
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "origin": "hackernews_fallback",
+        "summary": {
+          "title_zh": "The bitter lesson for agent memory",
+          "category": "综合热点",
+          "one_liner": "Hacker News 热门讨论（290 赞 / 98 条评论）",
+          "why_hot": "Hacker News 热门讨论（290 赞 / 98 条评论）",
+          "top_comment_zh": "",
+          "tags": [],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "hn-aa51803d37ff",
+        "rank": 6,
+        "section": "global",
+        "topic": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "why_spiking": "Hacker News 热门讨论（136 赞 / 47 条评论）",
+        "momentum": "building",
+        "velocity_score": 136,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hn_score": 136,
+          "hn_comments": 47
+        },
+        "top_comment": "",
+        "evidence_urls": [
+          "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "https://news.ycombinator.com/item?id=50780204"
+        ],
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "origin": "hackernews_fallback",
+        "summary": {
+          "title_zh": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "category": "综合热点",
+          "one_liner": "Hacker News 热门讨论（136 赞 / 47 条评论）",
+          "why_hot": "Hacker News 热门讨论（136 赞 / 47 条评论）",
+          "top_comment_zh": "",
+          "tags": [],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "hn-beaf497a26c8",
+        "rank": 7,
+        "section": "global",
+        "topic": "Open Music Theory",
+        "why_spiking": "Hacker News 热门讨论（144 赞 / 25 条评论）",
+        "momentum": "building",
+        "velocity_score": 144,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hn_score": 144,
+          "hn_comments": 25
+        },
+        "top_comment": "",
+        "evidence_urls": [
+          "https://viva.pressbooks.pub/openmusictheory/",
+          "https://news.ycombinator.com/item?id=50780145"
+        ],
+        "url": "https://viva.pressbooks.pub/openmusictheory/",
+        "origin": "hackernews_fallback",
+        "summary": {
+          "title_zh": "Open Music Theory",
+          "category": "综合热点",
+          "one_liner": "Hacker News 热门讨论（144 赞 / 25 条评论）",
+          "why_hot": "Hacker News 热门讨论（144 赞 / 25 条评论）",
+          "top_comment_zh": "",
+          "tags": [],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "hn-6d3c71ba4749",
+        "rank": 8,
+        "section": "global",
+        "topic": "I gave Claude a $100 drone and some instructions",
+        "why_spiking": "Hacker News 热门讨论（173 赞 / 54 条评论）",
+        "momentum": "new-this-week",
+        "velocity_score": 173,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hn_score": 173,
+          "hn_comments": 54
+        },
+        "top_comment": "",
+        "evidence_urls": [
+          "https://oleksgorpynich.com/blog/claude-drone",
+          "https://news.ycombinator.com/item?id=50778976"
+        ],
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "origin": "hackernews_fallback",
+        "summary": {
+          "title_zh": "I gave Claude a $100 drone and some instructions",
+          "category": "综合热点",
+          "one_liner": "Hacker News 热门讨论（173 赞 / 54 条评论）",
+          "why_hot": "Hacker News 热门讨论（173 赞 / 54 条评论）",
+          "top_comment_zh": "",
+          "tags": [],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "hn-3384657eb6f8",
+        "rank": 9,
+        "section": "global",
+        "topic": "OpenBridge, a modern standard for industrial UIs",
+        "why_spiking": "Hacker News 热门讨论（289 赞 / 58 条评论）",
+        "momentum": "new-this-week",
+        "velocity_score": 289,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hn_score": 289,
+          "hn_comments": 58
+        },
+        "top_comment": "",
+        "evidence_urls": [
+          "https://www.openbridge.no",
+          "https://news.ycombinator.com/item?id=50778049"
+        ],
+        "url": "https://www.openbridge.no",
+        "origin": "hackernews_fallback",
+        "summary": {
+          "title_zh": "OpenBridge, a modern standard for industrial UIs",
+          "category": "综合热点",
+          "one_liner": "Hacker News 热门讨论（289 赞 / 58 条评论）",
+          "why_hot": "Hacker News 热门讨论（289 赞 / 58 条评论）",
+          "top_comment_zh": "",
+          "tags": [],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "hn-42f5845440a6",
+        "rank": 10,
+        "section": "global",
+        "topic": "Two-Photon Mesoscope",
+        "why_spiking": "Hacker News 热门讨论（53 赞 / 7 条评论）",
+        "momentum": "building",
+        "velocity_score": 53,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hn_score": 53,
+          "hn_comments": 7
+        },
+        "top_comment": "",
+        "evidence_urls": [
+          "https://github.com/benkrasnow/Two_photon_mesoscope",
+          "https://news.ycombinator.com/item?id=50727227"
+        ],
+        "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+        "origin": "hackernews_fallback",
+        "summary": {
+          "title_zh": "Two-Photon Mesoscope",
+          "category": "综合热点",
+          "one_liner": "Hacker News 热门讨论（53 赞 / 7 条评论）",
+          "why_hot": "Hacker News 热门讨论（53 赞 / 7 条评论）",
+          "top_comment_zh": "",
+          "tags": [],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      }
+    ],
+    "cn": [
+      {
+        "id": "baidu-3aca9e0a799e",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "北京下雪",
+        "description": "12月6日，北京城区降雪，短时内遍地银装。",
+        "heat_label": "热度 780万",
+        "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 1,
+        "summary": {
+          "title_zh": "北京下雪",
+          "category": "社会民生",
+          "one_liner": "12月6日，北京城区降雪，短时内遍地银装。",
+          "why_hot": "12月6日，北京城区降雪，短时内遍地银装。",
+          "top_comment_zh": "",
+          "tags": [
+            "百度热搜"
+          ],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "juejin-1d92f493e51d",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "一线大厂的Git规范",
+        "description": "作者: 苏三说技术（569 阅读）",
+        "heat_label": "热度值 414",
+        "url": "https://juejin.cn/post/7715284568966037554",
+        "rank": 2,
+        "summary": {
+          "title_zh": "一线大厂的Git规范",
+          "category": "AI与科技",
+          "one_liner": "作者: 苏三说技术（569 阅读）",
+          "why_hot": "作者: 苏三说技术（569 阅读）",
+          "top_comment_zh": "",
+          "tags": [
+            "掘金"
+          ],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "baidu-41f3135b9ddd",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "永兴银楼流拍 据称由5万两白银打造",
+        "description": "近日，位于湖南郴州永兴县的地标建筑“永兴银楼”第二次登上阿里法拍平台，起拍价2619.01万元，截至6日10时拍卖结束，因无人出价再次流拍。据悉，银楼建筑是由5万两白银构成，银价的价格取价时间节点为2025年1月23日。",
+        "heat_label": "热度 771万",
+        "url": "https://www.baidu.com/s?wd=%E6%B0%B8%E5%85%B4%E9%93%B6%E6%A5%BC%E6%B5%81%E6%8B%8D+%E6%8D%AE%E7%A7%B0%E7%94%B15%E4%B8%87%E4%B8%A4%E7%99%BD%E9%93%B6%E6%89%93%E9%80%A0&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 3,
+        "summary": {
+          "title_zh": "永兴银楼流拍 据称由5万两白银打造",
+          "category": "社会民生",
+          "one_liner": "近日，位于湖南郴州永兴县的地标建筑“永兴银楼”第二次登上阿里法拍平台，起拍价2619.01万元，截至6日10时拍卖结束，因无人出价再次流拍。据悉，银楼建筑是由5",
+          "why_hot": "近日，位于湖南郴州永兴县的地标建筑“永兴银楼”第二次登上阿里法拍平台，起拍价2619.01万元，截至6日10时拍卖结束，因无人出价再次流拍。据悉，银楼建筑是由5万两白银构成，银价的价格取价时间节点为2025年1月23日。",
+          "top_comment_zh": "",
+          "tags": [
+            "百度热搜"
+          ],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "juejin-ea664c5c7832",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "当 Harness 标准化后，工程师还剩什么？",
+        "description": "作者: Cosolar（514 阅读）",
+        "heat_label": "热度值 288",
+        "url": "https://juejin.cn/post/7715045210581221416",
+        "rank": 4,
+        "summary": {
+          "title_zh": "当 Harness 标准化后，工程师还剩什么？",
+          "category": "AI与科技",
+          "one_liner": "作者: Cosolar（514 阅读）",
+          "why_hot": "作者: Cosolar（514 阅读）",
+          "top_comment_zh": "",
+          "tags": [
+            "掘金"
+          ],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "baidu-e816269d4a3c",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "暴雪天气如何防",
+        "description": "今天为北方地区降雪范围最广、强度最强的一天，内蒙古中部、陕西北部、山西中北部等地部分地区有大到暴雪，内蒙古中部、山西北部等局地有大暴雪。暴雪天的防御重点是什么？哪些天气系统容易带来暴雪？一文解读！",
+        "heat_label": "热度 761万",
+        "url": "https://www.baidu.com/s?wd=%E6%9A%B4%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%A6%82%E4%BD%95%E9%98%B2&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 5,
+        "summary": {
+          "title_zh": "暴雪天气如何防",
+          "category": "社会民生",
+          "one_liner": "今天为北方地区降雪范围最广、强度最强的一天，内蒙古中部、陕西北部、山西中北部等地部分地区有大到暴雪，内蒙古中部、山西北部等局地有大暴雪。暴雪天的防御重点是什么？",
+          "why_hot": "今天为北方地区降雪范围最广、强度最强的一天，内蒙古中部、陕西北部、山西中北部等地部分地区有大到暴雪，内蒙古中部、山西北部等局地有大暴雪。暴雪天的防御重点是什么？哪些天气系统容易带来暴雪？一文解读！",
+          "top_comment_zh": "",
+          "tags": [
+            "百度热搜"
+          ],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "juejin-80006aa5fc95",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "2027 制药行业 ERP 系统架构选型笔记：从 GMP 合规追溯到动态 MCP 接入",
+        "description": "作者: ErpanOmer（566 阅读）",
+        "heat_label": "热度值 288",
+        "url": "https://juejin.cn/post/7715034013349642280",
+        "rank": 6,
+        "summary": {
+          "title_zh": "2027 制药行业 ERP 系统架构选型笔记：从 GMP 合规追溯到动态 MCP 接入",
+          "category": "AI与科技",
+          "one_liner": "作者: ErpanOmer（566 阅读）",
+          "why_hot": "作者: ErpanOmer（566 阅读）",
+          "top_comment_zh": "",
+          "tags": [
+            "掘金"
+          ],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "baidu-7d1155ba01eb",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "美枪击案凶手被枪决 14名射手齐射",
+        "description": "当地时间12月5日，2009年胡德堡枪击案凶手哈桑被美军枪决，行刑时由14名士兵持步枪齐射。此案是美军自1961年以来首次执行死刑，也是1945年后首次采用枪决方式行刑，共有55名受害者及家属到场见证。",
+        "heat_label": "热度 752万",
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E6%9E%AA%E5%87%BB%E6%A1%88%E5%87%B6%E6%89%8B%E8%A2%AB%E6%9E%AA%E5%86%B3+14%E5%90%8D%E5%B0%84%E6%89%8B%E9%BD%90%E5%B0%84&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 7,
+        "summary": {
+          "title_zh": "美枪击案凶手被枪决 14名射手齐射",
+          "category": "社会民生",
+          "one_liner": "当地时间12月5日，2009年胡德堡枪击案凶手哈桑被美军枪决，行刑时由14名士兵持步枪齐射。此案是美军自1961年以来首次执行死刑，也是1945年后首次采用枪决",
+          "why_hot": "当地时间12月5日，2009年胡德堡枪击案凶手哈桑被美军枪决，行刑时由14名士兵持步枪齐射。此案是美军自1961年以来首次执行死刑，也是1945年后首次采用枪决方式行刑，共有55名受害者及家属到场见证。",
+          "top_comment_zh": "",
+          "tags": [
+            "百度热搜"
+          ],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "juejin-9800d7c69a54",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+        "description": "作者: _Coco_（463 阅读）",
+        "heat_label": "热度值 252",
+        "url": "https://juejin.cn/post/7715083820814778402",
+        "rank": 8,
+        "summary": {
+          "title_zh": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+          "category": "AI与科技",
+          "one_liner": "作者: _Coco_（463 阅读）",
+          "why_hot": "作者: _Coco_（463 阅读）",
+          "top_comment_zh": "",
+          "tags": [
+            "掘金"
+          ],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "baidu-cc8069ee21c7",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "卫青墓开放首日 有游客献999朵鲜花",
+        "description": "12月6日，位于陕西咸阳兴平市的卫青墓园面向公众试运行开放。开放首日，多名游客冒雨前来献花、敬酒鞠躬凭吊，有游客献上999朵鲜花。茂陵博物馆工作人员表示，外地游客可快递鲜花，由馆方按流程代为摆放。",
+        "heat_label": "热度 742万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%AB%E9%9D%92%E5%A2%93%E5%BC%80%E6%94%BE%E9%A6%96%E6%97%A5+%E6%9C%89%E6%B8%B8%E5%AE%A2%E7%8C%AE999%E6%9C%B5%E9%B2%9C%E8%8A%B1&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 9,
+        "summary": {
+          "title_zh": "卫青墓开放首日 有游客献999朵鲜花",
+          "category": "社会民生",
+          "one_liner": "12月6日，位于陕西咸阳兴平市的卫青墓园面向公众试运行开放。开放首日，多名游客冒雨前来献花、敬酒鞠躬凭吊，有游客献上999朵鲜花。茂陵博物馆工作人员表示，外地游",
+          "why_hot": "12月6日，位于陕西咸阳兴平市的卫青墓园面向公众试运行开放。开放首日，多名游客冒雨前来献花、敬酒鞠躬凭吊，有游客献上999朵鲜花。茂陵博物馆工作人员表示，外地游客可快递鲜花，由馆方按流程代为摆放。",
+          "top_comment_zh": "",
+          "tags": [
+            "百度热搜"
+          ],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      },
+      {
+        "id": "baidu-ba6ae2aed9a4",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "长沙一水果摊主因颜值走红",
+        "description": "近日，长沙滨江农贸综合市场一水果摊主凭高颜值走红，不少顾客专程驱车打卡。摊主王先生（33岁，四川绵阳人）回应夸帅：“没想过靠脸吃饭，靠双手最踏实。”",
+        "heat_label": "热度 732万",
+        "url": "https://www.baidu.com/s?wd=%E9%95%BF%E6%B2%99%E4%B8%80%E6%B0%B4%E6%9E%9C%E6%91%8A%E4%B8%BB%E5%9B%A0%E9%A2%9C%E5%80%BC%E8%B5%B0%E7%BA%A2&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 10,
+        "summary": {
+          "title_zh": "长沙一水果摊主因颜值走红",
+          "category": "社会民生",
+          "one_liner": "近日，长沙滨江农贸综合市场一水果摊主凭高颜值走红，不少顾客专程驱车打卡。摊主王先生（33岁，四川绵阳人）回应夸帅：“没想过靠脸吃饭，靠双手最踏实。”",
+          "why_hot": "近日，长沙滨江农贸综合市场一水果摊主凭高颜值走红，不少顾客专程驱车打卡。摊主王先生（33岁，四川绵阳人）回应夸帅：“没想过靠脸吃饭，靠双手最踏实。”",
+          "top_comment_zh": "",
+          "tags": [
+            "百度热搜"
+          ],
+          "provider": "fallback",
+          "model": "",
+          "ai_generated": false,
+          "fallback_reason": "未触发 AI 解读"
+        }
+      }
+    ]
+  }
+}

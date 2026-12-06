@@ -1,0 +1,102 @@
+# 全网热点情报雷达配置文件
+# 敏感密钥（API Key、邮箱授权码等）请放在 .env 或 GitHub Secrets 中，不要直接提交到公开仓库
+
+site:
+  title: "全网热点情报雷达"
+  subtitle: "每日聚合全球全领域爆发热点与中文社区热议"
+  # 开启 GitHub Pages 后填入你的访问地址，或通过环境变量 SITE_URL 覆盖
+  url: ""
+
+fetch:
+  # 全球全领域热点上限（来自 last30days 引擎或 Hacker News 兜底）
+  global_limit: 10
+  # 中文社区热议合并上限
+  cn_limit: 12
+  baidu_limit: 6
+  v2ex_limit: 4
+  juejin_limit: 4
+  # last30days 主抓取与浅扫超时时间（秒）
+  discover_timeout: 240
+  shallow_timeout: 90
+  # 普通 HTTP 请求超时时间（秒）
+  http_timeout: 15
+  # 是否启用中文社区热议板块
+  enable_cn_hot: true
+
+cache:
+  # AI 解读结果本地缓存天数（同一热点在有效期内不重复消耗 Token）
+  ttl_days: 3
+  # 历史日报归档保留天数
+  history_keep_days: 90
+
+llm:
+  # 是否启用 AI 中文提炼与翻译（未配置 Key 时自动降级为原始标题与描述）
+  enabled: true
+  timeout: 75
+  circuit_breaker_failures: 3
+  # 同一通道两次请求的最小间隔秒数（匹配免费模型限速，避免 429）
+  request_interval_seconds: 6.5
+  rate_limit_retries: 2
+  # 每批合并解读的热点数（5 个合并为 1 次请求，大幅降低请求次数）
+  batch_size: 5
+  max_summarize_per_run: 30
+
+  # 多模型全能路由列表（按顺序依次尝试，失败自动降级到下一个）
+  # 若环境变量设置了 LLM_PROVIDERS_JSON，将优先使用该 JSON 列表
+  providers:
+    - name: "Agnes-AI"
+      type: "openai_compatible"
+      base_url_env: "AGNES_BASE_URL"
+      base_url: "https://apihub.agnes-ai.com/v1"
+      api_key_env: "AGNES_API_KEY"
+      model_env: "AGNES_MODEL"
+      default_model: "agnes-3.0-flash"
+
+    - name: "Custom-Relay"
+      type: "openai_compatible"
+      base_url_env: "CUSTOM_LLM_BASE_URL"
+      api_key_env: "CUSTOM_LLM_API_KEY"
+      model_env: "CUSTOM_LLM_MODEL"
+      default_model: "gpt-4o-mini"
+
+    - name: "DeepSeek"
+      type: "openai_compatible"
+      base_url: "https://api.deepseek.com/v1"
+      api_key_env: "DEEPSEEK_API_KEY"
+      model: "deepseek-chat"
+
+    - name: "Gemini"
+      type: "gemini"
+      base_url_env: "GEMINI_BASE_URL"
+      base_url: "https://generativelanguage.googleapis.com/v1beta"
+      api_key_env: "GEMINI_API_KEY"
+      model_env: "GEMINI_MODEL"
+      default_model: "gemini-2.5-flash"
+
+    - name: "OpenAI"
+      type: "openai_compatible"
+      base_url_env: "OPENAI_BASE_URL"
+      base_url: "https://api.openai.com/v1"
+      api_key_env: "OPENAI_API_KEY"
+      model_env: "OPENAI_MODEL"
+      default_model: "gpt-4o-mini"
+
+    - name: "OpenRouter"
+      type: "openai_compatible"
+      base_url: "https://openrouter.ai/api/v1"
+      api_key_env: "OPENROUTER_API_KEY"
+      model_env: "OPENROUTER_MODEL"
+      default_model: "deepseek/deepseek-chat-v3-0324:free"
+
+    - name: "SiliconFlow"
+      type: "openai_compatible"
+      base_url: "https://api.siliconflow.cn/v1"
+      api_key_env: "SILICONFLOW_API_KEY"
+      model_env: "SILICONFLOW_MODEL"
+      default_model: "Qwen/Qwen2.5-7B-Instruct"
+
+notify:
+  # 邮件中「全球全领域爆发热点」展示条数
+  global_top_n: 8
+  # 邮件中「中文社区今日热议」展示条数
+  cn_top_n: 8

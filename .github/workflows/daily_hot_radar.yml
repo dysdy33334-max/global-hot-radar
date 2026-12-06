@@ -1,0 +1,90 @@
+name: Daily Global Hot Radar
+
+on:
+  schedule:
+    # 兜底定时（GitHub 官方 schedule 高峰期可能延迟，建议配合 cloudflare-cron/worker.js 准点触发）
+    # 1) 北京时间 08:37（UTC 00:37）
+    # 2) 北京时间 09:29（UTC 01:29）
+    - cron: '37 0 * * *'
+    - cron: '29 1 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "强制重新运行并推送（即使今天已推送过）"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout global-hot-radar
+        uses: actions/checkout@v4
+
+      - name: Checkout mvanhorn/last30days-skill
+        uses: actions/checkout@v4
+        with:
+          repository: mvanhorn/last30days-skill
+          path: _vendor/last30days-skill
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Global Hot Radar
+        env:
+          LAST30DAYS_REPO_DIR: ${{ github.workspace }}/_vendor/last30days-skill
+          SITE_URL: ${{ secrets.SITE_URL }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
+          LLM_PROVIDERS_JSON: ${{ secrets.LLM_PROVIDERS_JSON }}
+          AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
+          AGNES_BASE_URL: ${{ secrets.AGNES_BASE_URL }}
+          AGNES_MODEL: ${{ secrets.AGNES_MODEL }}
+          CUSTOM_LLM_BASE_URL: ${{ secrets.CUSTOM_LLM_BASE_URL }}
+          CUSTOM_LLM_API_KEY: ${{ secrets.CUSTOM_LLM_API_KEY }}
+          CUSTOM_LLM_MODEL: ${{ secrets.CUSTOM_LLM_MODEL }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_BASE_URL: ${{ secrets.GEMINI_BASE_URL }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ secrets.OPENROUTER_MODEL }}
+          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
+          SILICONFLOW_MODEL: ${{ secrets.SILICONFLOW_MODEL }}
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            python src/main.py --force
+          else
+            python src/main.py
+          fi
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(hot-radar): update daily global hot radar data"
+            git push
+          fi

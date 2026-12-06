@@ -1,0 +1,1 @@
+# Global Hot Radar package

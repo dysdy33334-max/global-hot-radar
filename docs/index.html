@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>全网热点情报雷达</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">🌍</span>
+          <div>
+            <h1 id="site-title">全网热点情报雷达</h1>
+            <p id="site-subtitle" class="subtitle">每日聚合全球全领域爆发热点与中文社区热议</p>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <label class="date-picker" for="date-select">
+            <span>历史日报</span>
+            <select id="date-select" aria-label="选择历史日期"></select>
+          </label>
+          <button id="theme-toggle" class="icon-btn" type="button" title="切换深浅色主题">🌓</button>
+        </div>
+      </div>
+
+      <div class="stats-bar">
+        <span class="stat-pill">更新日期：<strong id="report-date">--</strong></span>
+        <span class="stat-pill">本页展示：<strong id="visible-count">0</strong> 条热点</span>
+        <span class="stat-pill" id="engine-pill" hidden>全球引擎：<strong id="global-engine">--</strong></span>
+        <span class="stat-pill" id="ai-provider-pill" hidden>AI 解读：<strong id="ai-providers">--</strong></span>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="板块切换与筛选">
+      <div class="section-tabs" role="tablist">
+        <button class="tab-btn active" data-section="global" role="tab" aria-selected="true">
+          🌍 全球爆发热点 <span class="tab-count" id="count-global">0</span>
+        </button>
+        <button class="tab-btn" data-section="cn" role="tab" aria-selected="false">
+          🇨🇳 中文社区热议 <span class="tab-count" id="count-cn">0</span>
+        </button>
+      </div>
+
+      <div class="search-box">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="搜索中文标题、事件背景、网友神评、平台或标签..."
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="category-chips" id="category-chips" aria-label="按领域分类筛选"></div>
+    </section>
+
+    <main id="hot-grid" class="hot-grid" aria-live="polite">
+      <div class="state-box">正在加载最新全网热点数据...</div>
+    </main>
+
+    <footer class="footer">
+      <p>数据来源：last30days 全网多源信号（Reddit / HN / Polymarket / YouTube / GitHub）+ 中文热议（百度热搜 / V2EX / 掘金）</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
