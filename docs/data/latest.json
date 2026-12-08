@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T16:55:01.229472+08:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:15:39.994599+08:00",
   "site": {
     "title": "全网热点情报雷达",
     "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
@@ -20,17 +20,17 @@
         "rank": 1,
         "section": "global",
         "topic": "NSA advises",
-        "why_spiking": "6 evidence items on hackernews generated 7,057 native interactions. NSA advises immediate transition to post-quantum cryptography",
+        "why_spiking": "6 evidence items on hackernews generated 7,448 native interactions. NSA advises immediate transition to post-quantum cryptography",
         "momentum": "new-this-week",
-        "velocity_score": 4919.06,
+        "velocity_score": 4761.3,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 2469,
-            "points": 4588
+            "comments": 2673,
+            "points": 4775
           }
         },
         "top_comment": "\"From a separate press release, also dated today: > Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread...\" - RobinL",
@@ -65,9 +65,9 @@
         "rank": 2,
         "section": "global",
         "topic": "Jensen Huang resigns",
-        "why_spiking": "6 evidence items on hackernews generated 16,381 native interactions. Jensen Huang resigns",
+        "why_spiking": "6 evidence items on hackernews generated 16,382 native interactions. Jensen Huang resigns",
         "momentum": "building",
-        "velocity_score": 3735.75,
+        "velocity_score": 3637.75,
         "sources": [
           "hackernews"
         ],
@@ -75,7 +75,7 @@
         "engagement": {
           "hackernews": {
             "comments": 7350,
-            "points": 9031
+            "points": 9032
           }
         },
         "top_comment": "\"I find the discussion here to be slightly myopic. It is obvious he did something wrong, it is also obvious that members of the government and other actors likely knew about all of this for several...\" - stanfordkid",
@@ -107,458 +107,452 @@
         }
       },
       {
-        "id": "global-06cdb4292bd1",
+        "id": "global-50d99d46ac4f",
         "rank": 3,
         "section": "global",
-        "topic": "Warren Buffett has died",
-        "why_spiking": "6 evidence items on hackernews generated 3,827 native interactions. Warren Buffett has died",
-        "momentum": "new-this-week",
-        "velocity_score": 2195.14,
+        "topic": "HN Six Years Mathematics",
+        "why_spiking": "6 evidence items on hackernews generated 1,634 native interactions. Thank You HN: Six Years of Mathematics",
+        "momentum": "building",
+        "velocity_score": 1897.9,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 1093,
-            "points": 2734
+            "comments": 177,
+            "points": 1457
           }
         },
-        "top_comment": "\"To anyone wondering why he’s a legend, if your question is sincere, you can watch the shareholder meetings. One of the best free educations you can...\" - christophilus",
+        "top_comment": "\"Congratulations on a terrific accomplishment. I have been following your blog for a while and have been much impressed with your math expositions. Now I know the reason behind the rigour! I have...\" - sriram_malhar",
         "evidence_urls": [
-          "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-          "https://www.bbc.co.uk/news/live/cq62p4jm5nmrt",
-          "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
-          "https://www.apple.com",
-          "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
+          "https://news.ycombinator.com/item?id=50798828",
+          "https://news.ycombinator.com/item?id=50805617",
+          "https://news.ycombinator.com/item?id=50775530",
+          "https://cl3m.github.io/six-sides/",
+          "https://steve.ly/travels"
         ],
-        "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+        "url": "https://news.ycombinator.com/item?id=50798828",
         "origin": "last30days",
         "summary": {
-          "title_zh": "沃伦·巴菲特逝世引发全球缅怀",
-          "category": "商业财经",
-          "one_liner": "“股神”沃伦·巴菲特去世，全球投资者与媒体纷纷追忆其传奇一生。",
-          "why_hot": "巴菲特作为20世纪最具影响力的投资家之一，他的离世标志着投资界一个时代的终结。社区讨论不仅限于其投资成就，更延伸至其倡导的价值投资理念以及通过股东大会进行的免费商业教育。",
-          "top_comment_zh": "对于想知道他为何是传奇的人，建议去观看他的股东大会，这是你能获得的最好的免费商业教育之一。",
+          "title_zh": "HN博主六位数数学成就引热议",
+          "category": "AI与科技",
+          "one_liner": "一位长期分享数学见解的博主因六年深耕获社区高度认可。",
+          "why_hot": "该博主以严谨著称，其长期博客内容深受程序员喜爱。此次回顾其六年数学之旅，展示了技术人坚持深度学习的价值，引发共鸣。",
+          "top_comment_zh": "恭喜取得卓越成就。我关注你的博客已久，对你严谨的数学阐述印象深刻，现在明白了严谨背后的原因。",
           "tags": [
-            "沃伦·巴菲特",
-            "投资界",
-            "价值投资"
+            "HackerNews",
+            "数学",
+            "深度学习"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-06T08:47:43.869685+00:00"
+          "updated_at": "2026-12-08T11:15:56.833996+00:00"
         }
       },
       {
-        "id": "global-b6a2d5330349",
+        "id": "global-3f7d429a9f53",
         "rank": 4,
         "section": "global",
-        "topic": "Amazon Ergo",
-        "why_spiking": "6 evidence items on hackernews generated 2,832 native interactions. Amazon Ergo: A fast, cost-effective open-weights model",
-        "momentum": "new-this-week",
-        "velocity_score": 1605.59,
+        "topic": "Is learning a waste of time",
+        "why_spiking": "4 evidence items on hackernews generated 1,945 native interactions. Ask HN: Is learning a waste of time?",
+        "momentum": "building",
+        "velocity_score": 1708.74,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 726,
-            "points": 2106
+            "comments": 808,
+            "points": 1137
           }
         },
-        "top_comment": "\"This isn't an open-weight license. Not even by the generous neo-definitions of \"open\". Because it disallows modifiying its weights to disable...\" - peri-cl",
+        "top_comment": "\"Learning for its own sake might actually be the most valuable thing you could possibly be doing in a time when it's so easy to simply skip it. I've been meaning to write a short essay on this for...\" - david_shaw",
         "evidence_urls": [
-          "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
-          "https://aws.amazon.com/products/ergo/",
-          "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-          "https://www.aboutamazon.com/amazon-ergo",
-          "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+          "https://news.ycombinator.com/item?id=50797973",
+          "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+          "https://vedder.io/misc/end_of_robot_learning.html",
+          "https://chrhenning.com/blog/2026/introduction-to-uncertainty/"
         ],
-        "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+        "url": "https://news.ycombinator.com/item?id=50797973",
         "origin": "last30days",
         "summary": {
-          "title_zh": "亚马逊开源模型Ergo引发开源定义争议",
+          "title_zh": "HN热议：纯粹学习是否浪费时间",
           "category": "AI与科技",
-          "one_liner": "亚马逊发布低成本开源权重模型，却因限制修改权重被社区质疑伪开源。",
-          "why_hot": "亚马逊推出名为Ergo的快速低成本模型，声称采用开放权重，但在Hacker News上引发热议。核心争议在于其许可证禁止用户修改权重以禁用特定功能，被资深开发者指出这不符合开源精神，激起了关于真正开源定义的激烈讨论。",
-          "top_comment_zh": "这根本不是开放权重许可证，甚至不符合新定义的‘开放’，因为它禁止修改权重以禁用某些功能。",
+          "one_liner": "技术社区探讨在不为即时变现时，纯粹探索知识的价值。",
+          "why_hot": "在AI工具泛滥导致“即时产出”门槛降低的背景下，人们开始反思长期主义学习。高赞观点认为，在容易跳过学习的时代，自我驱动的学习最具价值。",
+          "top_comment_zh": "纯粹为学习而学习可能是最有价值的，尤其在容易跳过的时代。我常想写篇短文论述这一点。",
           "tags": [
-            "亚马逊",
-            "开源模型",
-            "AI争议"
+            "终身学习",
+            "知识价值",
+            "技术反思"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-06T08:47:48.218193+00:00"
+          "updated_at": "2026-12-08T11:15:56.833996+00:00"
         }
       },
       {
-        "id": "global-63465d5329b0",
+        "id": "global-82f07048bdf9",
         "rank": 5,
         "section": "global",
-        "topic": "LLM UI smells",
-        "why_spiking": "3 evidence items on hackernews generated 1,906 native interactions. LLM UI smells and how to avoid them",
+        "topic": "Levent Alpöge Generalized Riemann Hypothesis",
+        "why_spiking": "6 evidence items on hackernews generated 5,330 native interactions. Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
         "momentum": "building",
-        "velocity_score": 1463.56,
+        "velocity_score": 1243.58,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 467,
-            "points": 1439
+            "comments": 2253,
+            "points": 3077
           }
         },
-        "top_comment": "\"Author\" here. I didn't submit this to HN and never intended it to be shared on the front page. Certainly not how I would write anything I was trying to share broadly. This is intended entirely as...\" - taylorfinley",
+        "top_comment": "\"These proofs really are quite huge. The proof is 1.3GB, ~15M lines of code: mkdir -p riemann_proof && cd riemann_proof # fetch parts 01–14 for i in {01..14}; do curl -fSL -o...\" - djoldman",
         "evidence_urls": [
-          "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-          "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-          "https://newsletter.posthog.com/p/decision-models"
+          "https://alpo.ge/remark.pdf",
+          "https://twitter.com/__alpoge__/status/2124987173439209561",
+          "https://thezvi.substack.com/p/claude-and-levent-alpoge-prove-the",
+          "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+          "https://www.youtube.com/watch?v=NprdjBAITFI"
         ],
-        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "url": "https://alpo.ge/remark.pdf",
         "origin": "last30days",
         "summary": {
-          "title_zh": "LLM 界面设计“坏味道”解析",
-          "category": "产品工具",
-          "one_liner": "开发者总结大模型界面常见反模式，探讨如何避免 AI 产品体验陷阱。",
-          "why_hot": "文章虽未计划大范围推广，却意外登上 HN 首页并获得近两千互动。开发者社区正苦于 LLM 界面设计的标准化难题，此文直击痛点，引发了关于 AI 产品 UX 的激烈辩论。",
-          "top_comment_zh": "作者在此。我没打算投稿 HN，更没想到会上首页。我本来不会用这种写作风格来分享广泛内容，这篇文章纯粹是为了……",
+          "title_zh": "数学家声称证明广义黎曼猜想",
+          "category": "科学前沿",
+          "one_liner": "Levent Alpöge公布1.3GB代码证明，宣称解决重大数学难题。",
+          "why_hot": "该证明采用形式化验证，规模巨大引发社区对“机器证明”可靠性的激烈讨论。2200多条评论聚焦于代码体量（1500万行）与人工审查的可行性。",
+          "top_comment_zh": "这些证明代码巨大，1.3GB约1500万行。需下载14个部分并构建验证，过程复杂。",
           "tags": [
-            "大模型",
-            "UI设计",
-            "开发经验",
-            "产品经理"
+            "黎曼猜想",
+            "形式化验证",
+            "数学突破"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:18.513977+00:00"
+          "updated_at": "2026-12-08T11:15:56.833996+00:00"
         }
       }
     ],
     "cn": [
       {
-        "id": "baidu-9161e4718a4c",
+        "id": "baidu-0e067183e2a1",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "梁杰财在纽约遇袭身亡 外交部回应",
-        "description": "12月7日，外交部发言人毛宁回应中国公民梁杰财日前在纽约遇袭身亡案，对受害人表示哀悼，对他的家人表示慰问，希望此案得到依法公正处理，肇事者受到严惩。",
+        "title": "中方回应“已要求2027具备攻台能力”",
+        "description": "近日，美方称大陆已要求解放军2027年具备攻台能力，可能同步推进“武统”“政统”准备。国防部：中国人自己的事，不容外人置喙。",
         "heat_label": "热度 780万",
-        "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%9C%A8%E7%BA%BD%E7%BA%A6%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1+%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E5%B7%B2%E8%A6%81%E6%B1%822027%E5%85%B7%E5%A4%87%E6%94%BB%E5%8F%B0%E8%83%BD%E5%8A%9B%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 1,
         "summary": {
-          "title_zh": "中国公民纽约遇袭身亡 外交部严正回应",
-          "category": "社会民生",
-          "one_liner": "梁杰财在纽约遇袭身亡，外交部要求依法严惩肇事者。",
-          "why_hot": "事件涉及中国公民在海外生命安全，引发公众对海外安全环境的担忧。外交部正式回应并敦促公正处理，舆论焦点集中在案件进展及领事保护力度上。",
+          "title_zh": "国防部回应美方攻台能力言论",
+          "category": "国际时事",
+          "one_liner": "针对美方涉台军事言论，中方强调台湾问题是内部事务。",
+          "why_hot": "美方近期频繁释放解放军军事时间表信号，引发外界对台海局势的猜测。国防部强硬表态，明确反对干涉内政，舆情热度迅速攀升。",
           "top_comment_zh": "",
           "tags": [
-            "海外安全",
-            "领事保护",
+            "台海局势",
             "中美关系",
-            "外交回应"
+            "国防部"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:18.513977+00:00"
+          "updated_at": "2026-12-08T11:15:56.833996+00:00"
         }
       },
       {
-        "id": "v2ex-8231b12bf1cb",
+        "id": "v2ex-190a0f7391d5",
         "platform": "V2EX",
         "section": "cn",
-        "title": "[离婚] 第一次有了想法",
-        "description": "节点: 生活｜# 背景 男方家里：潮汕地区，2 个弟弟（1 个结婚有 1 个小孩，最小弟弟 29 岁还没），1 个妹妹（已结婚） **小康家庭**，家里有个小工厂+我爸我弟 总共 4 个人。 我两个弟弟都在家里帮忙。 自己本身也没存到什么钱。 目前家里住三层自建房。 我平时在广州打工，少住家里。 女方家里：潮汕地区，家里 5 个兄弟姐妹。 **普通家庭**，家里爸妈年轻做生意失败了，导致欠了很多债，前几年才还完。 老婆童年和长大后都吃了些苦，刚毕业几年赚的钱都给家里还债了。 # 自己家庭 我 16 年毕业，IT 做了 10 年，目前在广州做，税后 4w 左右。 刚毕业 2-3 年基本存了一点钱，中间 2-3 年玩虚拟货币亏了 30 个，后面 4 年不玩了，老老实实还债+谈女朋友（也就是我老婆）+结婚。 22 年老婆失业我进到新的公司，22-25 年 三年存了公积金 20 个左右+老婆手头上的 8w（我预",
-        "heat_label": "133 条回复",
-        "url": "https://www.v2ex.com/t/1262723",
+        "title": "AI 时代下，看着那帮混子同事都能写出像模像样的代码了，很无力",
+        "description": "节点: 职场话题｜以前，可能花了很多时间积累技术能力、理解底层原理、培养工程素养。同事和同事之间的能力差距，在实际产出上是比较容易被看出来的，现在明显差距正剧烈的缩小，约简单的产出体现的越明显",
+        "heat_label": "117 条回复",
+        "url": "https://www.v2ex.com/t/1263011",
         "rank": 2,
         "summary": {
-          "title_zh": "IT男晒家底谈离婚 潮汕婚姻引共鸣",
-          "category": "综合热点",
-          "one_liner": "广州 IT 从业者披露双方家境及债务细节，首次萌生离婚念头。",
-          "why_hot": "帖子详细列出了潮汕地区的家庭背景、资产状况及虚拟货币亏损经历，触动了大量同类人群关于婚姻经济压力的焦虑。评论区多聚焦于彩礼、原生家庭支持及性别角色互换的现实困境。",
+          "title_zh": "AI抹平代码差距引职场焦虑",
+          "category": "社会民生",
+          "one_liner": "开发者感慨AI让基础编码能力差距缩小，资深经验价值受冲击。",
+          "why_hot": "随着AI编程助手普及，初级工程师也能产出合格代码，传统“技术壁垒”模糊。社区讨论从技术转向职业竞争力，担忧底层原理积累失去即时回报。",
           "top_comment_zh": "",
           "tags": [
-            "婚姻观",
-            "潮汕习俗",
-            "职场生活",
-            "债务压力"
+            "AI编程",
+            "职场焦虑",
+            "技术降维"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:18.513977+00:00"
+          "updated_at": "2026-12-08T11:15:56.833996+00:00"
         }
       },
       {
-        "id": "juejin-f9c7e7d23492",
+        "id": "juejin-3fe3f07d0890",
         "platform": "掘金",
         "section": "cn",
-        "title": "淘宝搜不到的东西，能不能去全世界找？一个程序员的创业尝试",
-        "description": "作者: 雨中飘荡的记忆（1141 阅读）",
-        "heat_label": "热度值 657",
-        "url": "https://juejin.cn/post/7715390924095963151",
+        "title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+        "description": "作者: zark_chuan（911 阅读）",
+        "heat_label": "热度值 468",
+        "url": "https://juejin.cn/post/7715588442160742440",
         "rank": 3,
         "summary": {
-          "title_zh": "程序员创业：全球搜货平台初探",
-          "category": "产品工具",
-          "one_liner": "开发者尝试构建跨国搜索工具，解决淘宝搜不到的商品需求。",
-          "why_hot": "“信息差”与“跨境购”仍是高频痛点，该创业项目试图用技术手段打通全球商品检索，吸引了对独立开发及跨境电商感兴趣的程序员关注与讨论。",
+          "title_zh": "开发者揭秘防止AI写十万行代码变烂的三大招",
+          "category": "AI与科技",
+          "one_liner": "分享利用配置文件、门禁和文档防止AI生成代码质量下降的经验。",
+          "why_hot": "随着AI编程普及，大规模代码生成后的维护痛点日益突出，该方案提供了可落地的工程化治理思路。",
           "top_comment_zh": "",
           "tags": [
-            "独立开发",
-            "跨境电商",
-            "创业故事",
-            "程序员副业"
+            "AI编程",
+            "代码质量",
+            "工程实践"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:18.513977+00:00"
+          "updated_at": "2026-12-08T11:16:06.431540+00:00"
         }
       },
       {
-        "id": "baidu-8bd6f29e1539",
+        "id": "baidu-7a88cff3c337",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "中方回应中国男子在日推人坠轨致死",
-        "description": "12月7日，外交部发言人毛宁回应中国男子在日本推人坠轨致死事件，称这是一起令人遗憾的悲剧，相信案件将依法处理。毛宁强调，中国没有所谓的“仇日教育”，铭记历史是为了避免战争重演。",
+        "title": "智驾不再是免费午餐",
+        "description": "近期，特斯拉、蔚来等车企开启智驾收费模式引发热议。评论指出，智驾收费虽是正常商业分层策略，但既然用户费用提高，车企的说明、预警等责任标准也应相应提高，不能原地不动。",
         "heat_label": "热度 771万",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B8%AD%E5%9B%BD%E7%94%B7%E5%AD%90%E5%9C%A8%E6%97%A5%E6%8E%A8%E4%BA%BA%E5%9D%A0%E8%BD%A8%E8%87%B4%E6%AD%BB&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E6%99%BA%E9%A9%BE%E4%B8%8D%E5%86%8D%E6%98%AF%E5%85%8D%E8%B4%B9%E5%8D%88%E9%A4%90&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 4,
         "summary": {
-          "title_zh": "外交部回应中国男子在日推人致死",
-          "category": "国际时事",
-          "one_liner": "中方称悲剧令人遗憾，相信日方依法处理，并驳斥“仇日教育”谬论。",
-          "why_hot": "事件涉及中日民间矛盾与历史观，外交部的回应既强调法治又澄清历史认知，引发公众对国际交往与民族情感的热烈讨论。",
+          "title_zh": "特斯拉蔚来开启智驾收费引发热议",
+          "category": "商业财经",
+          "one_liner": "多家车企将智能驾驶转为付费服务，消费者质疑车企责任标准未同步提升。",
+          "why_hot": "智驾从免费转为收费涉及用户核心权益，市场聚焦车企是否在服务升级的同时承担了更高的安全与预警责任。",
           "top_comment_zh": "",
           "tags": [
-            "中日关系",
-            "外交部回应",
-            "社会热点"
+            "智能驾驶",
+            "商业策略",
+            "车企动态"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:29.680635+00:00"
+          "updated_at": "2026-12-08T11:16:06.431540+00:00"
         }
       },
       {
-        "id": "v2ex-cde17ef2938c",
+        "id": "v2ex-28dc53019a12",
         "platform": "V2EX",
         "section": "cn",
-        "title": "公司要降薪 2k，怎么办",
-        "description": "节点: 职场话题｜社保全额缴纳，但是公司降薪 2k，不同意就调岗待岗",
-        "heat_label": "101 条回复",
-        "url": "https://www.v2ex.com/t/1262609",
+        "title": "apple 真黑啊。 光上架 app 就要 688 了。一点都不给个人开发者活路啊",
+        "description": "节点: Apple",
+        "heat_label": "102 条回复",
+        "url": "https://www.v2ex.com/t/1262946",
         "rank": 5,
         "summary": {
-          "title_zh": "公司降薪2k引职场焦虑",
-          "category": "社会民生",
-          "one_liner": "公司拟降薪2000元，不同意则调岗待岗，员工陷入维权困境。",
-          "why_hot": "经济下行期企业成本控制加剧，降薪与强制调岗成为职场常见矛盾，引发大量打工人关于劳动法维权与生存压力的共鸣。",
+          "title_zh": "开发者抱怨苹果App上架成本过高",
+          "category": "产品工具",
+          "one_liner": "个人开发者吐槽苹果应用商店上架费用昂贵，生存空间被严重挤压。",
+          "why_hot": "高昂的平台准入费用触及中小开发者利益痛点，引发了对苹果生态垄断地位与商业策略的激烈讨论。",
           "top_comment_zh": "",
           "tags": [
-            "职场生存",
-            "降薪维权",
-            "劳动法"
+            "苹果生态",
+            "开发者",
+            "平台经济"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:29.680635+00:00"
+          "updated_at": "2026-12-08T11:16:06.431540+00:00"
         }
       },
       {
-        "id": "juejin-c19d405f1e3b",
+        "id": "juejin-22efdb474d53",
         "platform": "掘金",
         "section": "cn",
-        "title": "夯爆了，影视界的 Codex 来了！",
-        "description": "作者: cxuanAI（941 阅读）",
-        "heat_label": "热度值 486",
-        "url": "https://juejin.cn/post/7715272637536174131",
+        "title": "写页面的人变少了，但前端并没有变简单：写在 2026 年末",
+        "description": "作者: 纯爱掌门人（655 阅读）",
+        "heat_label": "热度值 396",
+        "url": "https://juejin.cn/post/7716419425365475354",
         "rank": 6,
         "summary": {
-          "title_zh": "AI影视创作工具获热评",
+          "title_zh": "前端开发者锐减但技术复杂度未降",
           "category": "AI与科技",
-          "one_liner": "一款被称作“影视界Codex”的AI工具因强大的代码/脚本生成能力走红。",
-          "why_hot": "AI向垂直创意领域渗透，该工具展示了类似编码助手的逻辑生成能力，让开发者与影视从业者惊叹于自动化创作的潜力。",
+          "one_liner": "尽管前端岗位需求减少，技术栈更新加速，从业者的学习压力与生存难度依然巨大。",
+          "why_hot": "反映了2026年科技就业市场的结构性矛盾，即AI提效并未降低入门门槛，反而加剧了内卷。",
           "top_comment_zh": "",
           "tags": [
-            "AI应用",
-            "影视创作",
-            "技术热点"
+            "前端开发",
+            "行业趋势",
+            "职场观察"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:29.680635+00:00"
+          "updated_at": "2026-12-08T11:16:06.431540+00:00"
         }
       },
       {
-        "id": "baidu-a492b7624c23",
+        "id": "baidu-e6c880f96879",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "开局之年新兴赛道活力涌现",
-        "description": "中国经济正依托技术突破与持续创新培育新增量。数据显示，2026年上半年中国人形机器人出货量突破4万台，前十个月新能源汽车产销量均突破1400万辆。同时，传统产业借以旧换新等政策完成升级，新兴赛道活力持续涌现，为中国经济提供强劲动能。",
+        "title": "二〇二六中国经济高频词",
+        "description": "《人民日报》整版聚焦并盘点2026年中国经济高频词。文章通过实地探访与记者手记，提炼出“先进制造业”“中国服务”“词元”“六张网”“出口中国”“湾区”六大热词。这些高频词串联起产业迭代与要素革新脉络，见证中国经济向新向优的前行步伐。",
         "heat_label": "热度 761万",
-        "url": "https://www.baidu.com/s?wd=%E5%BC%80%E5%B1%80%E4%B9%8B%E5%B9%B4%E6%96%B0%E5%85%B4%E8%B5%9B%E9%81%93%E6%B4%BB%E5%8A%9B%E6%B6%8C%E7%8E%B0&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E4%BA%8C%E3%80%87%E4%BA%8C%E5%85%AD%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%AB%98%E9%A2%91%E8%AF%8D&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 7,
         "summary": {
-          "title_zh": "新兴赛道驱动经济开局活力",
+          "title_zh": "人民日报盘点2026中国经济高频词",
           "category": "商业财经",
-          "one_liner": "人形机器人、新能源汽车等新兴产业数据亮眼，传统产业升级助推经济动能。",
-          "why_hot": "官方释放积极经济信号，具体产销量数据（如机器人破4万台）直观展示新质生产力成果，提振市场信心与关注。",
+          "one_liner": "官方提炼六大经济热词，揭示中国产业迭代与向新向优发展的核心脉络。",
+          "why_hot": "作为权威媒体的年度经济风向标，这些热词高度浓缩了国家当前的政策重点与发展方向。",
           "top_comment_zh": "",
           "tags": [
-            "宏观经济",
-            "新质生产力",
-            "新能源汽车"
+            "中国经济",
+            "政策风向",
+            "产业分析"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:29.680635+00:00"
+          "updated_at": "2026-12-08T11:16:06.431540+00:00"
         }
       },
       {
-        "id": "v2ex-ea04fd9b092c",
+        "id": "v2ex-7affef61f1ec",
         "platform": "V2EX",
         "section": "cn",
-        "title": "大家目前旅游国内最满意的 TOP 城市是哪里？",
-        "description": "节点: 生活｜目前旅游最满意的 TOP1 城市是哪里？ 去年去了云南雨崩和大理，大理感觉太舒服了，如果可以真的想在大理躺平了",
-        "heat_label": "99 条回复",
-        "url": "https://www.v2ex.com/t/1262635",
+        "title": "习惯用 cli 是原罪吗？",
+        "description": "节点: 程序员｜已经在 v 站看看到多次了，只要说到 cli 就要被扣上装逼的帽子。 不知道这些人曾经受到过什么心理创伤。 服务器、软路由很多都是没有 gui 环境的， 管理它们大部分都只能用 terminal，从而也就会想使用终端管理自己的电脑，这是很自然的习惯延续。 每个人都有自己的习惯，谁也没有强迫谁。 看到别人喜欢用 cli 直接就管你这的那的， 先扣个装逼的帽子再说。这类人，面目可憎。",
+        "heat_label": "102 条回复",
+        "url": "https://www.v2ex.com/t/1262948",
         "rank": 8,
         "summary": {
-          "title_zh": "热议国内旅游最满意城市",
-          "category": "文娱游戏",
-          "one_liner": "用户投票国内旅游满意度最高城市，大理因舒适宜居获大量推荐。",
-          "why_hot": "后疫情时代旅游消费复苏，人们渴望寻找“松弛感”目的地，大理的慢生活氛围契合当下打工人逃离内卷的心理需求。",
-          "top_comment_zh": "",
+          "title_zh": "V2EX热议：习惯用CLI工具是否被过度指责",
+          "category": "产品工具",
+          "one_liner": "开发者争论使用命令行工具是否等于“装逼”，引发社区关于工具偏好的激烈讨论。",
+          "why_hot": "在GUI主导的当下，CLI在服务器运维中的必要性常被忽视，导致技术圈出现工具鄙视链。帖子通过真实场景反驳偏见，戳中了许多开发者的痛点，引发了对技术包容性的共鸣。",
+          "top_comment_zh": "服务器和软路由没有图形环境，用终端管理是必然需求，这种习惯延续到个人电脑很自然，没必要扣帽子。",
           "tags": [
-            "旅游体验",
-            "城市排行",
-            "生活方式"
+            "CLI",
+            "开发者",
+            "工具偏好"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:29.680635+00:00"
+          "updated_at": "2026-12-08T11:16:14.192462+00:00"
         }
       },
       {
-        "id": "juejin-d14d629e0a88",
+        "id": "juejin-ba38bae33306",
         "platform": "掘金",
         "section": "cn",
-        "title": "抖音官方 CLI 上线：一句话搜同行爆款、扒文案，实测全记录",
-        "description": "作者: 孟健AI编程（796 阅读）",
-        "heat_label": "热度值 360",
-        "url": "https://juejin.cn/post/7715389914153533483",
+        "title": "Flutter Debug 为什么这么吃内存？这个破问题终于有人看了",
+        "description": "作者: 恋猫de小郭（498 阅读）",
+        "heat_label": "热度值 306",
+        "url": "https://juejin.cn/post/7716044056498323471",
         "rank": 9,
         "summary": {
-          "title_zh": "抖音官方CLI上线助运营扒爆款文案",
+          "title_zh": "掘金热议：Flutter Debug模式内存占用过高问题",
           "category": "产品工具",
-          "one_liner": "抖音推出命令行工具，支持自然语言搜索并解析同行爆款内容。",
-          "why_hot": "该工具极大降低了内容运营门槛，用户可通过简单指令批量获取竞品文案与数据。对于依赖算法流量的创作者和MCN机构而言，这是提升效率的神器，因此在开发者与运营圈引发热议。",
+          "one_liner": "开发者在掘金社区发起讨论，集中吐槽并寻求Flutter Debug模式下异常吃内存的解决方案。",
+          "why_hot": "Flutter作为流行的跨平台开发框架，其Debug模式在内存管理上长期被开发者诟病。该话题虽阅读量不高，但在特定技术圈层引发了共鸣，反映了社区对开发工具性能优化的强烈关注。",
           "top_comment_zh": "",
           "tags": [
-            "抖音",
-            "内容运营",
-            "开发者工具",
-            "效率神器"
+            "Flutter",
+            "开发工具",
+            "内存管理",
+            "技术讨论"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:33.810875+00:00"
+          "updated_at": "2026-12-08T11:16:14.192462+00:00"
         }
       },
       {
-        "id": "baidu-bd71a222490e",
+        "id": "baidu-4e0a72028c3e",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "男子捂死女友扔下楼 从无罪改判死缓",
-        "description": "近日，最高检公布指导性案例，大连一男子因感情纠纷捂压女友口鼻致其死亡，并将尸体抛下楼，曾因证据不足被判无罪。经家属申诉及检察机关抗诉，案件再审后改判故意杀人罪，判处死缓。",
+        "title": "南北最大温差已超60度",
+        "description": "12月8日，全国南北最大温差已超60℃，黑龙江北极村气温达-29.8℃，海南部分站点气温超30℃。湖南、浙江、贵州等地出现20℃以上剧烈降温。当前预计12月8日至15日，多地气温将创立秋后新低。",
         "heat_label": "热度 752万",
-        "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%8D%82%E6%AD%BB%E5%A5%B3%E5%8F%8B%E6%89%94%E4%B8%8B%E6%A5%BC+%E4%BB%8E%E6%97%A0%E7%BD%AA%E6%94%B9%E5%88%A4%E6%AD%BB%E7%BC%93&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E5%8C%97%E6%9C%80%E5%A4%A7%E6%B8%A9%E5%B7%AE%E5%B7%B2%E8%B6%8560%E5%BA%A6&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 10,
         "summary": {
-          "title_zh": "大连男子杀女友案改判死缓引公愤",
+          "title_zh": "百度热搜：全国南北温差超60度引关注",
           "category": "社会民生",
-          "one_liner": "最高检发布指导案例，大连男子杀人案因申诉获支持改判死缓。",
-          "why_hot": "案件从无罪改判死刑，凸显了司法纠错机制的威力。公众对“证据不足”判无罪后再次重判的过程高度关注，既欣慰正义得到伸张，也担忧此前判决对受害者家属造成的二次伤害及司法公信力问题。",
+          "one_liner": "12月8日全国南北最大温差超60℃，多地气温将创入秋后新低，引发公众对极端天气的关注。",
+          "why_hot": "黑龙江-29.8℃与海南30℃+形成巨大反差，直观展示了中国幅员辽阔下的气候差异。叠加湖南等地剧烈降温及未来持续低温预警，直接影响民众生活出行，故登上热搜榜首。",
           "top_comment_zh": "",
           "tags": [
-            "最高检",
-            "司法正义",
-            "大连案件",
-            "性别暴力"
+            "天气",
+            "温差",
+            "民生"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:33.810875+00:00"
+          "updated_at": "2026-12-08T11:16:14.192462+00:00"
         }
       },
       {
-        "id": "v2ex-0cf73b28cf60",
+        "id": "v2ex-24b5cd907466",
         "platform": "V2EX",
         "section": "cn",
-        "title": "震荡行情开个银河免 5 定投纳指或者 ETF 吧，股票也有免 5，抽键盘迈从 Ace 68 V2",
-        "description": "节点: 推广｜这个 3600 点震荡行情估计会持续一段时间了 ⚠️这周抽键盘迈从 Ace 68 V2 ⚠️回帖即可参与抽奖！ ⚠️大笑脸开户，股票基金 etf 最低费率，etf 低至“万 0.5 免五”，欢迎来开！ ⚠️大笑脸开户推荐： YH 证券：ETF 万 0.5 免 5 [etf 费率最低，打新，纳指，宽基，逆回购 1 折，新手必备] GTHT ： ETF 万 0.5 免 5 [etf 费率低，头部券商] GD 证券： 万 1 免 5 [低门槛股票 etf 双免 5,龙头券商] DB 证券： 万 0.641 免 5 [国企券商，股票 etf 费率都很低] GX 证券： 万 0.851 免 5 [头部龙头券商，综合费率也很低] ⚠️大笑脸联系方式和最新券商表格清单，随时更新 www.daxiaolian.com 备用链接 https://shimo.im/docs/rp3OMVG1KaCV6Lkm ",
-        "heat_label": "98 条回复",
-        "url": "https://www.v2ex.com/t/1262606",
+        "title": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活",
+        "description": "节点: 生活｜身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活，以后年纪更大了谁来照顾。不必描述她与你的关系，只需要描述她的生活即可。 身边有 37 岁还没成婚的亲戚，想从当前退休女性身上，了解下未来会如何。",
+        "heat_label": "77 条回复",
+        "url": "https://www.v2ex.com/t/1262931",
         "rank": 11,
         "summary": {
-          "title_zh": "券商借震荡行情推广免五开户抽奖",
-          "category": "商业财经",
-          "one_liner": "用户在V2EX推广低佣金券商开户，以抽奖键盘吸引互动。",
-          "why_hot": "A股处于震荡期，交易成本（佣金）成为股民痛点。通过“免五”（免除最低5元手续费）和抽奖激励，降低了开户门槛并促进社区活跃，反映了散户对低成本交易渠道的强烈需求。",
+          "title_zh": "V2EX热议：大龄未婚女性退休后的生活状态",
+          "category": "社会民生",
+          "one_liner": "楼主询问55岁以上未婚女性退休后的生活细节，试图预判37岁未婚亲戚的未来养老状况。",
+          "why_hot": "在老龄化社会背景下，未婚无子女群体的养老问题日益受到关注。此话题打破了对单身女性的刻板印象，旨在通过真实案例探讨独立生活的可行性，引发对婚姻与养老关系的反思。",
           "top_comment_zh": "",
           "tags": [
-            "A股",
-            "券商",
-            "交易佣金",
-            "社区推广"
+            "养老",
+            "单身女性",
+            "社会观察"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:33.810875+00:00"
+          "updated_at": "2026-12-08T11:16:14.192462+00:00"
         }
       },
       {
-        "id": "juejin-c4e263e213aa",
+        "id": "juejin-88191a788694",
         "platform": "掘金",
         "section": "cn",
-        "title": "再见 Claude，国模 SOTA 模型来了",
-        "description": "作者: cxuanAI（710 阅读）",
-        "heat_label": "热度值 360",
-        "url": "https://juejin.cn/post/7715275686123438089",
+        "title": "🤔改了个弹窗层级，却把悬浮球改“飞”了？",
+        "description": "作者: 古茗前端团队（413 阅读）",
+        "heat_label": "热度值 270",
+        "url": "https://juejin.cn/post/7716008835848814618",
         "rank": 12,
         "summary": {
-          "title_zh": "国产SOTA模型涌现引发技术圈讨论",
+          "title_zh": "掘金：修改弹窗层级导致悬浮球错位的技术复盘",
           "category": "AI与科技",
-          "one_liner": "掘金社区热议国产大模型表现超越部分海外模型，挑战Claude地位。",
-          "why_hot": "随着国产大模型迭代加速，其在中文场景及特定任务上的性能已接近甚至超过Claude等海外头部模型。开发者社区关注点从单纯对标转向实际生产力落地，引发了对技术自主性与性价比的热议。",
+          "one_liner": "前端团队分享了一个因调整CSS层级导致悬浮球位置异常的Bug排查与解决过程。",
+          "why_hot": "这是前端开发中常见的Z-index层级管理难题，具有极强的实操参考价值。团队以幽默标题吸引眼球，分享从问题发现到根源分析的全流程，帮助开发者规避类似坑点，因此热度较高。",
           "top_comment_zh": "",
           "tags": [
-            "国产大模型",
-            "AI竞争",
-            "技术自主",
-            "Claude"
+            "前端",
+            "CSS",
+            "Bug排查"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-07T08:55:33.810875+00:00"
+          "updated_at": "2026-12-08T11:16:14.192462+00:00"
         }
       }
     ]

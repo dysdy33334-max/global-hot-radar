@@ -522,5 +522,246 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-07T08:55:33.810875+00:00"
+  },
+  "global-50d99d46ac4f": {
+    "title_zh": "HN博主六位数数学成就引热议",
+    "category": "AI与科技",
+    "one_liner": "一位长期分享数学见解的博主因六年深耕获社区高度认可。",
+    "why_hot": "该博主以严谨著称，其长期博客内容深受程序员喜爱。此次回顾其六年数学之旅，展示了技术人坚持深度学习的价值，引发共鸣。",
+    "top_comment_zh": "恭喜取得卓越成就。我关注你的博客已久，对你严谨的数学阐述印象深刻，现在明白了严谨背后的原因。",
+    "tags": [
+      "HackerNews",
+      "数学",
+      "深度学习"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:15:56.833996+00:00"
+  },
+  "global-3f7d429a9f53": {
+    "title_zh": "HN热议：纯粹学习是否浪费时间",
+    "category": "AI与科技",
+    "one_liner": "技术社区探讨在不为即时变现时，纯粹探索知识的价值。",
+    "why_hot": "在AI工具泛滥导致“即时产出”门槛降低的背景下，人们开始反思长期主义学习。高赞观点认为，在容易跳过学习的时代，自我驱动的学习最具价值。",
+    "top_comment_zh": "纯粹为学习而学习可能是最有价值的，尤其在容易跳过的时代。我常想写篇短文论述这一点。",
+    "tags": [
+      "终身学习",
+      "知识价值",
+      "技术反思"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:15:56.833996+00:00"
+  },
+  "global-82f07048bdf9": {
+    "title_zh": "数学家声称证明广义黎曼猜想",
+    "category": "科学前沿",
+    "one_liner": "Levent Alpöge公布1.3GB代码证明，宣称解决重大数学难题。",
+    "why_hot": "该证明采用形式化验证，规模巨大引发社区对“机器证明”可靠性的激烈讨论。2200多条评论聚焦于代码体量（1500万行）与人工审查的可行性。",
+    "top_comment_zh": "这些证明代码巨大，1.3GB约1500万行。需下载14个部分并构建验证，过程复杂。",
+    "tags": [
+      "黎曼猜想",
+      "形式化验证",
+      "数学突破"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:15:56.833996+00:00"
+  },
+  "baidu-0e067183e2a1": {
+    "title_zh": "国防部回应美方攻台能力言论",
+    "category": "国际时事",
+    "one_liner": "针对美方涉台军事言论，中方强调台湾问题是内部事务。",
+    "why_hot": "美方近期频繁释放解放军军事时间表信号，引发外界对台海局势的猜测。国防部强硬表态，明确反对干涉内政，舆情热度迅速攀升。",
+    "top_comment_zh": "",
+    "tags": [
+      "台海局势",
+      "中美关系",
+      "国防部"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:15:56.833996+00:00"
+  },
+  "v2ex-190a0f7391d5": {
+    "title_zh": "AI抹平代码差距引职场焦虑",
+    "category": "社会民生",
+    "one_liner": "开发者感慨AI让基础编码能力差距缩小，资深经验价值受冲击。",
+    "why_hot": "随着AI编程助手普及，初级工程师也能产出合格代码，传统“技术壁垒”模糊。社区讨论从技术转向职业竞争力，担忧底层原理积累失去即时回报。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI编程",
+      "职场焦虑",
+      "技术降维"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:15:56.833996+00:00"
+  },
+  "juejin-3fe3f07d0890": {
+    "title_zh": "开发者揭秘防止AI写十万行代码变烂的三大招",
+    "category": "AI与科技",
+    "one_liner": "分享利用配置文件、门禁和文档防止AI生成代码质量下降的经验。",
+    "why_hot": "随着AI编程普及，大规模代码生成后的维护痛点日益突出，该方案提供了可落地的工程化治理思路。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI编程",
+      "代码质量",
+      "工程实践"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:16:06.431540+00:00"
+  },
+  "baidu-7a88cff3c337": {
+    "title_zh": "特斯拉蔚来开启智驾收费引发热议",
+    "category": "商业财经",
+    "one_liner": "多家车企将智能驾驶转为付费服务，消费者质疑车企责任标准未同步提升。",
+    "why_hot": "智驾从免费转为收费涉及用户核心权益，市场聚焦车企是否在服务升级的同时承担了更高的安全与预警责任。",
+    "top_comment_zh": "",
+    "tags": [
+      "智能驾驶",
+      "商业策略",
+      "车企动态"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:16:06.431540+00:00"
+  },
+  "v2ex-28dc53019a12": {
+    "title_zh": "开发者抱怨苹果App上架成本过高",
+    "category": "产品工具",
+    "one_liner": "个人开发者吐槽苹果应用商店上架费用昂贵，生存空间被严重挤压。",
+    "why_hot": "高昂的平台准入费用触及中小开发者利益痛点，引发了对苹果生态垄断地位与商业策略的激烈讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "苹果生态",
+      "开发者",
+      "平台经济"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:16:06.431540+00:00"
+  },
+  "juejin-22efdb474d53": {
+    "title_zh": "前端开发者锐减但技术复杂度未降",
+    "category": "AI与科技",
+    "one_liner": "尽管前端岗位需求减少，技术栈更新加速，从业者的学习压力与生存难度依然巨大。",
+    "why_hot": "反映了2026年科技就业市场的结构性矛盾，即AI提效并未降低入门门槛，反而加剧了内卷。",
+    "top_comment_zh": "",
+    "tags": [
+      "前端开发",
+      "行业趋势",
+      "职场观察"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:16:06.431540+00:00"
+  },
+  "baidu-e6c880f96879": {
+    "title_zh": "人民日报盘点2026中国经济高频词",
+    "category": "商业财经",
+    "one_liner": "官方提炼六大经济热词，揭示中国产业迭代与向新向优发展的核心脉络。",
+    "why_hot": "作为权威媒体的年度经济风向标，这些热词高度浓缩了国家当前的政策重点与发展方向。",
+    "top_comment_zh": "",
+    "tags": [
+      "中国经济",
+      "政策风向",
+      "产业分析"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:16:06.431540+00:00"
+  },
+  "v2ex-7affef61f1ec": {
+    "title_zh": "V2EX热议：习惯用CLI工具是否被过度指责",
+    "category": "产品工具",
+    "one_liner": "开发者争论使用命令行工具是否等于“装逼”，引发社区关于工具偏好的激烈讨论。",
+    "why_hot": "在GUI主导的当下，CLI在服务器运维中的必要性常被忽视，导致技术圈出现工具鄙视链。帖子通过真实场景反驳偏见，戳中了许多开发者的痛点，引发了对技术包容性的共鸣。",
+    "top_comment_zh": "服务器和软路由没有图形环境，用终端管理是必然需求，这种习惯延续到个人电脑很自然，没必要扣帽子。",
+    "tags": [
+      "CLI",
+      "开发者",
+      "工具偏好"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:16:14.192462+00:00"
+  },
+  "baidu-4e0a72028c3e": {
+    "title_zh": "百度热搜：全国南北温差超60度引关注",
+    "category": "社会民生",
+    "one_liner": "12月8日全国南北最大温差超60℃，多地气温将创入秋后新低，引发公众对极端天气的关注。",
+    "why_hot": "黑龙江-29.8℃与海南30℃+形成巨大反差，直观展示了中国幅员辽阔下的气候差异。叠加湖南等地剧烈降温及未来持续低温预警，直接影响民众生活出行，故登上热搜榜首。",
+    "top_comment_zh": "",
+    "tags": [
+      "天气",
+      "温差",
+      "民生"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:16:14.192462+00:00"
+  },
+  "v2ex-24b5cd907466": {
+    "title_zh": "V2EX热议：大龄未婚女性退休后的生活状态",
+    "category": "社会民生",
+    "one_liner": "楼主询问55岁以上未婚女性退休后的生活细节，试图预判37岁未婚亲戚的未来养老状况。",
+    "why_hot": "在老龄化社会背景下，未婚无子女群体的养老问题日益受到关注。此话题打破了对单身女性的刻板印象，旨在通过真实案例探讨独立生活的可行性，引发对婚姻与养老关系的反思。",
+    "top_comment_zh": "",
+    "tags": [
+      "养老",
+      "单身女性",
+      "社会观察"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:16:14.192462+00:00"
+  },
+  "juejin-88191a788694": {
+    "title_zh": "掘金：修改弹窗层级导致悬浮球错位的技术复盘",
+    "category": "AI与科技",
+    "one_liner": "前端团队分享了一个因调整CSS层级导致悬浮球位置异常的Bug排查与解决过程。",
+    "why_hot": "这是前端开发中常见的Z-index层级管理难题，具有极强的实操参考价值。团队以幽默标题吸引眼球，分享从问题发现到根源分析的全流程，帮助开发者规避类似坑点，因此热度较高。",
+    "top_comment_zh": "",
+    "tags": [
+      "前端",
+      "CSS",
+      "Bug排查"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:16:14.192462+00:00"
+  },
+  "juejin-ba38bae33306": {
+    "title_zh": "掘金热议：Flutter Debug模式内存占用过高问题",
+    "category": "产品工具",
+    "one_liner": "开发者在掘金社区发起讨论，集中吐槽并寻求Flutter Debug模式下异常吃内存的解决方案。",
+    "why_hot": "Flutter作为流行的跨平台开发框架，其Debug模式在内存管理上长期被开发者诟病。该话题虽阅读量不高，但在特定技术圈层引发了共鸣，反映了社区对开发工具性能优化的强烈关注。",
+    "top_comment_zh": "",
+    "tags": [
+      "Flutter",
+      "开发工具",
+      "内存管理",
+      "技术讨论"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-08T11:16:14.192462+00:00"
   }
 }
