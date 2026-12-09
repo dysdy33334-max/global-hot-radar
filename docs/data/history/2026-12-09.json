@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T19:57:24.905783+08:00",
+  "site": {
+    "title": "全网热点情报雷达",
+    "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
+  },
+  "meta": {
+    "global_count": 6,
+    "cn_count": 10,
+    "global_engine": "last30days",
+    "ai_providers_used": [
+      "Agnes-AI"
+    ]
+  },
+  "sections": {
+    "global": [
+      {
+        "id": "global-67e586de2d5d",
+        "rank": 1,
+        "section": "global",
+        "topic": "NSA advises",
+        "why_spiking": "6 evidence items on hackernews generated 7,367 native interactions. NSA advises immediate transition to post-quantum cryptography",
+        "momentum": "building",
+        "velocity_score": 3633.38,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 2731,
+            "points": 4636
+          }
+        },
+        "top_comment": "\"From a separate press release, also dated today: > Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread...\" - RobinL",
+        "evidence_urls": [
+          "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "https://an.dywa.ng/ecc.html",
+          "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+          "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/"
+        ],
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "NSA紧急建议企业迁移至后量子加密",
+          "category": "AI与科技",
+          "one_liner": "美国国安局发布指南，警告量子计算机可能破解当前主流加密算法，要求立即行动。",
+          "why_hot": "NSA指出量子计算进步正在威胁现有RSA等公钥体系，但强调并非即时全面危机，需分阶段迁移。此举引发技术圈对算法升级成本、兼容性及“收获现在解密未来”风险的大规模讨论。",
+          "top_comment_zh": "另一份声明提到，经咨询科技公司，当前SI进展并不构成即时且普遍的威胁。",
+          "tags": [
+            "量子加密",
+            "网络安全",
+            "NSA"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:57:51.759543+00:00"
+        }
+      },
+      {
+        "id": "global-4a9bbb17fbde",
+        "rank": 2,
+        "section": "global",
+        "topic": "Ten HN",
+        "why_spiking": "6 evidence items on hackernews generated 2,692 native interactions. Tell HN: Ten years ago I asked HN for help",
+        "momentum": "building",
+        "velocity_score": 2064.4,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 618,
+            "points": 2074
+          }
+        },
+        "top_comment": "\"Thanks for getting this out. Especially the struggles finding help with mental health issues. During my time in university, I struggled each fall with a 2-4 week seasonal \"down\" and thought that...\" - sdoering",
+        "evidence_urls": [
+          "https://news.ycombinator.com/item?id=50805617",
+          "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
+          "https://ecohustler.com/article/one-corporation-to-pollute-them-all/",
+          "https://riddle.press/jaron-lanier-saw-it-all-coming/",
+          "https://eualts.com/microsoft-365-alternatives-from-europe"
+        ],
+        "url": "https://news.ycombinator.com/item?id=50805617",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "HN用户回顾十年求助经历获热烈回应",
+          "category": "社会民生",
+          "one_liner": "一名用户分享十年前在HN寻求心理帮助的经历，引发社区共鸣。",
+          "why_hot": "作者回忆十年前因心理健康问题求助未果的痛苦，如今再次发帖分享。该帖因触及技术人群普遍面临的心理健康困境及社区互助机制，激发大量用户分享类似经历，体现HN社区的人文关怀。",
+          "top_comment_zh": "感谢发布。特别是寻找心理健康帮助时的挣扎。大学期间，我每个秋天都会经历2-4周的季节性低落...。",
+          "tags": [
+            "心理健康",
+            "社区故事",
+            "HackerNews"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:57:51.759543+00:00"
+        }
+      },
+      {
+        "id": "global-6dd20ad9d5d4",
+        "rank": 3,
+        "section": "global",
+        "topic": "Nvidia Reinstates Jensen Huang as CEO",
+        "why_spiking": "6 evidence items on hackernews generated 8,463 native interactions. Nvidia Reinstates Jensen Huang as CEO",
+        "momentum": "building",
+        "velocity_score": 2052.64,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 3846,
+            "points": 4617
+          }
+        },
+        "top_comment": "\"Some takes (and from talking to nvidia people): - Delaware precedent in Caremark has a very high bar for culpability of boards in matters like this. So I suspect the combination of DoJ saying they...\" - icyfox",
+        "evidence_urls": [
+          "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+          "https://www.reuters.com/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23",
+          "https://www.bloomberg.com/news/articles/2026-11-23/nvidia-reinstates-jensen-huang-as-ceo-with-government-input",
+          "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "https://www.ft.com/content/08914b05-bbfa-478d-b38a-549acfc1aae6"
+        ],
+        "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "英伟达正式任命黄仁勋回归CEO职位",
+          "category": "商业财经",
+          "one_liner": "英伟达官方确认黄仁勋重新担任CEO，终结此前管理不确定性。",
+          "why_hot": "此前关于黄仁勋职务调整的传言引发市场波动，此次官方明确其回归CEO角色。社区讨论聚焦于美国司法部调查、特拉华州法律先例以及董事会问责标准，分析此举对股价及公司治理的影响。",
+          "top_comment_zh": "一些看法（与英伟达内部人士交谈后）：特拉华州Caremark先例对董事会问责标准极高。因此，结合司法部说法...。",
+          "tags": [
+            "英伟达",
+            "黄仁勋",
+            "公司治理"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:57:51.759543+00:00"
+        }
+      },
+      {
+        "id": "global-2e24cba906f7",
+        "rank": 4,
+        "section": "global",
+        "topic": "Nano Banana 3",
+        "why_spiking": "6 evidence items on hackernews generated 2,141 native interactions. Nano Banana 3",
+        "momentum": "building",
+        "velocity_score": 1897.21,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 620,
+            "points": 1521
+          }
+        },
+        "top_comment": "\"I asked it to generate a diagram of cars doing a zipper merge (on gemini.google.com, using Hydrogen, and as I clicked through something about Nano Banana 3, I assume it handed off the image...\" - scottlamb",
+        "evidence_urls": [
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+          "https://viktorkrapivin.com/blog/nano5g-priv-prvd",
+          "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "https://github.com/nfzerox/iOSOniPodNano"
+        ],
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "谷歌Nano Banana 3模型技术解析",
+          "category": "AI与科技",
+          "one_liner": "社区深入探讨谷歌Nano Banana 3在图像生成与代码理解上的新特性。",
+          "why_hot": "用户发现Nano Banana 3在处理复杂图表（如车辆合流示意）时表现优异，推测其底层涉及Gemini模型的协同工作。帖子聚焦于该模型在视觉理解与生成任务中的具体能力突破及内部架构推测。",
+          "top_comment_zh": "我让它生成一张汽车拉链合流的图表（在gemini.google.com上，使用Hydrogen，当我点击Nano Banana 3相关内容时，我假设它移交了图像...）。",
+          "tags": [
+            "谷歌",
+            "图像生成",
+            "Gemini"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:57:51.759543+00:00"
+        }
+      },
+      {
+        "id": "global-0d4dc3977289",
+        "rank": 5,
+        "section": "global",
+        "topic": "Donald Knuth lecture Claude Art",
+        "why_spiking": "2 evidence items on hackernews generated 1,505 native interactions. On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "momentum": "new-this-week",
+        "velocity_score": 1596.29,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 592,
+            "points": 913
+          }
+        },
+        "top_comment": "\"> Don and his peers, acting as the corresponding secretaries for their bots Humbling, but more essential than ever. Even before AI it was clear that the higher you go, the less you \"do\"; instead...\" - w10-1",
+        "evidence_urls": [
+          "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "https://www.oblomovka.com/wp/2026/12/03/donald-knuth-near-the-end/"
+        ],
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "图灵奖得主Knuth谈AI与编程艺术",
+          "category": "AI与科技",
+          "one_liner": "Donald Knuth发表演讲，探讨Claude AI对计算机编程艺术的影响。",
+          "why_hot": "计算机科学先驱Knuth从“编程艺术”角度审视AI伴侣（如Claude），认为AI角色类似于秘书。讨论集中在AI是否降低了高级编程门槛，以及人类在高层设计中的核心地位是否依然不可取代。",
+          "top_comment_zh": "> 唐（Knuth）和他的同伴，作为他们机器人秘书的对应角色。虽然卑微，但比以往任何时候都更不可或缺。甚至在AI出现之前...。",
+          "tags": [
+            "Donald Knuth",
+            "AI编程",
+            "计算机科学"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:57:51.759543+00:00"
+        }
+      },
+      {
+        "id": "global-84afdd81291d",
+        "rank": 6,
+        "section": "global",
+        "topic": "burned out",
+        "why_spiking": "3 evidence items on hackernews generated 1,457 native interactions. Ask HN: I'm burned out",
+        "momentum": "building",
+        "velocity_score": 1538.91,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 515,
+            "points": 942
+          }
+        },
+        "top_comment": "\"I suffered with some pretty severe burnout about 6 years ago. What really helped me was learning to keep my work in a box. Not only in terms of hours spent on it, but also in terms of how much I...\" - retrac98",
+        "evidence_urls": [
+          "https://news.ycombinator.com/item?id=50808749",
+          "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/",
+          "https://www.metafilter.com/214064/Gas-Town-Burned-Down"
+        ],
+        "url": "https://news.ycombinator.com/item?id=50808749",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "HN热议职场倦怠，开发者寻求职业平衡",
+          "category": "综合热点",
+          "one_liner": "程序员社区爆发“职业倦怠”话题，900多赞讨论如何切割工作与生活的界限。",
+          "why_hot": "随着科技行业节奏加快，大量开发者面临身心透支。Hacker News上此帖互动量巨大，核心在于大家共同反思如何在高强度工作中保留生活边界，不仅是时间管理，更是心态隔离。",
+          "top_comment_zh": "我六年前曾严重倦怠，后来学会把工作‘装进盒子’：不仅限制工作时间，更要限制心理投入程度，下班即切换身份，这是自救的关键。",
+          "tags": [
+            "职场倦怠",
+            "程序员文化",
+            "心理健康"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:57:57.537830+00:00"
+        }
+      }
+    ],
+    "cn": [
+      {
+        "id": "baidu-ff71e126a6aa",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "涉案金额超22亿 杨有林被执行死刑",
+        "description": "12月9日上午，经最高人民法院核准，江苏省常州市中级人民法院依法对南京经济技术开发区管委会原常务副主任杨有林执行死刑。此前，杨有林因受贿罪等数罪并罚于2026年7月被一审判处死刑，9月二审维持原判。最高法复核确认，其非法收受财物折合人民币22.14亿余元。",
+        "heat_label": "热度 733万",
+        "url": "https://www.baidu.com/s?wd=%E6%B6%89%E6%A1%88%E9%87%91%E9%A2%9D%E8%B6%8522%E4%BA%BF+%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 1,
+        "summary": {
+          "title_zh": "涉案22亿杨有林被执行死刑，反腐震慑力强",
+          "category": "国际时事",
+          "one_liner": "南京经开区原高管杨有林因受贿22.14亿元被核准执行死刑。",
+          "why_hot": "该案金额巨大且判决迅速，成为2026年反腐高压态势的标志性案例。公众关注点在于巨额贪腐对地方经济的破坏，以及司法系统对此类特大案件的快速终结，彰显了“零容忍”态度。",
+          "top_comment_zh": "",
+          "tags": [
+            "反腐",
+            "死刑",
+            "司法公正"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:57:57.537830+00:00"
+        }
+      },
+      {
+        "id": "v2ex-4f3a0b89392e",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "2026 年我买到的 36 件好东西分享",
+        "description": "节点: 分享发现｜刚好快到年尾了，想着来整理一下 2026 年我买到的值得买好东西，分享给大伙，想到哪个说那个，纯手打居然整理了 2 小时，欢迎瞅瞅，当然也非常欢迎你评论你买到的好东西，我很需要！ <img src=\"https://i.v2ex.co/1Ow80e2u.png\" width=\"800\" /> ## 电子设备 1. MacBook Pro 16 英寸 M5 Pro，假如需要说今年我买到的最有价值的产品应该是这个黑色的吃饭家伙，选的 48G + 1T，还是那句话，假如你买自己的主力机，一定要买自己力所能及再高一点点的，早买早享受，我现在后悔没有买 2T 版本，当时 3 月左右买的，现在居然涨价了很多。 2. iPhone Air，假如让我推荐最喜欢的手机，截止到现在，我还是会说是 Air，在没有出之前，一直在寻觅各种薄、轻、手感舒服的手机，假如你是工程师，不喜欢拍照、不喜欢看视频，愿意为了手感",
+        "heat_label": "124 条回复",
+        "url": "https://www.v2ex.com/t/1263275",
+        "rank": 2,
+        "summary": {
+          "title_zh": "V2EX年终好物分享：M5 Pro与Air手机受追捧",
+          "category": "产品工具",
+          "one_liner": "开发者社区年终盘点，M5 Pro笔记本与iPhone Air因性价比与手感获好评。",
+          "why_hot": "年尾是消费决策高峰期，该帖通过真实用户“早买早享受”及“配置后悔药”等细节，引发了关于硬件升级策略的共鸣。特别是针对工程师群体的推荐（如轻薄手感），精准击中了特定用户痛点。",
+          "top_comment_zh": "",
+          "tags": [
+            "年终好物",
+            "苹果产品",
+            "数码生活"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:57:57.537830+00:00"
+        }
+      },
+      {
+        "id": "juejin-e3311b8e8b44",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "前端html转pdf分页问题终极解决方案，已开源",
+        "description": "作者: 刘发财（1856 阅读）",
+        "heat_label": "热度值 981",
+        "url": "https://juejin.cn/post/7716747988887453747",
+        "rank": 3,
+        "summary": {
+          "title_zh": "开源方案解决前端HTML转PDF分页难题",
+          "category": "AI与科技",
+          "one_liner": "开发者开源终极方案，攻克网页转PDF时的分页错位技术痛点。",
+          "why_hot": "HTML转PDF在企业报表、电子票证场景中需求旺盛，但分页逻辑复杂。该开源项目直击痛点，提供了成熟解法，因而迅速在掘金等开发者社区获得关注与阅读，体现了技术社区的互助属性。",
+          "top_comment_zh": "",
+          "tags": [
+            "前端开发",
+            "开源项目",
+            "PDF处理"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:57:57.537830+00:00"
+        }
+      },
+      {
+        "id": "baidu-f5423c6e55e7",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "“茶楼伤人案致9死通报”系伪造",
+        "description": "近日，网传简阳茶楼伤人事件伪造警情通报，夸大伤亡人数。官方通报公布真实情况，嫌疑人已被刑拘，请勿传播虚假消息。",
+        "heat_label": "热度 685万",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%8C%B6%E6%A5%BC%E4%BC%A4%E4%BA%BA%E6%A1%88%E8%87%B49%E6%AD%BB%E9%80%9A%E6%8A%A5%E2%80%9D%E7%B3%BB%E4%BC%AA%E9%80%A0&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 4,
+        "summary": {
+          "title_zh": "简阳茶楼伤人案通报被证伪，官方辟谣",
+          "category": "社会民生",
+          "one_liner": "网传“9死”通报系伪造，官方澄清真实案情，嫌疑人已被刑拘。",
+          "why_hot": "网络谣言夸大为“9死”引发恐慌，官方迅速介入辟谣，强调嫌疑人已拘且勿传假消息。此事反映了公众对突发暴力事件的敏感度，以及虚假信息传播的速度与危害，引发对谣言治理的热议。",
+          "top_comment_zh": "",
+          "tags": [
+            "谣言辟谣",
+            "公共安全",
+            "简阳"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:57:57.537830+00:00"
+        }
+      },
+      {
+        "id": "v2ex-f7907789f414",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "大厂迎来大破解时代",
+        "description": "节点: 信息安全｜RT，我司以及我知道的大厂，最近都在遭受攻击，xss、SQL 注入等等各种手段层出不穷，据我所知，腾讯、得物以及顺丰的一部分业务组，停止业务开发，全面投入安全修复。 据我所知有不少大厂已经产生资损，内部已经开始处理人了。 我们最近被备受网安的人拷打，每天早上一来就是一封邮件发过来，然后吭哧吭哧开始改，改完紧急上线，太难了，大伙有同感吗？",
+        "heat_label": "97 条回复",
+        "url": "https://www.v2ex.com/t/1263180",
+        "rank": 5,
+        "summary": {
+          "title_zh": "大厂频遭黑客攻击，安全修复成常态",
+          "category": "AI与科技",
+          "one_liner": "腾讯、顺丰等大厂暂停开发全力修补漏洞，资损引发内部问责。",
+          "why_hot": "近期网络安全事件激增，XSS和SQL注入等基础漏洞被大规模利用，导致多家头部企业被迫停止业务开发进行全面整改。内部对资损责任追究严厉，开发人员每日面对大量安全邮件压力，引发技术圈对安全与开发效率平衡的广泛共鸣。",
+          "top_comment_zh": "",
+          "tags": [
+            "网络安全",
+            "大厂动态",
+            "技术风险"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:58:03.882538+00:00"
+        }
+      },
+      {
+        "id": "juejin-22efdb474d53",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "写页面的人变少了，但前端并没有变简单：写在 2026 年末",
+        "description": "作者: 纯爱掌门人（1529 阅读）",
+        "heat_label": "热度值 864",
+        "url": "https://juejin.cn/post/7716419425365475354",
+        "rank": 6,
+        "summary": {
+          "title_zh": "前端开发者锐减但技术复杂度未降",
+          "category": "AI与科技",
+          "one_liner": "尽管前端岗位需求减少，技术栈更新加速，从业者的学习压力与生存难度依然巨大。",
+          "why_hot": "反映了2026年科技就业市场的结构性矛盾，即AI提效并未降低入门门槛，反而加剧了内卷。",
+          "top_comment_zh": "",
+          "tags": [
+            "前端开发",
+            "行业趋势",
+            "职场观察"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-08T11:16:06.431540+00:00"
+        }
+      },
+      {
+        "id": "v2ex-a48236853074",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "还是遇到罗技 G304 的微动坏掉的问题了，修还是换？",
+        "description": "节点: 问与答｜买之前听说过，但是觉得大厂应该还好吧？之前用过他家那种迷你小鼠标，好些年都没有坏，想着换个大点的。 然后买了 304，也没有太高强度使用，不打游戏，放单位工作用了一年，然后就放家里周末和晚上偶尔用一会。 昨晚就发现左键偶尔不灵，然后过一会就是偶尔才灵一会了。 然后想换线，发现这款鼠标似乎成了“公模”了，市面好些品牌都有差不多的，充电款的不少，价格也不贵。",
+        "heat_label": "84 条回复",
+        "url": "https://www.v2ex.com/t/1263224",
+        "rank": 7,
+        "summary": {
+          "title_zh": "罗技G304微动失灵，用户纠结修换抉择",
+          "category": "产品工具",
+          "one_liner": "经典游戏鼠标G304使用一年微动故障，公模产品泛滥让用户犹豫。",
+          "why_hot": "罗技G304虽为经典款但微动寿命较短的问题再次引发热议。用户发现市面上大量低成本公模鼠标功能相似且价格更低，导致对大牌溢价的质疑，社区讨论焦点集中在是否值得维修或转向高性价比替代品。",
+          "top_comment_zh": "",
+          "tags": [
+            "外设数码",
+            "性价比",
+            "罗技"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:58:03.882538+00:00"
+        }
+      },
+      {
+        "id": "juejin-43daddcbb658",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "Three.js 实现 3D 汽车交互2.0版本",
+        "description": "作者: Mh（897 阅读）",
+        "heat_label": "热度值 495",
+        "url": "https://juejin.cn/post/7715804550073974803",
+        "rank": 8,
+        "summary": {
+          "title_zh": "Three.js打造3D汽车交互体验2.0",
+          "category": "AI与科技",
+          "one_liner": "开发者利用Three.js升级3D汽车交互效果，展示前端可视化新玩法。",
+          "why_hot": "该教程展示了如何利用WebGL技术实现更复杂的3D汽车交互场景，属于前端开发进阶内容。在Web3D趋势下，此类提升视觉表现力的技术实践受到前端工程师关注，旨在探索浏览器中实现高保真3D交互的可能性。",
+          "top_comment_zh": "",
+          "tags": [
+            "前端开发",
+            "Three.js",
+            "Web3D"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:58:03.882538+00:00"
+        }
+      },
+      {
+        "id": "v2ex-61529c562945",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "要去香港工作了",
+        "description": "节点: 职场话题｜最近有一个去香港工作的机会，通过专才过去 目前谈的是每周去香港一两天，其他时间远程办公 专才签证申请中 咨询一下站里的各位大佬，除了工作本身 专才签证有什么额外利益可以攫取吗",
+        "heat_label": "83 条回复",
+        "url": "https://www.v2ex.com/t/1263223",
+        "rank": 9,
+        "summary": {
+          "title_zh": "专才签证赴港工作，探询潜在福利",
+          "category": "社会民生",
+          "one_liner": "员工获港专才签证机会，远程结合线下模式，咨询额外政策红利。",
+          "why_hot": "随着港粤两地人才流动增加，专才签证的性价比成为职场热点。用户关注除薪资外的政策福利，如税务优势、公共服务获取等。这种混合办公模式及跨境工作的细节咨询，反映了当前人才寻求地域多元化发展的趋势。",
+          "top_comment_zh": "",
+          "tags": [
+            "职场流动",
+            "香港工作",
+            "签证政策"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:58:03.882538+00:00"
+        }
+      },
+      {
+        "id": "juejin-fe545b655cd0",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "IntelliJ IDEA卡成狗，OpenIdea或许是开发者的第二选择",
+        "description": "作者: SimonKing（794 阅读）",
+        "heat_label": "热度值 432",
+        "url": "https://juejin.cn/post/7716491160890310694",
+        "rank": 10,
+        "summary": {
+          "title_zh": "IDEA卡顿严重，OpenIdea或成备选方案",
+          "category": "产品工具",
+          "one_liner": "IntelliJ IDEA性能问题频发，开源替代方案OpenIdea受关注。",
+          "why_hot": "IntelliJ IDEA作为Java开发主流工具，近期因内存占用高、卡顿问题频繁被吐槽。社区开始探索基于开源内核的替代方案OpenIdea，讨论其能否在保持功能兼容的同时提供更佳性能，引发了对开发工具选型的新一轮讨论。",
+          "top_comment_zh": "",
+          "tags": [
+            "开发工具",
+            "Java开发",
+            "开源软件"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-09T11:58:03.882538+00:00"
+        }
+      }
+    ]
+  }
+}
