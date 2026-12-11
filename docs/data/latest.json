@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T23:45:12.809820+08:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:50:39.798150+08:00",
   "site": {
     "title": "全网热点情报雷达",
     "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
@@ -20,17 +20,17 @@
         "rank": 1,
         "section": "global",
         "topic": "GitHub Sponsors 1k 1k",
-        "why_spiking": "6 evidence items on hackernews generated 5,306 native interactions. GitHub Sponsors took a $1k fee on a $1k donation",
+        "why_spiking": "6 evidence items on hackernews generated 5,316 native interactions. GitHub Sponsors took a $1k fee on a $1k donation",
         "momentum": "building",
-        "velocity_score": 4748.67,
+        "velocity_score": 4759.28,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 1404,
-            "points": 3902
+            "comments": 1408,
+            "points": 3908
           }
         },
         "top_comment": "\"Hi, GitHub Staff again. We found a bug for a small number of one-time GitHub Sponsors payments that can cause maintainers to receive less than intended. We’re working on a fix and determining the...\" - avni5",
@@ -65,17 +65,17 @@
         "rank": 2,
         "section": "global",
         "topic": "Dario Amodei LLMs TRACE Act",
-        "why_spiking": "6 evidence items on hackernews generated 3,797 native interactions. Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+        "why_spiking": "6 evidence items on hackernews generated 4,033 native interactions. Dario Amodei wants to destroy open LLMs through the TRACE Act?",
         "momentum": "new-this-week",
-        "velocity_score": 4294.97,
+        "velocity_score": 4648.33,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 1270,
-            "points": 2527
+            "comments": 1371,
+            "points": 2662
           }
         },
         "top_comment": "\"This probably just gives confirmation of what many technical people already suspected: open-source, open-weight chinese models are now on-par with what was deemed as \"the frontier\" just, say, 6...\" - brunooliv",
@@ -151,48 +151,48 @@
         }
       },
       {
-        "id": "global-40279e7c84cd",
+        "id": "global-4a9bbb17fbde",
         "rank": 4,
         "section": "global",
-        "topic": "AI AI models",
-        "why_spiking": "6 evidence items on hackernews generated 2,306 native interactions. US govt and frontier AI labs plotting to kill off open-weight AI models?",
+        "topic": "Ten HN",
+        "why_spiking": "6 evidence items on hackernews generated 2,066 native interactions. Tell HN: Ten years ago I asked HN for help 2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to d",
         "momentum": "building",
-        "velocity_score": 2568.74,
+        "velocity_score": 1417.02,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 788,
-            "points": 1518
+            "comments": 366,
+            "points": 1700
           }
         },
-        "top_comment": "\"People should push back on hard on this. The race to create $100T super companies that dominate the world hinges on proprietary AI models. This would entrench them permanently. We should go the...\" - jacobgold",
+        "top_comment": "\"Thanks for getting this out. Especially the struggles finding help with mental health issues. During my time in university, I struggled each fall with a 2-4 week seasonal \"down\" and thought that...\" - sdoering",
         "evidence_urls": [
-          "https://openface.co/",
-          "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-          "https://gentable.ai/",
-          "https://thedataexchange.media/pete-warden-moonshine/",
-          "https://news.ycombinator.com/item?id=50471281"
+          "https://news.ycombinator.com/item?id=50805617",
+          "https://github.com/onlook-dev/onlook/",
+          "https://roadiecalling.com/",
+          "https://baxel.art",
+          "https://superdurable.io/"
         ],
-        "url": "https://openface.co/",
+        "url": "https://news.ycombinator.com/item?id=50805617",
         "origin": "last30days",
         "summary": {
-          "title_zh": "美政府与AI巨头谋划封杀开源权重模型",
-          "category": "AI与科技",
-          "one_liner": "传言美国多方合谋打压开源AI以巩固私有模型垄断",
-          "why_hot": "社区担忧政府与前沿实验室利益捆绑，试图通过限制开源权重来维持巨额估值与市场支配力。反对者认为这阻碍创新，主张开源是技术民主化与制衡巨头权力的关键。",
-          "top_comment_zh": "人们应强烈抵制，若AI超级巨头的崛起依赖专有模型垄断，这将成为永久固化的权力结构。",
+          "title_zh": "HN用户回顾十年求助经历获热烈回应",
+          "category": "社会民生",
+          "one_liner": "一名用户分享十年前在HN寻求心理帮助的经历，引发社区共鸣。",
+          "why_hot": "作者回忆十年前因心理健康问题求助未果的痛苦，如今再次发帖分享。该帖因触及技术人群普遍面临的心理健康困境及社区互助机制，激发大量用户分享类似经历，体现HN社区的人文关怀。",
+          "top_comment_zh": "感谢发布。特别是寻找心理健康帮助时的挣扎。大学期间，我每个秋天都会经历2-4周的季节性低落...。",
           "tags": [
-            "开源AI",
-            "行业垄断",
-            "政策博弈"
+            "心理健康",
+            "社区故事",
+            "HackerNews"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-11T15:45:50.588182+00:00"
+          "updated_at": "2026-12-09T11:57:51.759543+00:00"
         }
       }
     ],
@@ -229,7 +229,7 @@
         "section": "cn",
         "title": "求助，老公被裁后在家炒股一年",
         "description": "节点: 生活｜# 老公被裁后在家炒股一年了，劝也劝不动，自己又老想这事 ### 背景 30 岁，北漂程序员。之前我俩都上班，他在 🐻 厂做后端，base 还可以。去年赶上公司大规模毕业，他那个部门整个被砍了，到现在刚好一年没上班。 今年年初有了娃。我本来想着，先 gap 半年也行。我坐月子的时候他能搭把手，也能多陪陪娃，等过了这阵再出去找工作。 ### 现状 现在家务都是他在做，带娃婆婆带，他现在都在家炒股。这一年行情不好，也没挣到钱。找工作的事，他一直没考虑过。 我们在北京租房，没房贷车贷。他每个月会给我 1 万块当生活费，生活水平目前没有变化，开销应付得过来。 ### 我俩为什么聊不拢 **他觉得现在的日子能过，老家也有退路。** 他爸在老家给他过户了一套旧房子，在山河四省某个省会。按他的想法，以后有变化就回老家住，新房也不用买。他觉得上班不开心，现在能过，就不想再去琢磨找工作的事。他还说我太焦虑了",
-        "heat_label": "198 条回复",
+        "heat_label": "202 条回复",
         "url": "https://www.v2ex.com/t/1263917",
         "rank": 2,
         "summary": {
@@ -254,8 +254,8 @@
         "platform": "掘金",
         "section": "cn",
         "title": "Code Review？还Review个球啊！",
-        "description": "作者: why技术（1671 阅读）",
-        "heat_label": "热度值 954",
+        "description": "作者: why技术（1687 阅读）",
+        "heat_label": "热度值 972",
         "url": "https://juejin.cn/post/7717548407396532267",
         "rank": 3,
         "summary": {
@@ -307,7 +307,7 @@
         "section": "cn",
         "title": "刚在 x 上看到一个话题 你用的第一个代码编辑器是什么？",
         "description": "节点: 问与答｜看了一圈评论里都没看到 dreamweaver ![pupYmcV.png](https://s41.ax1x.com/2026/12/11/pupYmcV.png)",
-        "heat_label": "119 条回复",
+        "heat_label": "123 条回复",
         "url": "https://www.v2ex.com/t/1263831",
         "rank": 5,
         "summary": {
@@ -332,7 +332,7 @@
         "platform": "掘金",
         "section": "cn",
         "title": "为什么越来越多人用Kong？",
-        "description": "作者: 苏三说技术（1102 阅读）",
+        "description": "作者: 苏三说技术（1111 阅读）",
         "heat_label": "热度值 720",
         "url": "https://juejin.cn/post/7717485594670432266",
         "rank": 6,
@@ -354,29 +354,30 @@
         }
       },
       {
-        "id": "baidu-f30ebbd0df01",
+        "id": "baidu-8da45f402692",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "“老师难当”",
-        "description": "烟台科技学院一教师因学生在测验中玩手机、不服从管理，争执中师生互扇耳光，最终教师被解聘、学生留校察看。舆论同情教师，文章认为公众并非支持动手，而是担忧教师正当管教权缺乏制度保障。",
+        "title": "中国证监会出重拳 开出1.1亿元罚单",
+        "description": "12月11日晚，中国证监会发布消息，拟对杭州晶华微电子股份有限公司财务造假案罚款1.1亿元。经查，晶华微2022年相关披露文件虚增收入和利润，涉嫌欺诈发行。",
         "heat_label": "热度 752万",
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%80%81%E5%B8%88%E9%9A%BE%E5%BD%93%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E5%87%BA%E9%87%8D%E6%8B%B3+%E5%BC%80%E5%87%BA1.1%E4%BA%BF%E5%85%83%E7%BD%9A%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 7,
         "summary": {
-          "title_zh": "师生互扇耳光事件引发管教权热议",
-          "category": "社会民生",
-          "one_liner": "教师因制止学生违纪被解聘，舆论反思教师正当管教权缺位。",
-          "why_hot": "事件因极端且具象的冲突迅速引爆，公众愤怒点并非在于冲突本身，而在于法律与制度层面未能给予教师“正当防卫”或“合理管教”足够的保护，暴露出教育管理的现实困境。",
-          "top_comment_zh": "公众并非支持动手，而是担忧教师正当管教权缺乏制度保障，一旦遇到冲突，老师就成了“弱势群体”。",
+          "title_zh": "证监会拟对晶华微财务造假罚款1.1亿元",
+          "category": "商业财经",
+          "one_liner": "证监会通报拟罚款1.1亿元，重拳整治晶华微欺诈发行行为",
+          "why_hot": "12月11日晚，证监会通报拟对杭州晶华微电子股份有限公司财务造假案罚款1.1亿元。经查，该公司2022年披露文件虚增收入和利润，涉嫌欺诈发行。此消息因处罚金额巨大且体现监管从严态度，迅速引发资本市场关注。",
+          "top_comment_zh": "",
           "tags": [
-            "校园安全",
-            "师生纠纷",
-            "教师权益"
+            "证监会",
+            "财务造假",
+            "晶华微",
+            "1.1亿罚单"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-11T15:45:55.984264+00:00"
+          "updated_at": "2026-12-11T16:50:59.119339+00:00"
         }
       },
       {
@@ -385,7 +386,7 @@
         "section": "cn",
         "title": "上了 10 年班才发现 windows 可以快速复制绝对路径",
         "description": "节点: 程序员｜按住 shift+右键，右键菜单里面就会显示复制当前文件路径 然后我分享给同事，公司阵阵牛逼声此起彼伏 XD 不亚于前两年发现 win+v 的好用程度 还有什么比较好用的小技巧大家可以分享一下",
-        "heat_label": "115 条回复",
+        "heat_label": "116 条回复",
         "url": "https://www.v2ex.com/t/1263801",
         "rank": 8,
         "summary": {
@@ -410,8 +411,8 @@
         "platform": "掘金",
         "section": "cn",
         "title": "Android ProfilingManager ：一个 App 怎么把 ANR 降低 56%，P99 内存降低 35.5%？",
-        "description": "作者: 恋猫de小郭（598 阅读）",
-        "heat_label": "热度值 360",
+        "description": "作者: 恋猫de小郭（601 阅读）",
+        "heat_label": "热度值 369",
         "url": "https://juejin.cn/post/7716813283810541568",
         "rank": 9,
         "summary": {
@@ -463,7 +464,7 @@
         "section": "cn",
         "title": "请教一下海归入职地方国企的问题",
         "description": "节点: 职场话题｜### 请教这里的网友们一个回国工作的问题： ***** #### 我的基本情况： 毕业后一直在澳洲工作，现在做 IT 金融相关的 senior 职位，走技术线，工作年入有个 27+W 澳元，比不了国内的人工智能年入百万，不过在澳洲也还可以，就是税相当肉疼。 实际工作量非常轻松，平均每周的专注工作时间可能也就 4-6 个小时，当然还有一些推不开的会议，所以现状就是每天在岗大量划水，天天 vibe coding 自己的各种奇葩想法。 #### 国内工作邀约： 我现在有个回国工作的邀请，山东某地市的国企单位，算是泛金融行业，给个类似 chief ai officer 之类的职位，其实也就是个吉祥物，这个国企聊过之后听起来距离大规模使用 AI 很遥远，没什么大的管理权限，满足一下单位的人才引进要求，给的税前 60w 人民币左右。 #### 回国理由： * 人虽到中年，心态和体力上都还在线，愿意尝",
-        "heat_label": "97 条回复",
+        "heat_label": "98 条回复",
         "url": "https://www.v2ex.com/t/1263834",
         "rank": 11,
         "summary": {
