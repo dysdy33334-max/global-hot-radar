@@ -1,245 +1,4 @@
 {
-  "global-50d99d46ac4f": {
-    "title_zh": "HN博主六位数数学成就引热议",
-    "category": "AI与科技",
-    "one_liner": "一位长期分享数学见解的博主因六年深耕获社区高度认可。",
-    "why_hot": "该博主以严谨著称，其长期博客内容深受程序员喜爱。此次回顾其六年数学之旅，展示了技术人坚持深度学习的价值，引发共鸣。",
-    "top_comment_zh": "恭喜取得卓越成就。我关注你的博客已久，对你严谨的数学阐述印象深刻，现在明白了严谨背后的原因。",
-    "tags": [
-      "HackerNews",
-      "数学",
-      "深度学习"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:15:56.833996+00:00"
-  },
-  "global-3f7d429a9f53": {
-    "title_zh": "HN热议：纯粹学习是否浪费时间",
-    "category": "AI与科技",
-    "one_liner": "技术社区探讨在不为即时变现时，纯粹探索知识的价值。",
-    "why_hot": "在AI工具泛滥导致“即时产出”门槛降低的背景下，人们开始反思长期主义学习。高赞观点认为，在容易跳过学习的时代，自我驱动的学习最具价值。",
-    "top_comment_zh": "纯粹为学习而学习可能是最有价值的，尤其在容易跳过的时代。我常想写篇短文论述这一点。",
-    "tags": [
-      "终身学习",
-      "知识价值",
-      "技术反思"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:15:56.833996+00:00"
-  },
-  "global-82f07048bdf9": {
-    "title_zh": "数学家声称证明广义黎曼猜想",
-    "category": "科学前沿",
-    "one_liner": "Levent Alpöge公布1.3GB代码证明，宣称解决重大数学难题。",
-    "why_hot": "该证明采用形式化验证，规模巨大引发社区对“机器证明”可靠性的激烈讨论。2200多条评论聚焦于代码体量（1500万行）与人工审查的可行性。",
-    "top_comment_zh": "这些证明代码巨大，1.3GB约1500万行。需下载14个部分并构建验证，过程复杂。",
-    "tags": [
-      "黎曼猜想",
-      "形式化验证",
-      "数学突破"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:15:56.833996+00:00"
-  },
-  "baidu-0e067183e2a1": {
-    "title_zh": "国防部回应美方攻台能力言论",
-    "category": "国际时事",
-    "one_liner": "针对美方涉台军事言论，中方强调台湾问题是内部事务。",
-    "why_hot": "美方近期频繁释放解放军军事时间表信号，引发外界对台海局势的猜测。国防部强硬表态，明确反对干涉内政，舆情热度迅速攀升。",
-    "top_comment_zh": "",
-    "tags": [
-      "台海局势",
-      "中美关系",
-      "国防部"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:15:56.833996+00:00"
-  },
-  "v2ex-190a0f7391d5": {
-    "title_zh": "AI抹平代码差距引职场焦虑",
-    "category": "社会民生",
-    "one_liner": "开发者感慨AI让基础编码能力差距缩小，资深经验价值受冲击。",
-    "why_hot": "随着AI编程助手普及，初级工程师也能产出合格代码，传统“技术壁垒”模糊。社区讨论从技术转向职业竞争力，担忧底层原理积累失去即时回报。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI编程",
-      "职场焦虑",
-      "技术降维"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:15:56.833996+00:00"
-  },
-  "juejin-3fe3f07d0890": {
-    "title_zh": "开发者揭秘防止AI写十万行代码变烂的三大招",
-    "category": "AI与科技",
-    "one_liner": "分享利用配置文件、门禁和文档防止AI生成代码质量下降的经验。",
-    "why_hot": "随着AI编程普及，大规模代码生成后的维护痛点日益突出，该方案提供了可落地的工程化治理思路。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI编程",
-      "代码质量",
-      "工程实践"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:16:06.431540+00:00"
-  },
-  "baidu-7a88cff3c337": {
-    "title_zh": "特斯拉蔚来开启智驾收费引发热议",
-    "category": "商业财经",
-    "one_liner": "多家车企将智能驾驶转为付费服务，消费者质疑车企责任标准未同步提升。",
-    "why_hot": "智驾从免费转为收费涉及用户核心权益，市场聚焦车企是否在服务升级的同时承担了更高的安全与预警责任。",
-    "top_comment_zh": "",
-    "tags": [
-      "智能驾驶",
-      "商业策略",
-      "车企动态"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:16:06.431540+00:00"
-  },
-  "v2ex-28dc53019a12": {
-    "title_zh": "开发者抱怨苹果App上架成本过高",
-    "category": "产品工具",
-    "one_liner": "个人开发者吐槽苹果应用商店上架费用昂贵，生存空间被严重挤压。",
-    "why_hot": "高昂的平台准入费用触及中小开发者利益痛点，引发了对苹果生态垄断地位与商业策略的激烈讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "苹果生态",
-      "开发者",
-      "平台经济"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:16:06.431540+00:00"
-  },
-  "juejin-22efdb474d53": {
-    "title_zh": "前端开发者锐减但技术复杂度未降",
-    "category": "AI与科技",
-    "one_liner": "尽管前端岗位需求减少，技术栈更新加速，从业者的学习压力与生存难度依然巨大。",
-    "why_hot": "反映了2026年科技就业市场的结构性矛盾，即AI提效并未降低入门门槛，反而加剧了内卷。",
-    "top_comment_zh": "",
-    "tags": [
-      "前端开发",
-      "行业趋势",
-      "职场观察"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:16:06.431540+00:00"
-  },
-  "baidu-e6c880f96879": {
-    "title_zh": "人民日报盘点2026中国经济高频词",
-    "category": "商业财经",
-    "one_liner": "官方提炼六大经济热词，揭示中国产业迭代与向新向优发展的核心脉络。",
-    "why_hot": "作为权威媒体的年度经济风向标，这些热词高度浓缩了国家当前的政策重点与发展方向。",
-    "top_comment_zh": "",
-    "tags": [
-      "中国经济",
-      "政策风向",
-      "产业分析"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:16:06.431540+00:00"
-  },
-  "v2ex-7affef61f1ec": {
-    "title_zh": "V2EX热议：习惯用CLI工具是否被过度指责",
-    "category": "产品工具",
-    "one_liner": "开发者争论使用命令行工具是否等于“装逼”，引发社区关于工具偏好的激烈讨论。",
-    "why_hot": "在GUI主导的当下，CLI在服务器运维中的必要性常被忽视，导致技术圈出现工具鄙视链。帖子通过真实场景反驳偏见，戳中了许多开发者的痛点，引发了对技术包容性的共鸣。",
-    "top_comment_zh": "服务器和软路由没有图形环境，用终端管理是必然需求，这种习惯延续到个人电脑很自然，没必要扣帽子。",
-    "tags": [
-      "CLI",
-      "开发者",
-      "工具偏好"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:16:14.192462+00:00"
-  },
-  "baidu-4e0a72028c3e": {
-    "title_zh": "百度热搜：全国南北温差超60度引关注",
-    "category": "社会民生",
-    "one_liner": "12月8日全国南北最大温差超60℃，多地气温将创入秋后新低，引发公众对极端天气的关注。",
-    "why_hot": "黑龙江-29.8℃与海南30℃+形成巨大反差，直观展示了中国幅员辽阔下的气候差异。叠加湖南等地剧烈降温及未来持续低温预警，直接影响民众生活出行，故登上热搜榜首。",
-    "top_comment_zh": "",
-    "tags": [
-      "天气",
-      "温差",
-      "民生"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:16:14.192462+00:00"
-  },
-  "v2ex-24b5cd907466": {
-    "title_zh": "V2EX热议：大龄未婚女性退休后的生活状态",
-    "category": "社会民生",
-    "one_liner": "楼主询问55岁以上未婚女性退休后的生活细节，试图预判37岁未婚亲戚的未来养老状况。",
-    "why_hot": "在老龄化社会背景下，未婚无子女群体的养老问题日益受到关注。此话题打破了对单身女性的刻板印象，旨在通过真实案例探讨独立生活的可行性，引发对婚姻与养老关系的反思。",
-    "top_comment_zh": "",
-    "tags": [
-      "养老",
-      "单身女性",
-      "社会观察"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:16:14.192462+00:00"
-  },
-  "juejin-88191a788694": {
-    "title_zh": "掘金：修改弹窗层级导致悬浮球错位的技术复盘",
-    "category": "AI与科技",
-    "one_liner": "前端团队分享了一个因调整CSS层级导致悬浮球位置异常的Bug排查与解决过程。",
-    "why_hot": "这是前端开发中常见的Z-index层级管理难题，具有极强的实操参考价值。团队以幽默标题吸引眼球，分享从问题发现到根源分析的全流程，帮助开发者规避类似坑点，因此热度较高。",
-    "top_comment_zh": "",
-    "tags": [
-      "前端",
-      "CSS",
-      "Bug排查"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:16:14.192462+00:00"
-  },
-  "juejin-ba38bae33306": {
-    "title_zh": "掘金热议：Flutter Debug模式内存占用过高问题",
-    "category": "产品工具",
-    "one_liner": "开发者在掘金社区发起讨论，集中吐槽并寻求Flutter Debug模式下异常吃内存的解决方案。",
-    "why_hot": "Flutter作为流行的跨平台开发框架，其Debug模式在内存管理上长期被开发者诟病。该话题虽阅读量不高，但在特定技术圈层引发了共鸣，反映了社区对开发工具性能优化的强烈关注。",
-    "top_comment_zh": "",
-    "tags": [
-      "Flutter",
-      "开发工具",
-      "内存管理",
-      "技术讨论"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-08T11:16:14.192462+00:00"
-  },
   "global-67e586de2d5d": {
     "title_zh": "NSA紧急建议企业迁移至后量子加密",
     "category": "AI与科技",
@@ -719,5 +478,229 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-10T14:51:20.779374+00:00"
+  },
+  "global-6cf22060f93a": {
+    "title_zh": "Amodei提议TRACE法案旨在限制开源LLM",
+    "category": "AI与科技",
+    "one_liner": "Anthropic CEO提议立法限制开源大模型以确保护城河",
+    "why_hot": "该提案引发技术圈对AI监管与开放性的激烈争论。许多人认为此举旨在通过政策手段遏制中国开源模型的崛起，维护美国头部实验室的垄断地位，反映出AI地缘政治竞争的白热化。",
+    "top_comment_zh": "这证实了技术人员的怀疑：中国开源模型已媲美前沿水平，美方正通过立法试图压制其影响力。",
+    "tags": [
+      "AI监管",
+      "开源模型",
+      "地缘政治"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:45:50.588182+00:00"
+  },
+  "global-40279e7c84cd": {
+    "title_zh": "美政府与AI巨头谋划封杀开源权重模型",
+    "category": "AI与科技",
+    "one_liner": "传言美国多方合谋打压开源AI以巩固私有模型垄断",
+    "why_hot": "社区担忧政府与前沿实验室利益捆绑，试图通过限制开源权重来维持巨额估值与市场支配力。反对者认为这阻碍创新，主张开源是技术民主化与制衡巨头权力的关键。",
+    "top_comment_zh": "人们应强烈抵制，若AI超级巨头的崛起依赖专有模型垄断，这将成为永久固化的权力结构。",
+    "tags": [
+      "开源AI",
+      "行业垄断",
+      "政策博弈"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:45:50.588182+00:00"
+  },
+  "baidu-cb91fef87366": {
+    "title_zh": "中国航展“胖妞”运输机成人气焦点",
+    "category": "综合热点",
+    "one_liner": "中国航展“胖妞”运输机因高人气与亲和形象走红",
+    "why_hot": "在第十六届中国航展上，“胖妞”以其亲民外形和高关注度吸引大量观众围观，成为现场热点。网友调侃其“害羞”，体现了公众对国产大型装备的关注度提升与情感投射，反映了民众民族自豪感的日常化表达。",
+    "top_comment_zh": "",
+    "tags": [
+      "中国航展",
+      "国产装备",
+      "公众情感"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:45:50.588182+00:00"
+  },
+  "v2ex-443fcf0e6c39": {
+    "title_zh": "程序员丈夫被裁后炒股一年引发焦虑争论",
+    "category": "社会民生",
+    "one_liner": "北漂程序员被裁后居家炒股一年，夫妻因职业观念冲突产生矛盾",
+    "why_hot": "该案例典型反映了当前就业寒冬下的职业选择焦虑与家庭内部价值观冲突。丈夫追求自由与退路，妻子担忧经济安全与未来不确定性，这种“躺平”与“上进”的拉锯战引发了大量职场人士与家庭群体的共鸣和讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "职场焦虑",
+      "就业寒冬",
+      "家庭关系"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:45:50.588182+00:00"
+  },
+  "juejin-48636832afbe": {
+    "title_zh": "程序员吐槽代码审查流于形式",
+    "category": "产品工具",
+    "one_liner": "开发者抱怨Code Review走过场，未能实质提升代码质量",
+    "why_hot": "该话题揭示了软件团队协作中的普遍痛点：代码审查往往沦为形式，缺乏深度反馈或机制支持。讨论聚焦于如何优化CR流程，利用AI辅助或调整文化以真正发挥其价值，而非仅仅作为签字手续。",
+    "top_comment_zh": "",
+    "tags": [
+      "代码审查",
+      "开发效率",
+      "团队协作"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:45:50.588182+00:00"
+  },
+  "baidu-6cc3a238ae2a": {
+    "title_zh": "中国粮食产量再创新高，稳超1.4万亿斤",
+    "category": "社会民生",
+    "one_liner": "官方数据显示全国粮食总产连三年站稳1.4万亿斤，增幅1.0%。",
+    "why_hot": "粮食安全是国民关注的核心议题。此次数据不仅刷新纪录，更证实了“大国粮仓”战略的持续成效，增强了公众对粮食供给安全的信心。",
+    "top_comment_zh": "",
+    "tags": [
+      "粮食安全",
+      "国民经济",
+      "统计局数据"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:45:55.984264+00:00"
+  },
+  "v2ex-9542c2eaf4a0": {
+    "title_zh": "程序员怀旧：首个代码编辑器竟是Dreamweaver",
+    "category": "AI与科技",
+    "one_liner": "X平台话题勾起前端开发者回忆，意外发现不少人的入门工具是视觉化编辑器。",
+    "why_hot": "技术工具迭代迅速，早期视觉化编辑器的盛行被当代纯代码编辑器用户视为“异类”，这种技术路径差异引发了程序员群体对于自身成长经历的趣味对比与自嘲。",
+    "top_comment_zh": "没想到评论区里居然没人用过Dreamweaver，它曾是无数前端新人接触代码的第一站。",
+    "tags": [
+      "开发者记忆",
+      "前端技术",
+      "工具演进"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:45:55.984264+00:00"
+  },
+  "juejin-03a7895b9a66": {
+    "title_zh": "Kong热度攀升，技术选型逻辑生变",
+    "category": "AI与科技",
+    "one_liner": "社区探讨为何越来越多团队选用Kong作为网关技术底座。",
+    "why_hot": "Kong作为老牌API网关近年热度不降反升，开发者正试图解构其在现代微服务与云原生架构中的独特优势，以理解技术选型趋势的底层逻辑。",
+    "top_comment_zh": "",
+    "tags": [
+      "API网关",
+      "微服务架构",
+      "技术选型"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:45:55.984264+00:00"
+  },
+  "baidu-f30ebbd0df01": {
+    "title_zh": "师生互扇耳光事件引发管教权热议",
+    "category": "社会民生",
+    "one_liner": "教师因制止学生违纪被解聘，舆论反思教师正当管教权缺位。",
+    "why_hot": "事件因极端且具象的冲突迅速引爆，公众愤怒点并非在于冲突本身，而在于法律与制度层面未能给予教师“正当防卫”或“合理管教”足够的保护，暴露出教育管理的现实困境。",
+    "top_comment_zh": "公众并非支持动手，而是担忧教师正当管教权缺乏制度保障，一旦遇到冲突，老师就成了“弱势群体”。",
+    "tags": [
+      "校园安全",
+      "师生纠纷",
+      "教师权益"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:45:55.984264+00:00"
+  },
+  "v2ex-e1639f9c4e64": {
+    "title_zh": "Windows隐藏快捷键：Shift+右键复制路径",
+    "category": "产品工具",
+    "one_liner": "十年老员工分享高效系统技巧，引发办公室阵阵惊叹与知识共享。",
+    "why_hot": "这个鲜为人知的系统原生快捷键直接戳中了程序员日常频繁操作路径的痛点，同事们的反应证实了其极高的实用价值与惊喜感，迅速在IT圈形成传播。",
+    "top_comment_zh": "Shift+右键直接出路径，效率提升神技，不比Win+V历史剪贴板弱，大家快试试！",
+    "tags": [
+      "Windows技巧",
+      "效率工具",
+      "办公秘籍"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:45:55.984264+00:00"
+  },
+  "juejin-a5d21d67df97": {
+    "title_zh": "Android ProfilingManager实战优化性能",
+    "category": "产品工具",
+    "one_liner": "开发者利用ProfilingManager显著降低App的ANR和内存峰值",
+    "why_hot": "该话题展示了Android新工具在性能调优中的实际效果，大幅改善应用稳定性，引发开发者关注与热议",
+    "top_comment_zh": "",
+    "tags": [
+      "Android开发",
+      "性能优化",
+      "技术分享"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:46:00.291324+00:00"
+  },
+  "baidu-320849b325fe": {
+    "title_zh": "高铁夹拖行事件引发安全讨论",
+    "category": "社会民生",
+    "one_liner": "女子高铁下车被门夹住遭拖行，人身安全引发广泛担忧",
+    "why_hot": "该事件展示了高铁运行中潜在的安全隐患，公众关注乘客安全及车站管理，引发广泛讨论与反思",
+    "top_comment_zh": "",
+    "tags": [
+      "高铁安全",
+      "社会事件",
+      "公共安全"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:46:00.291324+00:00"
+  },
+  "v2ex-f466dd08e367": {
+    "title_zh": "澳洲IT人回国加入国企抉择",
+    "category": "社会民生",
+    "one_liner": "澳洲资深IT人员考虑回国加入国企担任AI高管职位",
+    "why_hot": "海外人才回国加入国企的职位与待遇问题，反映就业市场与人才流动的变化趋势，引发共鸣与讨论",
+    "top_comment_zh": "",
+    "tags": [
+      "海外回国",
+      "国企就业",
+      "职场话题"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:46:00.291324+00:00"
+  },
+  "juejin-33e3dabbcbf3": {
+    "title_zh": "中医结合Three.js做3D天体模型",
+    "category": "科学前沿",
+    "one_liner": "中医师用Three.js制作3D天体模型探讨人体循环理论",
+    "why_hot": "传统中医与现代编程技术的结合新颖有趣，展示知识跨界融合，引发技术圈与传统医学爱好者的兴趣",
+    "top_comment_zh": "",
+    "tags": [
+      "中医",
+      "编程",
+      "创新"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:46:00.291324+00:00"
   }
 }

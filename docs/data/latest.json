@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T22:50:50.496280+08:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T23:45:12.809820+08:00",
   "site": {
     "title": "全网热点情报雷达",
     "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
   },
   "meta": {
-    "global_count": 5,
+    "global_count": 4,
     "cn_count": 12,
     "global_engine": "last30days",
     "ai_providers_used": [
@@ -16,43 +16,43 @@
   "sections": {
     "global": [
       {
-        "id": "global-6061863623f8",
+        "id": "global-155061265ec7",
         "rank": 1,
         "section": "global",
-        "topic": "NSA",
-        "why_spiking": "6 evidence items on hackernews generated 8,944 native interactions. The internet needs new locks. Don't let NSA pick them",
+        "topic": "GitHub Sponsors 1k 1k",
+        "why_spiking": "6 evidence items on hackernews generated 5,306 native interactions. GitHub Sponsors took a $1k fee on a $1k donation",
         "momentum": "building",
-        "velocity_score": 4969.7,
+        "velocity_score": 4748.67,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 3149,
-            "points": 5795
+            "comments": 1404,
+            "points": 3902
           }
         },
-        "top_comment": "\"From a separate press release, also dated today: > Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread...\" - RobinL",
+        "top_comment": "\"Hi, GitHub Staff again. We found a bug for a small number of one-time GitHub Sponsors payments that can cause maintainers to receive less than intended. We’re working on a fix and determining the...\" - avni5",
         "evidence_urls": [
-          "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "https://soghoian.net/blog/internet-needs-new-locks/",
-          "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-          "https://an.dywa.ng/ecc.html",
-          "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/"
+          "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "https://www.githubstatus.com/incidents/53t083fsgv4t",
+          "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "https://github.com/pocketbase/pocketbase/issues/7872",
+          "https://bauer.codes/post/2026/12/post-quantum-github-ssh/"
         ],
-        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
         "origin": "last30days",
         "summary": {
-          "title_zh": "NSA介入互联网安全标准引发争议",
-          "category": "国际时事",
-          "one_liner": "NSA对网络安全标准制定施加影响，技术社区担忧后门风险。",
-          "why_hot": "NSA在网络安全标准制定中的角色引发广泛讨论，技术社区担忧政府介入可能引入安全隐患，社区热议如何平衡国家安全与技术中立。",
-          "top_comment_zh": "来自同一份新闻稿：'我们的当前评估，在与这些科技公司协商后认为，最近的安全改进并不构成即时和广泛的威胁。'",
+          "title_zh": "GitHub Sponsors捐款收费争议",
+          "category": "产品工具",
+          "one_liner": "GitHub Sponsors对1000美元捐款收取1000美元手续费，引发开发者不满。",
+          "why_hot": "GitHub Sponsors的收费政策异常，社区质疑其合理性和透明度，讨论如何修正以恢复信任。",
+          "top_comment_zh": "哇，这太糟糕了。可能是某处计算错误，但这把GitHub置于一个难以理清的局面。如果他们要修复，有多少笔支付……",
           "tags": [
-            "网络安全",
-            "NSA",
-            "技术标准"
+            "GitHub",
+            "开源",
+            "收费政策"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
@@ -61,13 +61,58 @@
         }
       },
       {
-        "id": "global-1c2ad10e4833",
+        "id": "global-6cf22060f93a",
         "rank": 2,
         "section": "global",
+        "topic": "Dario Amodei LLMs TRACE Act",
+        "why_spiking": "6 evidence items on hackernews generated 3,797 native interactions. Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+        "momentum": "new-this-week",
+        "velocity_score": 4294.97,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1270,
+            "points": 2527
+          }
+        },
+        "top_comment": "\"This probably just gives confirmation of what many technical people already suspected: open-source, open-weight chinese models are now on-par with what was deemed as \"the frontier\" just, say, 6...\" - brunooliv",
+        "evidence_urls": [
+          "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "https://twitter.com/i/trending/2130681329087906197",
+          "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+          "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+          "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xuspMdi5lq-RI1vYhJaYii1SmRI-17U4Ds0CTge0vknxGPtmo75GEQycBJmX9IuQu6Eul8atKp722HHaDmsE7lLOshPEpY8BCEwniBOMkFjNaXjyTAAPtaswutiTFlCIhXCtrtzasC-H71Dxasjd90XJM6RE3qiHVgW5yiQmxZdmR-iuFiFrmqaxzy0TYG1MEZQ_pJDfMZfDtkoeA3mNbNMSICXBLnafMprcQVVEvbnfi2d-MH_ay8LbNWaUMjD_IVCDfjCYsOZw7Ek-EDZ31aqA/4wh/X8Nfao7jQ3KudrjKNc5vyA/h5/h001.TbsKVp_Eh4PswjR5EiwMOIsQEu-4UeBhhfN5QysMHhk"
+        ],
+        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Amodei提议TRACE法案旨在限制开源LLM",
+          "category": "AI与科技",
+          "one_liner": "Anthropic CEO提议立法限制开源大模型以确保护城河",
+          "why_hot": "该提案引发技术圈对AI监管与开放性的激烈争论。许多人认为此举旨在通过政策手段遏制中国开源模型的崛起，维护美国头部实验室的垄断地位，反映出AI地缘政治竞争的白热化。",
+          "top_comment_zh": "这证实了技术人员的怀疑：中国开源模型已媲美前沿水平，美方正通过立法试图压制其影响力。",
+          "tags": [
+            "AI监管",
+            "开源模型",
+            "地缘政治"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-11T15:45:50.588182+00:00"
+        }
+      },
+      {
+        "id": "global-1c2ad10e4833",
+        "rank": 3,
+        "section": "global",
         "topic": "Jensen Huang resigns",
-        "why_spiking": "6 evidence items on hackernews generated 16,382 native interactions. Jensen Huang resigns",
+        "why_spiking": "6 evidence items on hackernews generated 16,382 native interactions. Jensen Huang resigns https://nvidianews.nvidia.com/news/nvidia-announces-ceo-tran... https://www.reuters.com/business/retail-consumer/nvidia-ceo-..., https://www.reuters.com/live/nvidia-live-board-meets-fate-ce... https:",
         "momentum": "building",
-        "velocity_score": 3463.52,
+        "velocity_score": 3385.71,
         "sources": [
           "hackernews"
         ],
@@ -106,452 +151,362 @@
         }
       },
       {
-        "id": "global-155061265ec7",
-        "rank": 3,
-        "section": "global",
-        "topic": "GitHub Sponsors 1k 1k",
-        "why_spiking": "6 evidence items on hackernews generated 2,809 native interactions. GitHub Sponsors took a $1k fee on a $1k donation",
-        "momentum": "building",
-        "velocity_score": 2793.83,
-        "sources": [
-          "hackernews"
-        ],
-        "corroboration_count": 1,
-        "engagement": {
-          "hackernews": {
-            "comments": 785,
-            "points": 2024
-          }
-        },
-        "top_comment": "\"Wow, this is very bad. Most likely a mistake in the calculations somewhere, but it pouts github in a situation that is a ratsnest to figure out. Like, if they were to fix it, how many payments...\" - cupofjoakim",
-        "evidence_urls": [
-          "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-          "https://www.githubstatus.com/incidents/53t083fsgv4t",
-          "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-          "https://github.com/pocketbase/pocketbase/issues/7872",
-          "https://bauer.codes/post/2026/12/post-quantum-github-ssh/"
-        ],
-        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-        "origin": "last30days",
-        "summary": {
-          "title_zh": "GitHub Sponsors捐款收费争议",
-          "category": "产品工具",
-          "one_liner": "GitHub Sponsors对1000美元捐款收取1000美元手续费，引发开发者不满。",
-          "why_hot": "GitHub Sponsors的收费政策异常，社区质疑其合理性和透明度，讨论如何修正以恢复信任。",
-          "top_comment_zh": "哇，这太糟糕了。可能是某处计算错误，但这把GitHub置于一个难以理清的局面。如果他们要修复，有多少笔支付……",
-          "tags": [
-            "GitHub",
-            "开源",
-            "收费政策"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:07.746124+00:00"
-        }
-      },
-      {
-        "id": "global-95372d9bf317",
+        "id": "global-40279e7c84cd",
         "rank": 4,
         "section": "global",
-        "topic": "Cloudflare 1.1.1.1 Belgium",
-        "why_spiking": "6 evidence items on hackernews generated 2,739 native interactions. Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "topic": "AI AI models",
+        "why_spiking": "6 evidence items on hackernews generated 2,306 native interactions. US govt and frontier AI labs plotting to kill off open-weight AI models?",
         "momentum": "building",
-        "velocity_score": 2244.75,
+        "velocity_score": 2568.74,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 889,
-            "points": 1850
+            "comments": 788,
+            "points": 1518
           }
         },
-        "top_comment": "\"As an otherwise relatively proud European this is a sad read... Continuing this kind of \"shooting ourself in the foot\" behaviour will only hurt our progress and relevancy in the future. I hope we...\" - arnemunthekaas",
+        "top_comment": "\"People should push back on hard on this. The race to create $100T super companies that dominate the world hinges on proprietary AI models. This would entrench them permanently. We should go the...\" - jacobgold",
         "evidence_urls": [
-          "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-          "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-          "https://blog.cloudflare.com/project-quantum-leap/",
-          "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-          "https://twitter.com/HackingButLegal/status/2130404884017029215"
+          "https://openface.co/",
+          "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "https://gentable.ai/",
+          "https://thedataexchange.media/pete-warden-moonshine/",
+          "https://news.ycombinator.com/item?id=50471281"
         ],
-        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+        "url": "https://openface.co/",
         "origin": "last30days",
         "summary": {
-          "title_zh": "Cloudflare撤回比利时DNS服务",
+          "title_zh": "美政府与AI巨头谋划封杀开源权重模型",
           "category": "AI与科技",
-          "one_liner": "Cloudflare因监管压力撤回比利时1.1.1.1 DNS服务。",
-          "why_hot": "Cloudflare在比利时的服务受限，引发对欧洲科技监管与创新的讨论，社区担忧监管过度影响技术发展。",
-          "top_comment_zh": "作为一个相对自豪的欧洲人，这读起来很悲伤……继续这种'自毁长城'的行为只会伤害我们的进步和未来相关性。我希望我们……",
+          "one_liner": "传言美国多方合谋打压开源AI以巩固私有模型垄断",
+          "why_hot": "社区担忧政府与前沿实验室利益捆绑，试图通过限制开源权重来维持巨额估值与市场支配力。反对者认为这阻碍创新，主张开源是技术民主化与制衡巨头权力的关键。",
+          "top_comment_zh": "人们应强烈抵制，若AI超级巨头的崛起依赖专有模型垄断，这将成为永久固化的权力结构。",
           "tags": [
-            "Cloudflare",
-            "DNS",
-            "欧盟监管"
+            "开源AI",
+            "行业垄断",
+            "政策博弈"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:07.746124+00:00"
-        }
-      },
-      {
-        "id": "global-4a9bbb17fbde",
-        "rank": 5,
-        "section": "global",
-        "topic": "Ten HN",
-        "why_spiking": "6 evidence items on hackernews generated 2,752 native interactions. Tell HN: Ten years ago I asked HN for help",
-        "momentum": "building",
-        "velocity_score": 1770.39,
-        "sources": [
-          "hackernews"
-        ],
-        "corroboration_count": 1,
-        "engagement": {
-          "hackernews": {
-            "comments": 625,
-            "points": 2127
-          }
-        },
-        "top_comment": "\"Thanks for getting this out. Especially the struggles finding help with mental health issues. During my time in university, I struggled each fall with a 2-4 week seasonal \"down\" and thought that...\" - sdoering",
-        "evidence_urls": [
-          "https://news.ycombinator.com/item?id=50805617",
-          "https://www.nature.com/immersive/d41586-026-03739-z/index.html",
-          "https://ecohustler.com/article/one-corporation-to-pollute-them-all/",
-          "https://riddle.press/jaron-lanier-saw-it-all-coming/",
-          "https://eualts.com/microsoft-365-alternatives-from-europe"
-        ],
-        "url": "https://news.ycombinator.com/item?id=50805617",
-        "origin": "last30days",
-        "summary": {
-          "title_zh": "HN用户回顾十年求助经历获热烈回应",
-          "category": "社会民生",
-          "one_liner": "一名用户分享十年前在HN寻求心理帮助的经历，引发社区共鸣。",
-          "why_hot": "作者回忆十年前因心理健康问题求助未果的痛苦，如今再次发帖分享。该帖因触及技术人群普遍面临的心理健康困境及社区互助机制，激发大量用户分享类似经历，体现HN社区的人文关怀。",
-          "top_comment_zh": "感谢发布。特别是寻找心理健康帮助时的挣扎。大学期间，我每个秋天都会经历2-4周的季节性低落...。",
-          "tags": [
-            "心理健康",
-            "社区故事",
-            "HackerNews"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-09T11:57:51.759543+00:00"
+          "updated_at": "2026-12-11T15:45:50.588182+00:00"
         }
       }
     ],
     "cn": [
       {
-        "id": "baidu-99b6f0837124",
+        "id": "baidu-cb91fef87366",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "中央定调生育政策",
-        "description": "中央经济工作会议12月9日至10日在北京举行，提出落实养老和生育支持政策，强调促进人口长期均衡可持续发展。此前国常会要求加快建设生育友好型社会、稳定新出生人口规模。目前3岁以下育儿补贴300元/月、子女教育专项附加扣除2000元/月、幼儿园大班免保教费等已落地，地方配套细则正陆续出台。",
+        "title": "谁能不爱这个“胖妞”",
+        "description": "近日，在第十六届中国航展现场，“胖妞”凭借超高人气吸引观众一波又一波围观。现场观众热情高涨，把昔日扶摇直上的“胖妞”都“整害羞了”。",
         "heat_label": "热度 780万",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E8%B0%81%E8%83%BD%E4%B8%8D%E7%88%B1%E8%BF%99%E4%B8%AA%E2%80%9C%E8%83%96%E5%A6%9E%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 1,
         "summary": {
-          "title_zh": "中央定调生育政策支持",
-          "category": "社会民生",
-          "one_liner": "中央经济工作会议强调落实生育支持政策，促进人口长期均衡。",
-          "why_hot": "国家层面强化生育支持，包括育儿补贴、教育扣除等具体措施，地方配套细则陆续出台，引发社会广泛关注。",
+          "title_zh": "中国航展“胖妞”运输机成人气焦点",
+          "category": "综合热点",
+          "one_liner": "中国航展“胖妞”运输机因高人气与亲和形象走红",
+          "why_hot": "在第十六届中国航展上，“胖妞”以其亲民外形和高关注度吸引大量观众围观，成为现场热点。网友调侃其“害羞”，体现了公众对国产大型装备的关注度提升与情感投射，反映了民众民族自豪感的日常化表达。",
           "top_comment_zh": "",
           "tags": [
-            "生育政策",
-            "人口发展",
-            "育儿补贴"
+            "中国航展",
+            "国产装备",
+            "公众情感"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:07.746124+00:00"
+          "updated_at": "2026-12-11T15:45:50.588182+00:00"
         }
       },
       {
-        "id": "v2ex-ad05a744ff2f",
+        "id": "v2ex-443fcf0e6c39",
         "platform": "V2EX",
         "section": "cn",
-        "title": "你们公司有这样的人吗",
-        "description": "节点: 职场话题｜事情是这样的： 济南分公司有个运营小伙喜欢折腾代码，挺受分公司领导的喜欢，就买了 claude 套餐，把我们技术部的一个小系统重构了，重构完拿着界面去给分公司领导看，分公司领导觉得挺好，claude 套餐随便他开，要是封了就再买，系统也在分公司推开使用，两个月后把我们的那个小系统停了 这事传到了大老板的耳朵里，大老板看了也觉得做的不错，就把技术部领导训了，意思是技术部每人拿着公司的顶薪（虽然和其他互联网公司没法比）做的东西，却被人不到一个月 1000 的套餐块就做出来了，于是我们部门现在处于水深火热的地步，裁员还是怎么样都还不好说 我知道即便这个小伙不这么干也会有张三或者李四这么干，毕竟现在写代码已经没有门槛可言了，这算是一个人掀了一群人的饭碗吧",
-        "heat_label": "159 条回复",
-        "url": "https://www.v2ex.com/t/1263560",
+        "title": "求助，老公被裁后在家炒股一年",
+        "description": "节点: 生活｜# 老公被裁后在家炒股一年了，劝也劝不动，自己又老想这事 ### 背景 30 岁，北漂程序员。之前我俩都上班，他在 🐻 厂做后端，base 还可以。去年赶上公司大规模毕业，他那个部门整个被砍了，到现在刚好一年没上班。 今年年初有了娃。我本来想着，先 gap 半年也行。我坐月子的时候他能搭把手，也能多陪陪娃，等过了这阵再出去找工作。 ### 现状 现在家务都是他在做，带娃婆婆带，他现在都在家炒股。这一年行情不好，也没挣到钱。找工作的事，他一直没考虑过。 我们在北京租房，没房贷车贷。他每个月会给我 1 万块当生活费，生活水平目前没有变化，开销应付得过来。 ### 我俩为什么聊不拢 **他觉得现在的日子能过，老家也有退路。** 他爸在老家给他过户了一套旧房子，在山河四省某个省会。按他的想法，以后有变化就回老家住，新房也不用买。他觉得上班不开心，现在能过，就不想再去琢磨找工作的事。他还说我太焦虑了",
+        "heat_label": "198 条回复",
+        "url": "https://www.v2ex.com/t/1263917",
         "rank": 2,
         "summary": {
-          "title_zh": "运营用AI重构系统致技术部受训",
-          "category": "AI与科技",
-          "one_liner": "运营人员用Claude套餐低成本重构系统，引发高层对技术部高薪低效的质疑。",
-          "why_hot": "该案例生动展示了AI编码工具对传统开发岗位的冲击。社区热议焦点在于，当非技术人员能用千元成本替代高薪团队数月的工作量时，技术部门的价值定位与生存危机成为职场焦虑的新源头。",
+          "title_zh": "程序员丈夫被裁后炒股一年引发焦虑争论",
+          "category": "社会民生",
+          "one_liner": "北漂程序员被裁后居家炒股一年，夫妻因职业观念冲突产生矛盾",
+          "why_hot": "该案例典型反映了当前就业寒冬下的职业选择焦虑与家庭内部价值观冲突。丈夫追求自由与退路，妻子担忧经济安全与未来不确定性，这种“躺平”与“上进”的拉锯战引发了大量职场人士与家庭群体的共鸣和讨论。",
           "top_comment_zh": "",
           "tags": [
-            "AI编程",
-            "职场危机",
-            "效率革命"
+            "职场焦虑",
+            "就业寒冬",
+            "家庭关系"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:14.171423+00:00"
+          "updated_at": "2026-12-11T15:45:50.588182+00:00"
         }
       },
       {
-        "id": "juejin-e3311b8e8b44",
+        "id": "juejin-48636832afbe",
         "platform": "掘金",
         "section": "cn",
-        "title": "前端html转pdf分页问题终极解决方案，已开源",
-        "description": "作者: 刘发财（2559 阅读）",
-        "heat_label": "热度值 1485",
-        "url": "https://juejin.cn/post/7716747988887453747",
+        "title": "Code Review？还Review个球啊！",
+        "description": "作者: why技术（1671 阅读）",
+        "heat_label": "热度值 954",
+        "url": "https://juejin.cn/post/7717548407396532267",
         "rank": 3,
         "summary": {
-          "title_zh": "开源方案解决前端HTML转PDF分页难题",
-          "category": "AI与科技",
-          "one_liner": "开发者开源终极方案，攻克网页转PDF时的分页错位技术痛点。",
-          "why_hot": "HTML转PDF在企业报表、电子票证场景中需求旺盛，但分页逻辑复杂。该开源项目直击痛点，提供了成熟解法，因而迅速在掘金等开发者社区获得关注与阅读，体现了技术社区的互助属性。",
+          "title_zh": "程序员吐槽代码审查流于形式",
+          "category": "产品工具",
+          "one_liner": "开发者抱怨Code Review走过场，未能实质提升代码质量",
+          "why_hot": "该话题揭示了软件团队协作中的普遍痛点：代码审查往往沦为形式，缺乏深度反馈或机制支持。讨论聚焦于如何优化CR流程，利用AI辅助或调整文化以真正发挥其价值，而非仅仅作为签字手续。",
           "top_comment_zh": "",
           "tags": [
-            "前端开发",
-            "开源项目",
-            "PDF处理"
+            "代码审查",
+            "开发效率",
+            "团队协作"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-09T11:57:57.537830+00:00"
+          "updated_at": "2026-12-11T15:45:50.588182+00:00"
         }
       },
       {
-        "id": "baidu-271e7e1e36ca",
+        "id": "baidu-6cc3a238ae2a",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "中央明确明年继续提高养老金",
-        "description": "12月9日至10日，中央经济工作会议在北京举行。会议明确，明年将继续提高城乡居民和退休人员养老金，年底前向困难群众发放一次性生活补助。此举作为扩大内需之举，将惠及超1.8亿城乡居民。会议还提出提高居民收入和劳动报酬“两个比重”，以让老百姓分到更多“蛋糕”。",
-        "heat_label": "热度 771万",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E6%98%8E%E7%A1%AE%E6%98%8E%E5%B9%B4%E7%BB%A7%E7%BB%AD%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news",
+        "title": "大国粮仓是如何交出高分答卷的",
+        "description": "2026年，我国粮食产量再创新高。国家统计局今天发布的数据显示，今年，全国粮食总产量达14446.9亿斤，比上年增加149.4亿斤，增长1.0%，连续三年稳定在1.4万亿斤以上。",
+        "heat_label": "热度 761万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%9B%BD%E7%B2%AE%E4%BB%93%E6%98%AF%E5%A6%82%E4%BD%95%E4%BA%A4%E5%87%BA%E9%AB%98%E5%88%86%E7%AD%94%E5%8D%B7%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 4,
         "summary": {
-          "title_zh": "中央明确明年继续提高养老金",
+          "title_zh": "中国粮食产量再创新高，稳超1.4万亿斤",
           "category": "社会民生",
-          "one_liner": "中央经济工作会议确认明年将提高城乡居民及退休人员养老金，并补助困难群众。",
-          "why_hot": "作为扩大内需的重要政策信号，此举直接惠及1.8亿人。在当前经济环境下，民生保障政策的明确释放极大提振了公众信心，成为近期社会关注度最高的利好消息之一。",
+          "one_liner": "官方数据显示全国粮食总产连三年站稳1.4万亿斤，增幅1.0%。",
+          "why_hot": "粮食安全是国民关注的核心议题。此次数据不仅刷新纪录，更证实了“大国粮仓”战略的持续成效，增强了公众对粮食供给安全的信心。",
           "top_comment_zh": "",
           "tags": [
-            "养老金",
-            "经济政策",
-            "民生福祉"
+            "粮食安全",
+            "国民经济",
+            "统计局数据"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:14.171423+00:00"
+          "updated_at": "2026-12-11T15:45:55.984264+00:00"
         }
       },
       {
-        "id": "v2ex-04634acd3217",
+        "id": "v2ex-9542c2eaf4a0",
         "platform": "V2EX",
         "section": "cn",
-        "title": "为啥我在 V2EX 逛了这么久, 没有人向我主动推荐 WD-40 ?",
-        "description": "节点: 分享发现｜这两天手柄漂移，就在 B 站上面研究了下怎么修理，接触到了 WD-40 这款产品。 后来发现这个东西很好用，我就很奇怪，为什么 V2EX 上面这么多技术达人，没有人主动向我推荐这一款产品呢？ 如果早知道有这么个好东西的话，家里面的很多问题早都解决了. (注意, 这东西网上有假货)",
-        "heat_label": "101 条回复",
-        "url": "https://www.v2ex.com/t/1263521",
+        "title": "刚在 x 上看到一个话题 你用的第一个代码编辑器是什么？",
+        "description": "节点: 问与答｜看了一圈评论里都没看到 dreamweaver ![pupYmcV.png](https://s41.ax1x.com/2026/12/11/pupYmcV.png)",
+        "heat_label": "119 条回复",
+        "url": "https://www.v2ex.com/t/1263831",
         "rank": 5,
         "summary": {
-          "title_zh": "程序员为何没推荐WD-40？",
-          "category": "综合热点",
-          "one_liner": "楼主疑惑V2EX技术社区为何缺乏对WD-40这一实用生活工具的推荐。",
-          "why_hot": "话题以轻松视角切入，折射出技术社区讨论边界与生活常识脱节的有趣现象。网友借此调侃“信息茧房”，既分享了维修干货，也引发了对极客社区实际生活能力短板的幽默反思。",
-          "top_comment_zh": "",
+          "title_zh": "程序员怀旧：首个代码编辑器竟是Dreamweaver",
+          "category": "AI与科技",
+          "one_liner": "X平台话题勾起前端开发者回忆，意外发现不少人的入门工具是视觉化编辑器。",
+          "why_hot": "技术工具迭代迅速，早期视觉化编辑器的盛行被当代纯代码编辑器用户视为“异类”，这种技术路径差异引发了程序员群体对于自身成长经历的趣味对比与自嘲。",
+          "top_comment_zh": "没想到评论区里居然没人用过Dreamweaver，它曾是无数前端新人接触代码的第一站。",
           "tags": [
-            "生活工具",
-            "社区文化",
-            "数码维修"
+            "开发者记忆",
+            "前端技术",
+            "工具演进"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:14.171423+00:00"
+          "updated_at": "2026-12-11T15:45:55.984264+00:00"
         }
       },
       {
-        "id": "juejin-88c754eecd59",
+        "id": "juejin-03a7895b9a66",
         "platform": "掘金",
         "section": "cn",
-        "title": "🎯 Prompt 里明明写了 “只输出 JSON” 为什么大模型还是总翻车？",
-        "description": "作者: FatMii（828 阅读）",
-        "heat_label": "热度值 423",
-        "url": "https://juejin.cn/post/7716471871487901711",
+        "title": "为什么越来越多人用Kong？",
+        "description": "作者: 苏三说技术（1102 阅读）",
+        "heat_label": "热度值 720",
+        "url": "https://juejin.cn/post/7717485594670432266",
         "rank": 6,
         "summary": {
-          "title_zh": "Prompt要求输出JSON为何总翻车？",
+          "title_zh": "Kong热度攀升，技术选型逻辑生变",
           "category": "AI与科技",
-          "one_liner": "探讨大模型在强制JSON输出场景下频繁失败的技术原因与优化策略。",
-          "why_hot": "结构化输出是AI工程化落地的核心痛点。文章直击开发者在实际应用（如Agent调用工具）中遇到的稳定性难题，引发了关于提示词工程技巧与模型底层机制的深入技术讨论。",
+          "one_liner": "社区探讨为何越来越多团队选用Kong作为网关技术底座。",
+          "why_hot": "Kong作为老牌API网关近年热度不降反升，开发者正试图解构其在现代微服务与云原生架构中的独特优势，以理解技术选型趋势的底层逻辑。",
           "top_comment_zh": "",
           "tags": [
-            "大模型",
-            "Prompt工程",
-            "JSON输出"
+            "API网关",
+            "微服务架构",
+            "技术选型"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:14.171423+00:00"
+          "updated_at": "2026-12-11T15:45:55.984264+00:00"
         }
       },
       {
-        "id": "baidu-440a3a80796d",
+        "id": "baidu-f30ebbd0df01",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "中国加入世贸组织25周年",
-        "description": "10日下午，国务院新闻办公室就中国加入世贸组织25周年有关情况举行新闻发布会。中国国际贸易谈判代表兼商务部副部长李成钢介绍，25年来，中国全面履行“入世”承诺，在实现自身发展的同时同世界各国共享机遇、共促发展。加入世贸组织后，关税总水平从“入世”前的15.3%降至7.3%，低于9.8%的“入世”承诺。",
-        "heat_label": "热度 761万",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%85%A5%E4%B8%96%E8%B4%B8%E7%BB%84%E7%BB%8725%E5%91%A8%E5%B9%B4&sa=fyb_news&rsv_dl=fyb_news",
+        "title": "“老师难当”",
+        "description": "烟台科技学院一教师因学生在测验中玩手机、不服从管理，争执中师生互扇耳光，最终教师被解聘、学生留校察看。舆论同情教师，文章认为公众并非支持动手，而是担忧教师正当管教权缺乏制度保障。",
+        "heat_label": "热度 752万",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%80%81%E5%B8%88%E9%9A%BE%E5%BD%93%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 7,
         "summary": {
-          "title_zh": "中国加入世贸组织25周年",
-          "category": "国际时事",
-          "one_liner": "国新办发布会回顾入世25年，关税水平降至7.3%，履行承诺并共享机遇。",
-          "why_hot": "作为重大历史节点，此次发布会系统梳理了中国融入全球贸易体系的成就。数据直观展示了关税降低与开放程度提升，在复杂国际背景下强化了“合作共赢”与开放型经济建设的信号。",
-          "top_comment_zh": "",
+          "title_zh": "师生互扇耳光事件引发管教权热议",
+          "category": "社会民生",
+          "one_liner": "教师因制止学生违纪被解聘，舆论反思教师正当管教权缺位。",
+          "why_hot": "事件因极端且具象的冲突迅速引爆，公众愤怒点并非在于冲突本身，而在于法律与制度层面未能给予教师“正当防卫”或“合理管教”足够的保护，暴露出教育管理的现实困境。",
+          "top_comment_zh": "公众并非支持动手，而是担忧教师正当管教权缺乏制度保障，一旦遇到冲突，老师就成了“弱势群体”。",
           "tags": [
-            "入世25周年",
-            "国际贸易",
-            "开放政策"
+            "校园安全",
+            "师生纠纷",
+            "教师权益"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:14.171423+00:00"
+          "updated_at": "2026-12-11T15:45:55.984264+00:00"
         }
       },
       {
-        "id": "v2ex-27a52959cdb4",
+        "id": "v2ex-e1639f9c4e64",
         "platform": "V2EX",
         "section": "cn",
-        "title": "115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？",
-        "description": "节点: 问与答｜如题，115 生活 18 周年三重礼领了 75T 空间，开个这个无空间的会员怎么样？",
-        "heat_label": "99 条回复",
-        "url": "https://www.v2ex.com/t/1263499",
+        "title": "上了 10 年班才发现 windows 可以快速复制绝对路径",
+        "description": "节点: 程序员｜按住 shift+右键，右键菜单里面就会显示复制当前文件路径 然后我分享给同事，公司阵阵牛逼声此起彼伏 XD 不亚于前两年发现 win+v 的好用程度 还有什么比较好用的小技巧大家可以分享一下",
+        "heat_label": "115 条回复",
+        "url": "https://www.v2ex.com/t/1263801",
         "rank": 8,
         "summary": {
-          "title_zh": "115网盘高价无空间会员引跑路担忧",
-          "category": "商业财经",
-          "one_liner": "115网盘18周年促销无空间会员被指性价比低，用户担忧其资金链稳定性。",
-          "why_hot": "115网盘因早期涉及灰色地带业务及长期缺乏正规化资金监管，用户对其长期经营稳定性存疑。此次促销“无空间”限制引发质疑，社区热议其是否具备长久服务能力及潜在跑路风险。",
-          "top_comment_zh": "",
+          "title_zh": "Windows隐藏快捷键：Shift+右键复制路径",
+          "category": "产品工具",
+          "one_liner": "十年老员工分享高效系统技巧，引发办公室阵阵惊叹与知识共享。",
+          "why_hot": "这个鲜为人知的系统原生快捷键直接戳中了程序员日常频繁操作路径的痛点，同事们的反应证实了其极高的实用价值与惊喜感，迅速在IT圈形成传播。",
+          "top_comment_zh": "Shift+右键直接出路径，效率提升神技，不比Win+V历史剪贴板弱，大家快试试！",
           "tags": [
-            "网盘",
-            "云服务",
-            "消费决策"
+            "Windows技巧",
+            "效率工具",
+            "办公秘籍"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:20.779374+00:00"
+          "updated_at": "2026-12-11T15:45:55.984264+00:00"
         }
       },
       {
-        "id": "juejin-01ad76d4e3ea",
+        "id": "juejin-a5d21d67df97",
         "platform": "掘金",
         "section": "cn",
-        "title": "用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis",
-        "description": "作者: 周末程序猿（621 阅读）",
-        "heat_label": "热度值 342",
-        "url": "https://juejin.cn/post/7716808229380997147",
+        "title": "Android ProfilingManager ：一个 App 怎么把 ANR 降低 56%，P99 内存降低 35.5%？",
+        "description": "作者: 恋猫de小郭（598 阅读）",
+        "heat_label": "热度值 360",
+        "url": "https://juejin.cn/post/7716813283810541568",
         "rank": 9,
         "summary": {
-          "title_zh": "Agent集群调度20个Codex重写Rust项目",
-          "category": "AI与科技",
-          "one_liner": "开发者探索用智能体集群并行驱动多个AI编码助手重写基础组件。",
-          "why_hot": "AI Agent（智能体）自主协作是前沿探索方向。该实践展示了大规模并行调用AI模型进行复杂代码重写的可行性，虽具实验性质，但引发了对AI自主编程能力边界的热议。",
+          "title_zh": "Android ProfilingManager实战优化性能",
+          "category": "产品工具",
+          "one_liner": "开发者利用ProfilingManager显著降低App的ANR和内存峰值",
+          "why_hot": "该话题展示了Android新工具在性能调优中的实际效果，大幅改善应用稳定性，引发开发者关注与热议",
           "top_comment_zh": "",
           "tags": [
-            "AI Agent",
-            "自动编程",
-            "Rust"
+            "Android开发",
+            "性能优化",
+            "技术分享"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:20.779374+00:00"
+          "updated_at": "2026-12-11T15:46:00.291324+00:00"
         }
       },
       {
-        "id": "baidu-29c6ee4955eb",
+        "id": "baidu-320849b325fe",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "世界羽毛球即将告别一个时代",
-        "description": "12月9日，2026年世界羽联总决赛在杭州开赛，这将是21分制最后一次作为该赛事常规计分方式。此前，世界羽联于今年4月通过15分制改革方案，自2027年1月4日起正式启用。新赛制旨在缩短比赛时长，提升转播可控性与商业价值，但球员对其是否利于体能及战术发挥仍存分歧。",
-        "heat_label": "热度 751万",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E7%BE%BD%E6%AF%9B%E7%90%83%E5%8D%B3%E5%B0%86%E5%91%8A%E5%88%AB%E4%B8%80%E4%B8%AA%E6%97%B6%E4%BB%A3&sa=fyb_news&rsv_dl=fyb_news",
+        "title": "女子衣服被高铁门夹住遭拖行",
+        "description": "12月11日，湖南娄底南站发生一起惊险事件。目击者称，疑因女子抢上抢下，其衣服被高铁列车门夹住遭拖行，所幸人无大碍。娄底南站派出所工作人员表示，目前已接到相关反映并联系上当事女子，正对现场具体情况进行核实处置。",
+        "heat_label": "热度 742万",
+        "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E8%A1%A3%E6%9C%8D%E8%A2%AB%E9%AB%98%E9%93%81%E9%97%A8%E5%A4%B9%E4%BD%8F%E9%81%AD%E6%8B%96%E8%A1%8C&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 10,
         "summary": {
-          "title_zh": "世羽总收官21分制，15分制改革引争议",
-          "category": "文娱游戏",
-          "one_liner": "羽总最后一次采用21分制，即将转向15分制以缩短时长，球员分歧大。",
-          "why_hot": "世界羽联为提升转播商业价值推行计分改革，直接改变比赛节奏与战术体系。该变动涉及球员核心利益，引发职业选手与球迷关于竞技公平性与观赏性的大幅讨论。",
+          "title_zh": "高铁夹拖行事件引发安全讨论",
+          "category": "社会民生",
+          "one_liner": "女子高铁下车被门夹住遭拖行，人身安全引发广泛担忧",
+          "why_hot": "该事件展示了高铁运行中潜在的安全隐患，公众关注乘客安全及车站管理，引发广泛讨论与反思",
           "top_comment_zh": "",
           "tags": [
-            "羽毛球",
-            "赛制改革",
-            "体育商业"
+            "高铁安全",
+            "社会事件",
+            "公共安全"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:20.779374+00:00"
+          "updated_at": "2026-12-11T15:46:00.291324+00:00"
         }
       },
       {
-        "id": "v2ex-3468c1d657ec",
+        "id": "v2ex-f466dd08e367",
         "platform": "V2EX",
         "section": "cn",
-        "title": "真是离了大谱了，我司要求 Redis 挂了的情况下应用必须正常运行",
-        "description": "节点: 程序员｜理由是技术规范里明确说明 [Redis 只能作为缓存，不应作为唯一数据源] 最近有一个生产故障是因为 Redis 挂了导致的，举一反三要求各应用去分析 但是这种情况不应该去推动运维提高 Redis 可用性吗？反倒是倒逼应用开发侧实现 Redis 挂了要降级，但是服务不能挂 我就想不明白，我们应用是在 Redis 里存 Session，这么一搞完犊子了，没法用了 真是离了大谱了 PS： 补充一下：生产故障是因为网络变更导致的，并非 Redis 本身挂了（这更凸显决策层的 SB，这完全是头疼医屁股，MySQL 也可能因为网络变更导致访问不了，它咋不要求各应用系统在 MySQL 挂了的情况下能够正常运行）",
+        "title": "请教一下海归入职地方国企的问题",
+        "description": "节点: 职场话题｜### 请教这里的网友们一个回国工作的问题： ***** #### 我的基本情况： 毕业后一直在澳洲工作，现在做 IT 金融相关的 senior 职位，走技术线，工作年入有个 27+W 澳元，比不了国内的人工智能年入百万，不过在澳洲也还可以，就是税相当肉疼。 实际工作量非常轻松，平均每周的专注工作时间可能也就 4-6 个小时，当然还有一些推不开的会议，所以现状就是每天在岗大量划水，天天 vibe coding 自己的各种奇葩想法。 #### 国内工作邀约： 我现在有个回国工作的邀请，山东某地市的国企单位，算是泛金融行业，给个类似 chief ai officer 之类的职位，其实也就是个吉祥物，这个国企聊过之后听起来距离大规模使用 AI 很遥远，没什么大的管理权限，满足一下单位的人才引进要求，给的税前 60w 人民币左右。 #### 回国理由： * 人虽到中年，心态和体力上都还在线，愿意尝",
         "heat_label": "97 条回复",
-        "url": "https://www.v2ex.com/t/1263638",
+        "url": "https://www.v2ex.com/t/1263834",
         "rank": 11,
         "summary": {
-          "title_zh": "程序员吐槽公司要求应用容忍Redis宕机",
-          "category": "综合热点",
-          "one_liner": "规范强制应用容忍缓存层故障，被开发者批评为忽视基础设施高可用的形式主义。",
-          "why_hot": "某公司将网络变更导致的故障简单归咎于“缓存非数据源”规范，强行要求应用降级。这种忽视运维基建改进、将基础设施问题转嫁给业务开发的决策，暴露了企业内部管理僵化与责任转嫁痛点。",
+          "title_zh": "澳洲IT人回国加入国企抉择",
+          "category": "社会民生",
+          "one_liner": "澳洲资深IT人员考虑回国加入国企担任AI高管职位",
+          "why_hot": "海外人才回国加入国企的职位与待遇问题，反映就业市场与人才流动的变化趋势，引发共鸣与讨论",
           "top_comment_zh": "",
           "tags": [
-            "Redis",
-            "架构设计",
-            "职场吐槽"
+            "海外回国",
+            "国企就业",
+            "职场话题"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:20.779374+00:00"
+          "updated_at": "2026-12-11T15:46:00.291324+00:00"
         }
       },
       {
-        "id": "juejin-ffbb3db7002e",
+        "id": "juejin-33e3dabbcbf3",
         "platform": "掘金",
         "section": "cn",
-        "title": "30 分钟跑通，生产环境别翻车：Spring AI + DeepSeek 全栈 AI 客服实战",
-        "description": "作者: Rain的Java大神之路（507 阅读）",
-        "heat_label": "热度值 315",
-        "url": "https://juejin.cn/post/7716512074034217014",
+        "title": "一个中医用 Three.js 做了个能玩的 3D 天体模型，解开人体循环千年悖论",
+        "description": "作者: yuki蜜语（661 阅读）",
+        "heat_label": "热度值 324",
+        "url": "https://juejin.cn/post/7716924329208512531",
         "rank": 12,
         "summary": {
-          "title_zh": "Spring AI整合DeepSeek构建AI客服实战",
-          "category": "产品工具",
-          "one_liner": "教程演示用Spring框架结合国产大模型，30分钟快速构建生产级客服系统。",
-          "why_hot": "企业级应用快速集成开源大模型成为刚需。该实战教程提供了可落地的完整方案，契合了Java开发者将AI能力融入现有业务系统的热点需求，降低了技术接入门槛。",
+          "title_zh": "中医结合Three.js做3D天体模型",
+          "category": "科学前沿",
+          "one_liner": "中医师用Three.js制作3D天体模型探讨人体循环理论",
+          "why_hot": "传统中医与现代编程技术的结合新颖有趣，展示知识跨界融合，引发技术圈与传统医学爱好者的兴趣",
           "top_comment_zh": "",
           "tags": [
-            "Spring AI",
-            "DeepSeek",
-            "企业开发"
+            "中医",
+            "编程",
+            "创新"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:20.779374+00:00"
+          "updated_at": "2026-12-11T15:46:00.291324+00:00"
         }
       }
     ]
