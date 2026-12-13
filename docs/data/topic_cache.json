@@ -1,244 +1,4 @@
 {
-  "global-67e586de2d5d": {
-    "title_zh": "NSA紧急建议企业迁移至后量子加密",
-    "category": "AI与科技",
-    "one_liner": "美国国安局发布指南，警告量子计算机可能破解当前主流加密算法，要求立即行动。",
-    "why_hot": "NSA指出量子计算进步正在威胁现有RSA等公钥体系，但强调并非即时全面危机，需分阶段迁移。此举引发技术圈对算法升级成本、兼容性及“收获现在解密未来”风险的大规模讨论。",
-    "top_comment_zh": "另一份声明提到，经咨询科技公司，当前SI进展并不构成即时且普遍的威胁。",
-    "tags": [
-      "量子加密",
-      "网络安全",
-      "NSA"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:57:51.759543+00:00"
-  },
-  "global-4a9bbb17fbde": {
-    "title_zh": "HN用户回顾十年求助经历获热烈回应",
-    "category": "社会民生",
-    "one_liner": "一名用户分享十年前在HN寻求心理帮助的经历，引发社区共鸣。",
-    "why_hot": "作者回忆十年前因心理健康问题求助未果的痛苦，如今再次发帖分享。该帖因触及技术人群普遍面临的心理健康困境及社区互助机制，激发大量用户分享类似经历，体现HN社区的人文关怀。",
-    "top_comment_zh": "感谢发布。特别是寻找心理健康帮助时的挣扎。大学期间，我每个秋天都会经历2-4周的季节性低落...。",
-    "tags": [
-      "心理健康",
-      "社区故事",
-      "HackerNews"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:57:51.759543+00:00"
-  },
-  "global-6dd20ad9d5d4": {
-    "title_zh": "英伟达正式任命黄仁勋回归CEO职位",
-    "category": "商业财经",
-    "one_liner": "英伟达官方确认黄仁勋重新担任CEO，终结此前管理不确定性。",
-    "why_hot": "此前关于黄仁勋职务调整的传言引发市场波动，此次官方明确其回归CEO角色。社区讨论聚焦于美国司法部调查、特拉华州法律先例以及董事会问责标准，分析此举对股价及公司治理的影响。",
-    "top_comment_zh": "一些看法（与英伟达内部人士交谈后）：特拉华州Caremark先例对董事会问责标准极高。因此，结合司法部说法...。",
-    "tags": [
-      "英伟达",
-      "黄仁勋",
-      "公司治理"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:57:51.759543+00:00"
-  },
-  "global-2e24cba906f7": {
-    "title_zh": "谷歌Nano Banana 3模型技术解析",
-    "category": "AI与科技",
-    "one_liner": "社区深入探讨谷歌Nano Banana 3在图像生成与代码理解上的新特性。",
-    "why_hot": "用户发现Nano Banana 3在处理复杂图表（如车辆合流示意）时表现优异，推测其底层涉及Gemini模型的协同工作。帖子聚焦于该模型在视觉理解与生成任务中的具体能力突破及内部架构推测。",
-    "top_comment_zh": "我让它生成一张汽车拉链合流的图表（在gemini.google.com上，使用Hydrogen，当我点击Nano Banana 3相关内容时，我假设它移交了图像...）。",
-    "tags": [
-      "谷歌",
-      "图像生成",
-      "Gemini"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:57:51.759543+00:00"
-  },
-  "global-0d4dc3977289": {
-    "title_zh": "图灵奖得主Knuth谈AI与编程艺术",
-    "category": "AI与科技",
-    "one_liner": "Donald Knuth发表演讲，探讨Claude AI对计算机编程艺术的影响。",
-    "why_hot": "计算机科学先驱Knuth从“编程艺术”角度审视AI伴侣（如Claude），认为AI角色类似于秘书。讨论集中在AI是否降低了高级编程门槛，以及人类在高层设计中的核心地位是否依然不可取代。",
-    "top_comment_zh": "> 唐（Knuth）和他的同伴，作为他们机器人秘书的对应角色。虽然卑微，但比以往任何时候都更不可或缺。甚至在AI出现之前...。",
-    "tags": [
-      "Donald Knuth",
-      "AI编程",
-      "计算机科学"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:57:51.759543+00:00"
-  },
-  "global-84afdd81291d": {
-    "title_zh": "HN热议职场倦怠，开发者寻求职业平衡",
-    "category": "综合热点",
-    "one_liner": "程序员社区爆发“职业倦怠”话题，900多赞讨论如何切割工作与生活的界限。",
-    "why_hot": "随着科技行业节奏加快，大量开发者面临身心透支。Hacker News上此帖互动量巨大，核心在于大家共同反思如何在高强度工作中保留生活边界，不仅是时间管理，更是心态隔离。",
-    "top_comment_zh": "我六年前曾严重倦怠，后来学会把工作‘装进盒子’：不仅限制工作时间，更要限制心理投入程度，下班即切换身份，这是自救的关键。",
-    "tags": [
-      "职场倦怠",
-      "程序员文化",
-      "心理健康"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:57:57.537830+00:00"
-  },
-  "baidu-ff71e126a6aa": {
-    "title_zh": "涉案22亿杨有林被执行死刑，反腐震慑力强",
-    "category": "国际时事",
-    "one_liner": "南京经开区原高管杨有林因受贿22.14亿元被核准执行死刑。",
-    "why_hot": "该案金额巨大且判决迅速，成为2026年反腐高压态势的标志性案例。公众关注点在于巨额贪腐对地方经济的破坏，以及司法系统对此类特大案件的快速终结，彰显了“零容忍”态度。",
-    "top_comment_zh": "",
-    "tags": [
-      "反腐",
-      "死刑",
-      "司法公正"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:57:57.537830+00:00"
-  },
-  "v2ex-4f3a0b89392e": {
-    "title_zh": "V2EX年终好物分享：M5 Pro与Air手机受追捧",
-    "category": "产品工具",
-    "one_liner": "开发者社区年终盘点，M5 Pro笔记本与iPhone Air因性价比与手感获好评。",
-    "why_hot": "年尾是消费决策高峰期，该帖通过真实用户“早买早享受”及“配置后悔药”等细节，引发了关于硬件升级策略的共鸣。特别是针对工程师群体的推荐（如轻薄手感），精准击中了特定用户痛点。",
-    "top_comment_zh": "",
-    "tags": [
-      "年终好物",
-      "苹果产品",
-      "数码生活"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:57:57.537830+00:00"
-  },
-  "juejin-e3311b8e8b44": {
-    "title_zh": "开源方案解决前端HTML转PDF分页难题",
-    "category": "AI与科技",
-    "one_liner": "开发者开源终极方案，攻克网页转PDF时的分页错位技术痛点。",
-    "why_hot": "HTML转PDF在企业报表、电子票证场景中需求旺盛，但分页逻辑复杂。该开源项目直击痛点，提供了成熟解法，因而迅速在掘金等开发者社区获得关注与阅读，体现了技术社区的互助属性。",
-    "top_comment_zh": "",
-    "tags": [
-      "前端开发",
-      "开源项目",
-      "PDF处理"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:57:57.537830+00:00"
-  },
-  "baidu-f5423c6e55e7": {
-    "title_zh": "简阳茶楼伤人案通报被证伪，官方辟谣",
-    "category": "社会民生",
-    "one_liner": "网传“9死”通报系伪造，官方澄清真实案情，嫌疑人已被刑拘。",
-    "why_hot": "网络谣言夸大为“9死”引发恐慌，官方迅速介入辟谣，强调嫌疑人已拘且勿传假消息。此事反映了公众对突发暴力事件的敏感度，以及虚假信息传播的速度与危害，引发对谣言治理的热议。",
-    "top_comment_zh": "",
-    "tags": [
-      "谣言辟谣",
-      "公共安全",
-      "简阳"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:57:57.537830+00:00"
-  },
-  "v2ex-f7907789f414": {
-    "title_zh": "大厂频遭黑客攻击，安全修复成常态",
-    "category": "AI与科技",
-    "one_liner": "腾讯、顺丰等大厂暂停开发全力修补漏洞，资损引发内部问责。",
-    "why_hot": "近期网络安全事件激增，XSS和SQL注入等基础漏洞被大规模利用，导致多家头部企业被迫停止业务开发进行全面整改。内部对资损责任追究严厉，开发人员每日面对大量安全邮件压力，引发技术圈对安全与开发效率平衡的广泛共鸣。",
-    "top_comment_zh": "",
-    "tags": [
-      "网络安全",
-      "大厂动态",
-      "技术风险"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:58:03.882538+00:00"
-  },
-  "v2ex-a48236853074": {
-    "title_zh": "罗技G304微动失灵，用户纠结修换抉择",
-    "category": "产品工具",
-    "one_liner": "经典游戏鼠标G304使用一年微动故障，公模产品泛滥让用户犹豫。",
-    "why_hot": "罗技G304虽为经典款但微动寿命较短的问题再次引发热议。用户发现市面上大量低成本公模鼠标功能相似且价格更低，导致对大牌溢价的质疑，社区讨论焦点集中在是否值得维修或转向高性价比替代品。",
-    "top_comment_zh": "",
-    "tags": [
-      "外设数码",
-      "性价比",
-      "罗技"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:58:03.882538+00:00"
-  },
-  "juejin-43daddcbb658": {
-    "title_zh": "Three.js打造3D汽车交互体验2.0",
-    "category": "AI与科技",
-    "one_liner": "开发者利用Three.js升级3D汽车交互效果，展示前端可视化新玩法。",
-    "why_hot": "该教程展示了如何利用WebGL技术实现更复杂的3D汽车交互场景，属于前端开发进阶内容。在Web3D趋势下，此类提升视觉表现力的技术实践受到前端工程师关注，旨在探索浏览器中实现高保真3D交互的可能性。",
-    "top_comment_zh": "",
-    "tags": [
-      "前端开发",
-      "Three.js",
-      "Web3D"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:58:03.882538+00:00"
-  },
-  "v2ex-61529c562945": {
-    "title_zh": "专才签证赴港工作，探询潜在福利",
-    "category": "社会民生",
-    "one_liner": "员工获港专才签证机会，远程结合线下模式，咨询额外政策红利。",
-    "why_hot": "随着港粤两地人才流动增加，专才签证的性价比成为职场热点。用户关注除薪资外的政策福利，如税务优势、公共服务获取等。这种混合办公模式及跨境工作的细节咨询，反映了当前人才寻求地域多元化发展的趋势。",
-    "top_comment_zh": "",
-    "tags": [
-      "职场流动",
-      "香港工作",
-      "签证政策"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:58:03.882538+00:00"
-  },
-  "juejin-fe545b655cd0": {
-    "title_zh": "IDEA卡顿严重，OpenIdea或成备选方案",
-    "category": "产品工具",
-    "one_liner": "IntelliJ IDEA性能问题频发，开源替代方案OpenIdea受关注。",
-    "why_hot": "IntelliJ IDEA作为Java开发主流工具，近期因内存占用高、卡顿问题频繁被吐槽。社区开始探索基于开源内核的替代方案OpenIdea，讨论其能否在保持功能兼容的同时提供更佳性能，引发了对开发工具选型的新一轮讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "开发工具",
-      "Java开发",
-      "开源软件"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-09T11:58:03.882538+00:00"
-  },
   "global-6061863623f8": {
     "title_zh": "NSA介入互联网安全标准引发争议",
     "category": "国际时事",
@@ -719,5 +479,275 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-11T16:50:59.119339+00:00"
+  },
+  "global-a67d5617c4bb": {
+    "title_zh": "GPT-6.3 Astra传闻引发开发者成本担忧",
+    "category": "AI与科技",
+    "one_liner": "GPT-6.3 Astra亮相，社区聚焦其高昂调用成本与限制性。",
+    "why_hot": "该模型发布信息迅速在开发者社区引发热议。虽然性能备受期待，但社区高赞观点指出其Token定价不具备竞争力且功能受限。这种“高成本、低自由度”的评估让开发者对长期订阅或重度使用产生强烈犹豫。",
+    "top_comment_zh": "我仅剩的一次免费重置额度将用于Fable 5.2，此后彻底弃用。该模型成本太高且限制繁多，完全不符合性价比。",
+    "tags": [
+      "GPT-6.3",
+      "大模型定价",
+      "开发者社区"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:43.668048+00:00"
+  },
+  "global-6dd20ad9d5d4": {
+    "title_zh": "英伟达董事会决议恢复黄仁勋CEO职权",
+    "category": "商业财经",
+    "one_liner": "英伟达正式宣布黄仁勋恢复CEO职务，聚焦法律风险管控。",
+    "why_hot": "针对近期可能涉及的监管与董事会责任问题，英伟达官方发布声明恢复黄仁勋的CEO职权。社区深度解读此举背后的法律逻辑，认为这是基于特拉华州司法先例，通过强化董事会在合规与过失追责上的防线，以应对潜在的司法部调查或诉讼风险。",
+    "top_comment_zh": "特拉华州Caremark判例对董事会的追责门槛极高，结合司法部动向，此举意在通过法律防线规避核心管理层与董事会的连带过失责任。",
+    "tags": [
+      "英伟达",
+      "黄仁勋",
+      "公司治理",
+      "商业法律"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:43.668048+00:00"
+  },
+  "global-f5a50be94f27": {
+    "title_zh": "HN社区发起“你目前对什么感到乐观”大讨论",
+    "category": "综合热点",
+    "one_liner": "Hacker News平台发起年终式开放问答，征集社区乐观议题。",
+    "why_hot": "该话题旨在效仿edge.org的年度经典提问风格，为Hacker News平台寻找一种积极的年终精神共鸣。尽管在技术论坛中较为罕见，但586条的深度回复显示了开发者群体试图在焦虑中探寻技术与社会进步积极面的心理需求。",
+    "top_comment_zh": "",
+    "tags": [
+      "Hacker News",
+      "开放讨论",
+      "社区文化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:43.668048+00:00"
+  },
+  "global-21a22aca9ceb": {
+    "title_zh": "AI模型提交abc猜想与黎曼猜想相关证明",
+    "category": "科学前沿",
+    "one_liner": "数学界聚焦AI大模型提交的abc猜想及相关黎曼假说证明。",
+    "why_hot": "一份关于经典数论难题的PDF文档在HN引发数学家与AI研究者的激烈辩论。社区高赞评论指出，该AI输出的证明中包含了扩展黎曼猜想的证明，且被认为独立于此前的相关研究成果，这引发了对AI在纯数学证明领域突破能力的深度探讨。",
+    "top_comment_zh": "值得注意，这份AI产出的文档包含扩展黎曼猜想的证明（由此推导经典黎曼假说），且推测与Alpoge此前的GRH证明独立，具有独特价值。",
+    "tags": [
+      "abc猜想",
+      "黎曼猜想",
+      "AI数学能力",
+      "纯数学"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:43.668048+00:00"
+  },
+  "baidu-279734a25bab": {
+    "title_zh": "国乒孙颖莎连斩三冠，WTT总决赛夺女单冠军",
+    "category": "文娱游戏",
+    "one_liner": "孙颖莎在WTT总决赛击败王艺迪，成功实现女单与混双双冠。",
+    "why_hot": "作为国乒顶流，孙颖莎在12月13日的WTT香港总决赛女单决赛中4比3险胜队友王艺迪夺冠。在此之前，她已与王楚钦搭档拿下混双冠军。国乒包揽关键冠亚军并实现孙颖莎个人“双冠”的表现，迅速点燃国内体育与社交媒体热度。",
+    "top_comment_zh": "",
+    "tags": [
+      "孙颖莎",
+      "乒乓球",
+      "WTT总决赛",
+      "国乒"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:43.668048+00:00"
+  },
+  "v2ex-a5a2c265ce90": {
+    "title_zh": "GPT-6.3 Astra低倍率推广引发热议",
+    "category": "AI与科技",
+    "one_liner": "用户吐槽AI中转站以极低倍率和高调用量吸引流量，引发社区讨论。",
+    "why_hot": "该推广帖宣称GPT-6.3 Astra调用量巨大且成本极低，还附带Claude新模型和视频生成功能。这种“低价跑量”的策略以及赠送兑换码的营销手段，迅速在V2EX开发者社区引发关于AI服务定价、稳定性和推广套路的激烈讨论。",
+    "top_comment_zh": "这种推广帖通常为了引流，实际体验和宣传的“满血满智”往往有差距，大家小心踩坑。",
+    "tags": [
+      "AI中转站",
+      "GPT-6.3",
+      "开发者社区",
+      "低价营销"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:50.152736+00:00"
+  },
+  "juejin-63e1c314cc43": {
+    "title_zh": "AI生成页面缺乏独特性遭开发者吐槽",
+    "category": "AI与科技",
+    "one_liner": "开发者抱怨AI生成的前端页面风格同质化严重，缺乏设计灵魂。",
+    "why_hot": "随着AI编程工具普及，大量开发者使用其生成前端代码。社区热议发现，AI生成的UI往往带有强烈的“模板味”，缺乏人类设计师的审美创新和细节处理，导致页面看起来千篇一律，引发了关于AI能否替代设计师的深层讨论。",
+    "top_comment_zh": "AI只是模仿了现有代码库的统计规律，它不懂“美”的主观性，所以一眼就能看穿。",
+    "tags": [
+      "前端开发",
+      "AI生成代码",
+      "UI设计",
+      "代码同质化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:50.152736+00:00"
+  },
+  "baidu-787dfb85bc06": {
+    "title_zh": "财政部明确将适当提高养老金水平",
+    "category": "社会民生",
+    "one_liner": "财政部部署2027年财政工作，承诺提高城乡居民及退休人员养老金。",
+    "why_hot": "养老金是民生关注的核心议题。财政部在传达中央经济工作会议精神时，明确提出“适当提高”基础养老金和基本养老金，这一政策信号直接回应了公众对退休生活保障的关切，迅速登上百度热搜，引发广泛社会共鸣。",
+    "top_comment_zh": "终于有官方明确表态要涨养老金了，希望落实速度能跟上，给退休人员一点信心。",
+    "tags": [
+      "养老金调整",
+      "财政政策",
+      "民生保障",
+      "退休人员"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:50.152736+00:00"
+  },
+  "v2ex-7946a639ce80": {
+    "title_zh": "苹果实时换脸播放器App引发隐私争议",
+    "category": "产品工具",
+    "one_liner": "开发者推广本地化实时换脸APP，因用途敏感引发社区警惕。",
+    "why_hot": "该帖子推广一款支持本地处理、隐私安全的实时换脸APP，并赠送兑换码。尽管强调“全程本地处理”，但“任何视频换任何脸孔”的描述及隐晦的用途暗示（如“你懂得”），在V2EX社区引发了关于技术滥用、伦理边界及平台审核机制的担忧与讨论。",
+    "top_comment_zh": "打着“隐私”旗号做换脸，不管技术多炫，这类应用的伦理风险和滥用隐患太大，建议平台严查。",
+    "tags": [
+      "换脸技术",
+      "隐私安全",
+      "iOS开发",
+      "伦理争议"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:50.152736+00:00"
+  },
+  "juejin-2411c0ed8f5a": {
+    "title_zh": "Flutter重写Android混合渲染机制备受期待",
+    "category": "AI与科技",
+    "one_liner": "Flutter团队计划重写Android混合渲染，有望彻底解决UI兼容痛点。",
+    "why_hot": "Flutter在Android平台长期使用Hybrid Composition混合渲染技术，但一直存在窗口管理、输入处理等底层兼容难题。此次官方宣布准备重写该机制，被视为Flutter跨平台稳定性的重大技术突破，引发Flutter开发者群体的强烈关注和期待。",
+    "top_comment_zh": "等了这么多年终于要重写底层了，Android端的体验如果能对齐iOS，Flutter才算真正成熟。",
+    "tags": [
+      "Flutter",
+      "Android开发",
+      "混合渲染",
+      "跨平台框架"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:50.152736+00:00"
+  },
+  "baidu-f1c639d78dcb": {
+    "title_zh": "中国方案亮相APEC与G20，聚焦全球经济增长",
+    "category": "国际时事",
+    "one_liner": "继APEC后，中国将在G20峰会提出促进经济增长的新方案。",
+    "why_hot": "在APEC深圳会议引发热议后，国际社会正密切关注即将召开的G20迈阿密峰会。中国拟围绕“促进经济增长和繁荣”提出具体主张，旨在为全球经济发展提供新思路与解决方案，这一系列外交经济动作备受瞩目。",
+    "top_comment_zh": "",
+    "tags": [
+      "G20峰会",
+      "中国方案",
+      "经济发展",
+      "国际外交"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:55.613767+00:00"
+  },
+  "v2ex-ddba98d22399": {
+    "title_zh": "V2EX用户吐槽GPT 6.3乏力，Gemini快速解决难题",
+    "category": "AI与科技",
+    "one_liner": "用户经历发现GPT 6.3难以解决项目问题，换用Gemini迅速搞定。",
+    "why_hot": "开发者社区近期热议AI模型表现差异。一位用户高强度使用GPT 6.3一天未获解，而切换至Gemini后一小时完美解决，引发关于“陆地神仙”模型实际落地能力与竞品优势的激烈讨论。",
+    "top_comment_zh": "看样子 gpt 6.3 astra 所谓的 [陆地神仙] 还在睡大觉中，我暂时唤不醒它",
+    "tags": [
+      "GPT 6.3",
+      "Gemini",
+      "AI编程",
+      "模型对比"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:55.613767+00:00"
+  },
+  "juejin-4346383dd751": {
+    "title_zh": "ERP老兵为高三孩子开发AI错题工具，分享心得",
+    "category": "产品工具",
+    "one_liner": "资深工程师跨界教育，自研AI工具帮孩子整理错题。",
+    "why_hot": "程序员利用专业技术解决家庭实际需求的故事引发共鸣。作者“仙人抚我顶”作为二十年的ERP专家，专门为高三学生开发了AI错题整理工具，这种技术赋能教育的实践在技术社区获得较高关注度。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI应用",
+      "教育科技",
+      "程序员日常",
+      "错题本"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:55.613767+00:00"
+  },
+  "baidu-f1b86c100f74": {
+    "title_zh": "1938年《生活》杂志南京大屠杀照片震动欧美",
+    "category": "历史人文",
+    "one_liner": "回顾1938年美国杂志刊发南京大屠杀影像，首次震惊西方世界。",
+    "why_hot": "近期关于南京大屠杀历史影像的讨论热度上升。1938年《生活》杂志刊登的屠杀照片，包括幼儿遇难及平民被杀等画面，是早期震惊欧美的直观证据，再次引发公众对这段历史及其国际传播历程的关注。",
+    "top_comment_zh": "",
+    "tags": [
+      "南京大屠杀",
+      "历史影像",
+      "二战历史",
+      "国际传播"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:55.613767+00:00"
+  },
+  "v2ex-3466e9f0a1de": {
+    "title_zh": "macOS备份工具Arklet 0.5.0更新，支持照片冷备",
+    "category": "产品工具",
+    "one_liner": "开源工具Arklet升级，新增Apple照片跨平台备份功能。",
+    "why_hot": "V2EX社区工具分享版块活跃。Arklet从0.1.0迭代至0.5.0，重点解决了iOS/macOS照片封闭生态的备份痛点，将原图、Live Photo等整理为通用目录，支持跨平台恢复，并赠送Pro码，受到mac用户欢迎。",
+    "top_comment_zh": "",
+    "tags": [
+      "macOS工具",
+      "数据备份",
+      "开源软件",
+      "Apple Photos"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:50:55.613767+00:00"
+  },
+  "juejin-f2624fe6c33b": {
+    "title_zh": "TypeScript创始人用MoonBit实现黎曼猜想证明器",
+    "category": "AI与科技",
+    "one_liner": "TypeScript创始人Andrei使用MoonBit语言开发了黎曼猜想形式化证明工具。",
+    "why_hot": "TypeScript创始人Andrei Krizhevsky跨界应用MoonBit语言，利用其高级特性实现黎曼猜想的证明器，展示了MoonBit在数学形式化验证领域的应用潜力，引发编程社区对新兴语言在硬核计算领域应用的热议。",
+    "top_comment_zh": "",
+    "tags": [
+      "MoonBit",
+      "TypeScript",
+      "黎曼猜想",
+      "编程语言"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-13T13:51:02.983999+00:00"
   }
 }
