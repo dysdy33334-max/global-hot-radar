@@ -1,228 +1,4 @@
 {
-  "global-6cf22060f93a": {
-    "title_zh": "Amodei提议TRACE法案旨在限制开源LLM",
-    "category": "AI与科技",
-    "one_liner": "Anthropic CEO提议立法限制开源大模型以确保护城河",
-    "why_hot": "该提案引发技术圈对AI监管与开放性的激烈争论。许多人认为此举旨在通过政策手段遏制中国开源模型的崛起，维护美国头部实验室的垄断地位，反映出AI地缘政治竞争的白热化。",
-    "top_comment_zh": "这证实了技术人员的怀疑：中国开源模型已媲美前沿水平，美方正通过立法试图压制其影响力。",
-    "tags": [
-      "AI监管",
-      "开源模型",
-      "地缘政治"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:45:50.588182+00:00"
-  },
-  "global-40279e7c84cd": {
-    "title_zh": "美政府与AI巨头谋划封杀开源权重模型",
-    "category": "AI与科技",
-    "one_liner": "传言美国多方合谋打压开源AI以巩固私有模型垄断",
-    "why_hot": "社区担忧政府与前沿实验室利益捆绑，试图通过限制开源权重来维持巨额估值与市场支配力。反对者认为这阻碍创新，主张开源是技术民主化与制衡巨头权力的关键。",
-    "top_comment_zh": "人们应强烈抵制，若AI超级巨头的崛起依赖专有模型垄断，这将成为永久固化的权力结构。",
-    "tags": [
-      "开源AI",
-      "行业垄断",
-      "政策博弈"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:45:50.588182+00:00"
-  },
-  "baidu-cb91fef87366": {
-    "title_zh": "中国航展“胖妞”运输机成人气焦点",
-    "category": "综合热点",
-    "one_liner": "中国航展“胖妞”运输机因高人气与亲和形象走红",
-    "why_hot": "在第十六届中国航展上，“胖妞”以其亲民外形和高关注度吸引大量观众围观，成为现场热点。网友调侃其“害羞”，体现了公众对国产大型装备的关注度提升与情感投射，反映了民众民族自豪感的日常化表达。",
-    "top_comment_zh": "",
-    "tags": [
-      "中国航展",
-      "国产装备",
-      "公众情感"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:45:50.588182+00:00"
-  },
-  "v2ex-443fcf0e6c39": {
-    "title_zh": "程序员丈夫被裁后炒股一年引发焦虑争论",
-    "category": "社会民生",
-    "one_liner": "北漂程序员被裁后居家炒股一年，夫妻因职业观念冲突产生矛盾",
-    "why_hot": "该案例典型反映了当前就业寒冬下的职业选择焦虑与家庭内部价值观冲突。丈夫追求自由与退路，妻子担忧经济安全与未来不确定性，这种“躺平”与“上进”的拉锯战引发了大量职场人士与家庭群体的共鸣和讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "职场焦虑",
-      "就业寒冬",
-      "家庭关系"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:45:50.588182+00:00"
-  },
-  "juejin-48636832afbe": {
-    "title_zh": "程序员吐槽代码审查流于形式",
-    "category": "产品工具",
-    "one_liner": "开发者抱怨Code Review走过场，未能实质提升代码质量",
-    "why_hot": "该话题揭示了软件团队协作中的普遍痛点：代码审查往往沦为形式，缺乏深度反馈或机制支持。讨论聚焦于如何优化CR流程，利用AI辅助或调整文化以真正发挥其价值，而非仅仅作为签字手续。",
-    "top_comment_zh": "",
-    "tags": [
-      "代码审查",
-      "开发效率",
-      "团队协作"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:45:50.588182+00:00"
-  },
-  "baidu-6cc3a238ae2a": {
-    "title_zh": "中国粮食产量再创新高，稳超1.4万亿斤",
-    "category": "社会民生",
-    "one_liner": "官方数据显示全国粮食总产连三年站稳1.4万亿斤，增幅1.0%。",
-    "why_hot": "粮食安全是国民关注的核心议题。此次数据不仅刷新纪录，更证实了“大国粮仓”战略的持续成效，增强了公众对粮食供给安全的信心。",
-    "top_comment_zh": "",
-    "tags": [
-      "粮食安全",
-      "国民经济",
-      "统计局数据"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:45:55.984264+00:00"
-  },
-  "v2ex-9542c2eaf4a0": {
-    "title_zh": "程序员怀旧：首个代码编辑器竟是Dreamweaver",
-    "category": "AI与科技",
-    "one_liner": "X平台话题勾起前端开发者回忆，意外发现不少人的入门工具是视觉化编辑器。",
-    "why_hot": "技术工具迭代迅速，早期视觉化编辑器的盛行被当代纯代码编辑器用户视为“异类”，这种技术路径差异引发了程序员群体对于自身成长经历的趣味对比与自嘲。",
-    "top_comment_zh": "没想到评论区里居然没人用过Dreamweaver，它曾是无数前端新人接触代码的第一站。",
-    "tags": [
-      "开发者记忆",
-      "前端技术",
-      "工具演进"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:45:55.984264+00:00"
-  },
-  "juejin-03a7895b9a66": {
-    "title_zh": "Kong热度攀升，技术选型逻辑生变",
-    "category": "AI与科技",
-    "one_liner": "社区探讨为何越来越多团队选用Kong作为网关技术底座。",
-    "why_hot": "Kong作为老牌API网关近年热度不降反升，开发者正试图解构其在现代微服务与云原生架构中的独特优势，以理解技术选型趋势的底层逻辑。",
-    "top_comment_zh": "",
-    "tags": [
-      "API网关",
-      "微服务架构",
-      "技术选型"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:45:55.984264+00:00"
-  },
-  "baidu-f30ebbd0df01": {
-    "title_zh": "师生互扇耳光事件引发管教权热议",
-    "category": "社会民生",
-    "one_liner": "教师因制止学生违纪被解聘，舆论反思教师正当管教权缺位。",
-    "why_hot": "事件因极端且具象的冲突迅速引爆，公众愤怒点并非在于冲突本身，而在于法律与制度层面未能给予教师“正当防卫”或“合理管教”足够的保护，暴露出教育管理的现实困境。",
-    "top_comment_zh": "公众并非支持动手，而是担忧教师正当管教权缺乏制度保障，一旦遇到冲突，老师就成了“弱势群体”。",
-    "tags": [
-      "校园安全",
-      "师生纠纷",
-      "教师权益"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:45:55.984264+00:00"
-  },
-  "v2ex-e1639f9c4e64": {
-    "title_zh": "Windows隐藏快捷键：Shift+右键复制路径",
-    "category": "产品工具",
-    "one_liner": "十年老员工分享高效系统技巧，引发办公室阵阵惊叹与知识共享。",
-    "why_hot": "这个鲜为人知的系统原生快捷键直接戳中了程序员日常频繁操作路径的痛点，同事们的反应证实了其极高的实用价值与惊喜感，迅速在IT圈形成传播。",
-    "top_comment_zh": "Shift+右键直接出路径，效率提升神技，不比Win+V历史剪贴板弱，大家快试试！",
-    "tags": [
-      "Windows技巧",
-      "效率工具",
-      "办公秘籍"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:45:55.984264+00:00"
-  },
-  "juejin-a5d21d67df97": {
-    "title_zh": "Android ProfilingManager实战优化性能",
-    "category": "产品工具",
-    "one_liner": "开发者利用ProfilingManager显著降低App的ANR和内存峰值",
-    "why_hot": "该话题展示了Android新工具在性能调优中的实际效果，大幅改善应用稳定性，引发开发者关注与热议",
-    "top_comment_zh": "",
-    "tags": [
-      "Android开发",
-      "性能优化",
-      "技术分享"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:46:00.291324+00:00"
-  },
-  "baidu-320849b325fe": {
-    "title_zh": "高铁夹拖行事件引发安全讨论",
-    "category": "社会民生",
-    "one_liner": "女子高铁下车被门夹住遭拖行，人身安全引发广泛担忧",
-    "why_hot": "该事件展示了高铁运行中潜在的安全隐患，公众关注乘客安全及车站管理，引发广泛讨论与反思",
-    "top_comment_zh": "",
-    "tags": [
-      "高铁安全",
-      "社会事件",
-      "公共安全"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:46:00.291324+00:00"
-  },
-  "v2ex-f466dd08e367": {
-    "title_zh": "澳洲IT人回国加入国企抉择",
-    "category": "社会民生",
-    "one_liner": "澳洲资深IT人员考虑回国加入国企担任AI高管职位",
-    "why_hot": "海外人才回国加入国企的职位与待遇问题，反映就业市场与人才流动的变化趋势，引发共鸣与讨论",
-    "top_comment_zh": "",
-    "tags": [
-      "海外回国",
-      "国企就业",
-      "职场话题"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:46:00.291324+00:00"
-  },
-  "juejin-33e3dabbcbf3": {
-    "title_zh": "中医结合Three.js做3D天体模型",
-    "category": "科学前沿",
-    "one_liner": "中医师用Three.js制作3D天体模型探讨人体循环理论",
-    "why_hot": "传统中医与现代编程技术的结合新颖有趣，展示知识跨界融合，引发技术圈与传统医学爱好者的兴趣",
-    "top_comment_zh": "",
-    "tags": [
-      "中医",
-      "编程",
-      "创新"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-11T15:46:00.291324+00:00"
-  },
   "baidu-8da45f402692": {
     "title_zh": "证监会拟对晶华微财务造假罚款1.1亿元",
     "category": "商业财经",
@@ -749,5 +525,52 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-14T14:53:07.969716+00:00"
+  },
+  "global-6cf22060f93a": {
+    "title_zh": "Amodei提议法案限制开源大模型引发争议",
+    "category": "AI与科技",
+    "one_liner": "Anthropic CEO提议立法限制开源模型，被指意在扼杀开放生态。",
+    "why_hot": "Dario Amodei提出“TRACE法案”旨在通过监管打击开源大模型，引发技术社区对闭源垄断的担忧。热评认为中国开源模型已比肩前沿，该法案实质是保护西方利益。",
+    "top_comment_zh": "这证实了技术人员的猜测：开源中国模型已比肩前沿，法案意在遏制开放生态。",
+    "tags": [
+      "开源AI",
+      "监管政策",
+      "Anthropic"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T16:01:45.626498+00:00"
+  },
+  "baidu-d0b8b3f18984": {
+    "title_zh": "习近平出席G20领导人集体合影",
+    "category": "国际时事",
+    "one_liner": "国家主席习近平在迈阿密与二十国集团领导人集体合影。",
+    "why_hot": "作为G20核心领导人参与集体合影是重大外交时刻，反映中国在全球多边机制中的参与度，故登上热搜首位。",
+    "top_comment_zh": "",
+    "tags": [
+      "G20峰会",
+      "外交动态"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T16:01:45.626498+00:00"
+  },
+  "baidu-89199f650f3d": {
+    "title_zh": "上海大连深化合作助力东北振兴",
+    "category": "商业财经",
+    "one_liner": "上海大连印发新方案，从帮扶转为产业链跨区域咬合合作。",
+    "why_hot": "大连GDP破万亿后，与上海的合作升级为“十五五”对口方案，标志东北经济地位提升，引发对区域协同发展的热议。",
+    "top_comment_zh": "",
+    "tags": [
+      "区域经济",
+      "东北振兴",
+      "产业合作"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T16:01:45.626498+00:00"
   }
 }
