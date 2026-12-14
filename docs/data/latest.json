@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T21:50:25.825280+08:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T22:52:21.532179+08:00",
   "site": {
     "title": "全网热点情报雷达",
     "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
@@ -16,21 +16,66 @@
   "sections": {
     "global": [
       {
-        "id": "global-6cf22060f93a",
+        "id": "global-155061265ec7",
         "rank": 1,
         "section": "global",
-        "topic": "Dario Amodei LLMs TRACE Act",
-        "why_spiking": "6 evidence items on hackernews generated 5,271 native interactions. Dario Amodei wants to destroy open LLMs through the TRACE Act? See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+        "topic": "GitHub Sponsors 1k 1k",
+        "why_spiking": "6 evidence items on hackernews generated 6,181 native interactions. GitHub Sponsors took a $1k fee on a $1k donation",
         "momentum": "building",
-        "velocity_score": 4073.14,
+        "velocity_score": 4407.32,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 1798,
-            "points": 3473
+            "comments": 1502,
+            "points": 4679
+          }
+        },
+        "top_comment": "\"Hi, GitHub Staff again. We found a bug for a small number of one-time GitHub Sponsors payments that can cause maintainers to receive less than intended. We’re working on a fix and determining the...\" - avni5",
+        "evidence_urls": [
+          "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "https://www.githubstatus.com/incidents/53t083fsgv4t",
+          "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "https://github.com/pocketbase/pocketbase/issues/7872"
+        ],
+        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "GitHub捐款平台被曝收取千元手续费",
+          "category": "商业财经",
+          "one_liner": "用户投诉GitHub Sponsors对小额一次性捐款收取巨额费用，官方承认存在计算Bug。",
+          "why_hot": "GitHub官方突然介入讨论，承认部分一次性付款因Bug导致维护者实收金额低于预期。该事件引发开发者社区对平台收费机制透明度的强烈质疑，高赞评论均聚焦于官方修复进度与赔付方案。",
+          "top_comment_zh": "官方再次回应：发现少量一次性支付存在Bug导致维护者少收款，正在紧急修复并核算影响范围。",
+          "tags": [
+            "GitHub",
+            "开发者社区",
+            "平台纠纷"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-14T14:52:49.507433+00:00"
+        }
+      },
+      {
+        "id": "global-6cf22060f93a",
+        "rank": 2,
+        "section": "global",
+        "topic": "Dario Amodei LLMs TRACE Act",
+        "why_spiking": "6 evidence items on hackernews generated 5,060 native interactions. Dario Amodei wants to destroy open LLMs through the TRACE Act? See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+        "momentum": "new-this-week",
+        "velocity_score": 3541.14,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1731,
+            "points": 3329
           }
         },
         "top_comment": "\"This probably just gives confirmation of what many technical people already suspected: open-source, open-weight chinese models are now on-par with what was deemed as \"the frontier\" just, say, 6...\" - brunooliv",
@@ -39,7 +84,7 @@
           "https://twitter.com/i/trending/2130681329087906197",
           "https://twitter.com/claudeligula/status/2131458547317604808",
           "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
-          "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/"
+          "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xuspMdi5lq-RI1vYhJaYii1SmRI-17U4Ds0CTge0vknxGPtmo75GEQycBJmX9IuQu6Eul8atKp722HHaDmsE7lLOshPEpY8BCEwniBOMkFjNaXjyTAAPtaswutiTFlCIhXCtrtzasC-H71Dxasjd90XJM6RE3qiHVgW5yiQmxZdmR-iuFiFrmqaxzy0TYG1MEZQ_pJDfMZfDtkoeA3mNbNMSICXBLnafMprcQVVEvbnfi2d-MH_ay8LbNWaUMjD_IVCDfjCYsOZw7Ek-EDZ31aqA/4wh/X8Nfao7jQ3KudrjKNc5vyA/h5/h001.TbsKVp_Eh4PswjR5EiwMOIsQEu-4UeBhhfN5QysMHhk"
         ],
         "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
         "origin": "last30days",
@@ -61,66 +106,21 @@
         }
       },
       {
-        "id": "global-155061265ec7",
-        "rank": 2,
-        "section": "global",
-        "topic": "GitHub Sponsors 1k 1k",
-        "why_spiking": "6 evidence items on hackernews generated 5,387 native interactions. GitHub Sponsors took a $1k fee on a $1k donation",
-        "momentum": "building",
-        "velocity_score": 3520.05,
-        "sources": [
-          "hackernews"
-        ],
-        "corroboration_count": 1,
-        "engagement": {
-          "hackernews": {
-            "comments": 1436,
-            "points": 3951
-          }
-        },
-        "top_comment": "\"Hi, GitHub Staff again. We found a bug for a small number of one-time GitHub Sponsors payments that can cause maintainers to receive less than intended. We’re working on a fix and determining the...\" - avni5",
-        "evidence_urls": [
-          "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-          "https://www.githubstatus.com/incidents/53t083fsgv4t",
-          "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-          "https://github.com/pocketbase/pocketbase/issues/7872",
-          "https://bauer.codes/post/2026/12/post-quantum-github-ssh/"
-        ],
-        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-        "origin": "last30days",
-        "summary": {
-          "title_zh": "GitHub Sponsors捐款收费争议",
-          "category": "产品工具",
-          "one_liner": "GitHub Sponsors对1000美元捐款收取1000美元手续费，引发开发者不满。",
-          "why_hot": "GitHub Sponsors的收费政策异常，社区质疑其合理性和透明度，讨论如何修正以恢复信任。",
-          "top_comment_zh": "哇，这太糟糕了。可能是某处计算错误，但这把GitHub置于一个难以理清的局面。如果他们要修复，有多少笔支付……",
-          "tags": [
-            "GitHub",
-            "开源",
-            "收费政策"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-10T14:51:07.746124+00:00"
-        }
-      },
-      {
         "id": "global-a67d5617c4bb",
         "rank": 3,
         "section": "global",
         "topic": "GPT-6.3 Astra",
-        "why_spiking": "6 evidence items on hackernews generated 3,630 native interactions. GPT-6.3 Astra https://x.com/ArtificialAnlys/status/2131467792155312418",
-        "momentum": "building",
-        "velocity_score": 3082.81,
+        "why_spiking": "6 evidence items on hackernews generated 3,565 native interactions. GPT-6.3 Astra https://x.com/ArtificialAnlys/status/2131467792155312418",
+        "momentum": "new-this-week",
+        "velocity_score": 2685.08,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 1268,
-            "points": 2362
+            "comments": 1247,
+            "points": 2318
           }
         },
         "top_comment": "\"I have one last free reset to use for Fable 5.2 use this week and that is the last time I'm going to see a token from it ever again. Not at all cost competitive and too limited. Why do I need a...\" - Fordec",
@@ -128,8 +128,8 @@
           "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
           "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
           "https://openai.com/index/introducing-gpt-6-3-astra/",
-          "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-          "https://www.signalandnoise.email/projects/geb-astra/"
+          "https://twitter.com/gokayfem/status/2132155118778757339",
+          "https://twitter.com/elietoubiana/status/2131530157823594789"
         ],
         "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
         "origin": "last30days",
@@ -151,13 +151,58 @@
         }
       },
       {
-        "id": "global-6dd20ad9d5d4",
+        "id": "global-040d280220da",
         "rank": 4,
+        "section": "global",
+        "topic": "December 2026",
+        "why_spiking": "6 evidence items on hackernews generated 3,050 native interactions. Ask HN: What are you working on? (December 2026) What are you working on? What have you been curious about lately?",
+        "momentum": "building",
+        "velocity_score": 1927.73,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1448,
+            "points": 1602
+          }
+        },
+        "top_comment": "\"I'm working on World Watcher (https://worldwatcher.live). It's an interactive world map of live webcam streams from YouTube. The idea is to offer a high-quality and fun experience of simply...\" - quinito",
+        "evidence_urls": [
+          "https://news.ycombinator.com/item?id=50880426",
+          "https://arm.jonpalmisc.com/",
+          "https://www.lynalden.com/december-2026-newsletter/",
+          "https://news.ycombinator.com/item?id=50883203",
+          "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/"
+        ],
+        "url": "https://news.ycombinator.com/item?id=50880426",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "HackerNews热议：你在打造什么产品",
+          "category": "AI与科技",
+          "one_liner": "HackerNews发起月度开发进展分享，全球开发者聚焦新兴创意项目与行业趋势。",
+          "why_hot": "作为开发者核心阵地，该月度贴引发近1500条评论的高额互动。社区热情在于通过高频交流洞察技术风向，高赞评论展示了结合AI与地图技术的创新应用案例。",
+          "top_comment_zh": "正在开发World Watcher：整合全球YouTube实时直播流的高清交互式地图，旨在提供沉浸式全球探索体验。",
+          "tags": [
+            "独立开发",
+            "HackerNews",
+            "科技趋势"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-14T14:52:49.507433+00:00"
+        }
+      },
+      {
+        "id": "global-6dd20ad9d5d4",
+        "rank": 5,
         "section": "global",
         "topic": "Nvidia Reinstates Jensen Huang as CEO",
         "why_spiking": "6 evidence items on hackernews generated 8,463 native interactions. Nvidia Reinstates Jensen Huang as CEO https://nvidianews.nvidia.com/news/nvidia-board-reinstates-j... https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress...",
         "momentum": "building",
-        "velocity_score": 1846.82,
+        "velocity_score": 1804.36,
         "sources": [
           "hackernews"
         ],
@@ -197,416 +242,362 @@
         }
       },
       {
-        "id": "global-f5a50be94f27",
-        "rank": 5,
-        "section": "global",
-        "topic": "you optimistic about",
-        "why_spiking": "1 evidence item on hackernews generated 874 native interactions. Ask HN: What are you optimistic about? I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-questi",
-        "momentum": "new-this-week",
-        "velocity_score": 1311.0,
-        "sources": [
-          "hackernews"
-        ],
-        "corroboration_count": 1,
-        "engagement": {
-          "hackernews": {
-            "comments": 586,
-            "points": 288
-          }
-        },
-        "top_comment": "",
-        "evidence_urls": [
-          "https://news.ycombinator.com/item?id=50872798"
-        ],
-        "url": "https://news.ycombinator.com/item?id=50872798",
-        "origin": "last30days",
-        "summary": {
-          "title_zh": "HN社区发起“你目前对什么感到乐观”大讨论",
-          "category": "综合热点",
-          "one_liner": "Hacker News平台发起年终式开放问答，征集社区乐观议题。",
-          "why_hot": "该话题旨在效仿edge.org的年度经典提问风格，为Hacker News平台寻找一种积极的年终精神共鸣。尽管在技术论坛中较为罕见，但586条的深度回复显示了开发者群体试图在焦虑中探寻技术与社会进步积极面的心理需求。",
-          "top_comment_zh": "",
-          "tags": [
-            "Hacker News",
-            "开放讨论",
-            "社区文化"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:43.668048+00:00"
-        }
-      },
-      {
-        "id": "global-21a22aca9ceb",
+        "id": "global-35f0cc4f5df6",
         "rank": 6,
         "section": "global",
-        "topic": "abc conjecture pdf",
-        "why_spiking": "5 evidence items on hackernews generated 1,178 native interactions. The abc conjecture [pdf]",
-        "momentum": "new-this-week",
-        "velocity_score": 1222.27,
+        "topic": "DeepSeek-v4.1-Flash-1214",
+        "why_spiking": "6 evidence items on hackernews generated 1,693 native interactions. DeepSeek-v4.1-Flash-1214",
+        "momentum": "building",
+        "velocity_score": 1737.71,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 555,
-            "points": 623
+            "comments": 466,
+            "points": 1227
           }
         },
-        "top_comment": "\"It's notable that this OpenAI drop includes a proof of the Extended Riemann Hypothesis (which implies the classical Riemann Hypothesis) that is presumably independent of the GRH proof that Alpoge...\" - pelican0",
+        "top_comment": "\"Amazing! This is Dario's nightmare coming to fruition. Deepseek should keep releasing models like this. It has been nothing short of amazing to use Deepseek Flash V4.1 1017 since it...\" - abybaddi009",
         "evidence_urls": [
-          "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-          "https://news.ycombinator.com/item?id=50796465",
-          "https://rjlipton.com/2012/09/12/the-abc-conjecture-and-cryptography/",
-          "https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026",
-          "https://x.com/__alpoge__/status/2130080183470411888"
+          "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/",
+          "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "https://api-docs.deepseek.com/zh-cn/updates/",
+          "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "https://www.doubleai.com/research/gb300-speed-on-b200-hardware"
         ],
-        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/",
         "origin": "last30days",
         "summary": {
-          "title_zh": "AI模型提交abc猜想与黎曼猜想相关证明",
-          "category": "科学前沿",
-          "one_liner": "数学界聚焦AI大模型提交的abc猜想及相关黎曼假说证明。",
-          "why_hot": "一份关于经典数论难题的PDF文档在HN引发数学家与AI研究者的激烈辩论。社区高赞评论指出，该AI输出的证明中包含了扩展黎曼猜想的证明，且被认为独立于此前的相关研究成果，这引发了对AI在纯数学证明领域突破能力的深度探讨。",
-          "top_comment_zh": "值得注意，这份AI产出的文档包含扩展黎曼猜想的证明（由此推导经典黎曼假说），且推测与Alpoge此前的GRH证明独立，具有独特价值。",
+          "title_zh": "DeepSeek新模型Flash发布引爆热议",
+          "category": "AI与科技",
+          "one_liner": "DeepSeek上线最新Flash模型，其高性价比推理能力引发全球科技圈强烈关注。",
+          "why_hot": "该模型被社区视为对OpenAI的强力挑战，讨论聚焦于其极致的性能价格比与开放生态优势。高赞评论直接将其定位为行业巨头的“噩梦”，突显了开源模型竞争格局的剧烈变化。",
+          "top_comment_zh": "太震撼了！这就是OpenAI CEO Dario（达里奥）最害怕的场景成真。DeepSeek应保持这种高频且高质量的模型迭代。",
           "tags": [
-            "abc猜想",
-            "黎曼猜想",
-            "AI数学能力",
-            "纯数学"
+            "DeepSeek",
+            "开源大模型",
+            "AI竞争"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:43.668048+00:00"
+          "updated_at": "2026-12-14T14:52:49.507433+00:00"
         }
       }
     ],
     "cn": [
       {
-        "id": "baidu-279734a25bab",
+        "id": "baidu-824bd429d52b",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "孙颖莎4比3王艺迪夺得女单冠军",
-        "description": "12月13日，在2026年世界乒乓球职业大联盟（WTT）香港总决赛女单决赛中，国乒选手孙颖莎战胜队友王艺迪，夺得冠军。此前在12日的混双决赛中，孙颖莎和王楚钦也已夺冠。",
+        "title": "三方面原因加重甘肃地震人员伤亡",
+        "description": "12月14日，甘肃省举行发布会介绍会宁5.8级地震救援情况。甘肃省地震局分析称，此次地震具浅源、逆冲型及凌晨发震三个特点，加重了人员伤亡。目前该局已启动一级响应，派出100多名队员赴震区开展监测与调查等工作。",
         "heat_label": "热度 780万",
-        "url": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%89%E6%96%B9%E9%9D%A2%E5%8E%9F%E5%9B%A0%E5%8A%A0%E9%87%8D%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E4%BA%BA%E5%91%98%E4%BC%A4%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 1,
         "summary": {
-          "title_zh": "国乒孙颖莎连斩三冠，WTT总决赛夺女单冠军",
-          "category": "文娱游戏",
-          "one_liner": "孙颖莎在WTT总决赛击败王艺迪，成功实现女单与混双双冠。",
-          "why_hot": "作为国乒顶流，孙颖莎在12月13日的WTT香港总决赛女单决赛中4比3险胜队友王艺迪夺冠。在此之前，她已与王楚钦搭档拿下混双冠军。国乒包揽关键冠亚军并实现孙颖莎个人“双冠”的表现，迅速点燃国内体育与社交媒体热度。",
+          "title_zh": "甘肃会宁5.8级地震伤亡加剧原因解析",
+          "category": "社会民生",
+          "one_liner": "甘肃地震局通报会宁5.8级地震，指出浅源、逆冲及凌晨发震三大特征致伤亡加重。",
+          "why_hot": "作为突发自然灾害，该事件持续牵动民众神经。官方明确界定地震学属性并启动一级应急响应，社区高度关注后续救援进展及震区地质监测通报。",
           "top_comment_zh": "",
           "tags": [
-            "孙颖莎",
-            "乒乓球",
-            "WTT总决赛",
-            "国乒"
+            "甘肃地震",
+            "灾害救援",
+            "公共安全"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:43.668048+00:00"
+          "updated_at": "2026-12-14T14:52:49.507433+00:00"
         }
       },
       {
-        "id": "v2ex-a5a2c265ce90",
+        "id": "v2ex-546e814aee65",
         "platform": "V2EX",
         "section": "cn",
-        "title": "[AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。",
-        "description": "节点: 推广｜GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有**0.013x**，压力不大。 爽吃地址：https://aiask.me ，分组：gpt - 跑量 2 ，**稳定满血满智，限时送 8 倍极速**！ 顺带发点**赛博鸡蛋**，回复用户 id 就发。 用户 ID，在登录后面板的左边 LOGO 旁边。 [**最新福利**] 1，分组：**Opus5.5 haiku-5-5 sonnet-5-5 跑量**，满血满智商极速。这次除了支持 claude-opus-5-5、还支持 claude-haiku-5-5、claude-sonnet-5-5。倍率不变，还是原来的 **0.05x** 2，分组：**视频-按秒计费**，上架 **happywan** (短剧制作神器) 视频模型，生成视频时间可长达 45 秒，适合短剧制作，价格低至**0.042** / 秒。happywa",
-        "heat_label": "97 条回复",
-        "url": "https://www.v2ex.com/t/1264250",
+        "title": "提车了",
+        "description": "节点: 汽车｜上次发帖是 2025 年 11 月 13 日，当时问各位 V 友买 BYD 还是大众。一年过去，最后选择了大众。感谢各位当时的建议。 https://imgly.net/i/2026/12/14/87690122.jpg",
+        "heat_label": "168 条回复",
+        "url": "https://www.v2ex.com/t/1264402",
         "rank": 2,
         "summary": {
-          "title_zh": "GPT-6.3 Astra低倍率推广引发热议",
-          "category": "AI与科技",
-          "one_liner": "用户吐槽AI中转站以极低倍率和高调用量吸引流量，引发社区讨论。",
-          "why_hot": "该推广帖宣称GPT-6.3 Astra调用量巨大且成本极低，还附带Claude新模型和视频生成功能。这种“低价跑量”的策略以及赠送兑换码的营销手段，迅速在V2EX开发者社区引发关于AI服务定价、稳定性和推广套路的激烈讨论。",
-          "top_comment_zh": "这种推广帖通常为了引流，实际体验和宣传的“满血满智”往往有差距，大家小心踩坑。",
+          "title_zh": "V2EX用户年度选车结果：最终选大众",
+          "category": "综合热点",
+          "one_liner": "V2EX用户提车一年回顾贴，记录从纠结BYD与大众到最终选择大众的品牌消费决策。",
+          "why_hot": "在新能源汽车全面渗透的当下，该“反向选择”燃油车或合资品牌的案例极具讨论度。168条回复聚焦于传统合资与新能源品牌在长期持有中的实际体验对比。",
+          "top_comment_zh": "",
           "tags": [
-            "AI中转站",
-            "GPT-6.3",
-            "开发者社区",
-            "低价营销"
+            "汽车品牌",
+            "消费决策",
+            "V2EX"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:50.152736+00:00"
+          "updated_at": "2026-12-14T14:52:49.507433+00:00"
         }
       },
       {
-        "id": "juejin-63e1c314cc43",
+        "id": "juejin-5e846bc14b97",
         "platform": "掘金",
         "section": "cn",
-        "title": "AI 做出来的页面，为什么一眼就能看出来",
-        "description": "作者: 尘世中一位迷途小书童（924 阅读）",
-        "heat_label": "热度值 540",
-        "url": "https://juejin.cn/post/7717589133097435190",
+        "title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！",
+        "description": "作者: 蝎子莱莱爱打怪（2821 阅读）",
+        "heat_label": "热度值 1431",
+        "url": "https://juejin.cn/post/7717966830875017266",
         "rank": 3,
         "summary": {
-          "title_zh": "AI生成页面缺乏独特性遭开发者吐槽",
+          "title_zh": "GPT-6.3 Astra 实测：额度三倍成本降九成",
           "category": "AI与科技",
-          "one_liner": "开发者抱怨AI生成的前端页面风格同质化严重，缺乏设计灵魂。",
-          "why_hot": "随着AI编程工具普及，大量开发者使用其生成前端代码。社区热议发现，AI生成的UI往往带有强烈的“模板味”，缺乏人类设计师的审美创新和细节处理，导致页面看起来千篇一律，引发了关于AI能否替代设计师的深层讨论。",
-          "top_comment_zh": "AI只是模仿了现有代码库的统计规律，它不懂“美”的主观性，所以一眼就能看穿。",
+          "one_liner": "开发者实测 GPT-6.3 Astra，发现其性价比极高，能高效应对复杂编程挑战。",
+          "why_hot": "全网热议该模型的高性价比，用户实测显示其额度翻倍且成本大幅降低，显著提升了开发效率。这种突破引发了关于AI工具未来定价与性能边界的广泛讨论。",
+          "top_comment_zh": "",
           "tags": [
-            "前端开发",
-            "AI生成代码",
-            "UI设计",
-            "代码同质化"
+            "GPT-6.3",
+            "AI编程",
+            "成本优化"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:50.152736+00:00"
+          "updated_at": "2026-12-14T14:52:54.354433+00:00"
         }
       },
       {
-        "id": "baidu-787dfb85bc06",
+        "id": "baidu-a98bbc961c1b",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "财政部：将适当提高养老金",
-        "description": "近日，财政部召开党组会议传达学习中央经济工作会议精神，明确2027年财政工作十大要点。会议指出明年要实施更积极有效的财政政策，发行超长期特别国债，化解地方债风险，并适当提高城乡居民基础养老金和退休人员基本养老金。",
+        "title": "“DeepSeek想要变成人了”",
+        "description": "近日，DeepSeek创始人梁文锋密集约见国内多家人形机器人企业负责人，已投资或拟投资至少四家。事件起因于大模型高质量文本数据面临耗尽，物理世界成为新数据源与竞争方向。目前，梁文锋已出资并组建研发队伍，想为DeepSeek“找一具身体”。",
         "heat_label": "热度 771万",
-        "url": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9CDeepSeek%E6%83%B3%E8%A6%81%E5%8F%98%E6%88%90%E4%BA%BA%E4%BA%86%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 4,
         "summary": {
-          "title_zh": "财政部明确将适当提高养老金水平",
-          "category": "社会民生",
-          "one_liner": "财政部部署2027年财政工作，承诺提高城乡居民及退休人员养老金。",
-          "why_hot": "养老金是民生关注的核心议题。财政部在传达中央经济工作会议精神时，明确提出“适当提高”基础养老金和基本养老金，这一政策信号直接回应了公众对退休生活保障的关切，迅速登上百度热搜，引发广泛社会共鸣。",
-          "top_comment_zh": "终于有官方明确表态要涨养老金了，希望落实速度能跟上，给退休人员一点信心。",
+          "title_zh": "DeepSeek 创始人密集接触人形机器人企业",
+          "category": "AI与科技",
+          "one_liner": "梁文锋因数据瓶颈布局机器人领域，为 DeepSeek 探索物理世界入口。",
+          "why_hot": "文本数据耗尽迫使大模型转向物理世界，DeepSeek 创始人密集洽谈机器人投资，意图为其AI大脑寻找身体。这一跨界举动标志着AI竞争从纯算法转向具身智能。",
+          "top_comment_zh": "",
           "tags": [
-            "养老金调整",
-            "财政政策",
-            "民生保障",
-            "退休人员"
+            "DeepSeek",
+            "具身智能",
+            "行业转折"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:50.152736+00:00"
+          "updated_at": "2026-12-14T14:52:54.354433+00:00"
         }
       },
       {
-        "id": "v2ex-7946a639ce80",
+        "id": "v2ex-02dc6ff1874c",
         "platform": "V2EX",
         "section": "cn",
-        "title": "我开发了一个实时换脸播放器 App，内置浏览器换脸。送 20 个兑换码。先到先得。",
-        "description": "节点: 推广｜我开发了一个苹果的 App，实时换脸播放器，内置浏览器，只需一张照片，实时替换视频人脸！本地影片、浏览器视频，多人换脸，边看边换。全程手机本地处理，绝对隐私，任何视频换任何脸孔。（你懂得） https://apps.apple.com/app/id6803730452 先送 5 个： WY6JW66NHRA6 LX6KKA3EXLFH AEPKJY343X7M 7H6HELWRXL9A FKHKXHX674W3",
-        "heat_label": "50 条回复",
-        "url": "https://www.v2ex.com/t/1264221",
+        "title": "纳指回撤 17% 后，定投和一次性买入怎么选？｜老倔驴分享",
+        "description": "节点: 推广｜纳指刚从高点回撤了约 17%，「手里有笔钱，一次性买还是分批」这个问题又活了。 之前我们说定投很科学( /t/1260807 )，这次要说：**手里有一笔钱，一次性买入大概率比定投赚得多。** 定投摊低成本靠微笑曲线——先跌、多买份额、再涨回来。但纳指大多数时间不在跌，长期单边向上，微笑曲线根本不出现，分批买就变成每一批都比上一批贵。 Vanguard 研究过美股历史，一次性买入跑赢分批的概率约三分之二；纳指 41 年历史里，任意一天买入持有 10 年，胜率 93%。 举个直观的：12 万，指数一年涨 15%，一次性赚 1.8 万，分 12 个月定投约赚一半。差的那 9000，就是你为「分批」付的保费。 不过场内纳指 ETF 溢价十几个点，也不合适一次性买太多。 定投 vs 一次性，看情况而定，钱是工资结余还是存量资金、标的是震荡还是单边向上、没有溢价、你扛不扛得住浮亏。 我不劝任何人梭哈",
+        "heat_label": "150 条回复",
+        "url": "https://www.v2ex.com/t/1264394",
         "rank": 5,
         "summary": {
-          "title_zh": "苹果实时换脸播放器App引发隐私争议",
-          "category": "产品工具",
-          "one_liner": "开发者推广本地化实时换脸APP，因用途敏感引发社区警惕。",
-          "why_hot": "该帖子推广一款支持本地处理、隐私安全的实时换脸APP，并赠送兑换码。尽管强调“全程本地处理”，但“任何视频换任何脸孔”的描述及隐晦的用途暗示（如“你懂得”），在V2EX社区引发了关于技术滥用、伦理边界及平台审核机制的担忧与讨论。",
-          "top_comment_zh": "打着“隐私”旗号做换脸，不管技术多炫，这类应用的伦理风险和滥用隐患太大，建议平台严查。",
+          "title_zh": "纳指回撤17%：定投 vs 一次性买入怎么选",
+          "category": "商业财经",
+          "one_liner": "老驴基于数据建议，在单边上涨市场中，存量资金一次性买入通常优于定投。",
+          "why_hot": "美股大跌引发投资焦虑，社区聚焦“分批 vs 一次性”争论。数据表明纳指长期向上，定投往往错失收益，但需警惕ETF溢价及浮亏承受力。",
+          "top_comment_zh": "",
           "tags": [
-            "换脸技术",
-            "隐私安全",
-            "iOS开发",
-            "伦理争议"
+            "纳斯达克",
+            "投资策略",
+            "定投"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:50.152736+00:00"
+          "updated_at": "2026-12-14T14:52:54.354433+00:00"
         }
       },
       {
-        "id": "juejin-2411c0ed8f5a",
+        "id": "juejin-07369e044e4a",
         "platform": "掘金",
         "section": "cn",
-        "title": "Flutter 准备重写 Android Hybrid Composition，终于啊！！",
-        "description": "作者: 恋猫de小郭（707 阅读）",
-        "heat_label": "热度值 441",
-        "url": "https://juejin.cn/post/7717572795618377743",
+        "title": "GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频",
+        "description": "作者: 王若风（749 阅读）",
+        "heat_label": "热度值 342",
+        "url": "https://juejin.cn/post/7718358221707460635",
         "rank": 6,
         "summary": {
-          "title_zh": "Flutter重写Android混合渲染机制备受期待",
+          "title_zh": "GPT-6.3 Astra 深度实测：8 个实验与 10 个作品",
           "category": "AI与科技",
-          "one_liner": "Flutter团队计划重写Android混合渲染，有望彻底解决UI兼容痛点。",
-          "why_hot": "Flutter在Android平台长期使用Hybrid Composition混合渲染技术，但一直存在窗口管理、输入处理等底层兼容难题。此次官方宣布准备重写该机制，被视为Flutter跨平台稳定性的重大技术突破，引发Flutter开发者群体的强烈关注和期待。",
-          "top_comment_zh": "等了这么多年终于要重写底层了，Android端的体验如果能对齐iOS，Flutter才算真正成熟。",
+          "one_liner": "博主通过多重实验与社区作品分析，评估 GPT-6.3 Astra 的真实表现与创意应用。",
+          "why_hot": "在GPT-6.3 Astra热潮中，博主不盲目吹捧，而是结合10个社区作品与8个实验进行理性评测，甚至用它剪辑视频。这种客观视角满足了用户对AI实际能力的验证需求。",
+          "top_comment_zh": "",
           "tags": [
-            "Flutter",
-            "Android开发",
-            "混合渲染",
-            "跨平台框架"
+            "GPT-6.3",
+            "工具评测",
+            "创意应用"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:50.152736+00:00"
+          "updated_at": "2026-12-14T14:52:54.354433+00:00"
         }
       },
       {
-        "id": "baidu-f1c639d78dcb",
+        "id": "baidu-289b3cfae5fb",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "从APEC到G20 中国方案汇聚发展合力",
-        "description": "在20多天前的亚太经合组织（APEC）深圳会议上，习近平主席为促进亚太繁荣发展提出一系列中国主张，引发热烈持久回响。如今，“G20时间”即将开启，国际社会瞩目习近平主席在迈阿密峰会期间围绕“促进经济增长和繁荣”主题提出中国方案，为世界经济发展把脉开方。",
+        "title": "迈阿密迎来G20峰会时刻",
+        "description": "二十国集团（G20）领导人第二十一次峰会在美国佛罗里达州迈阿密举行。连日来，迈阿密街头巷尾装点一新，迎接峰会时刻到来。",
         "heat_label": "热度 761万",
-        "url": "https://www.baidu.com/s?wd=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%9D%A5G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E5%88%BB&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 7,
         "summary": {
-          "title_zh": "中国方案亮相APEC与G20，聚焦全球经济增长",
+          "title_zh": "迈阿密盛装迎接 G20 领导人峰会召开",
           "category": "国际时事",
-          "one_liner": "继APEC后，中国将在G20峰会提出促进经济增长的新方案。",
-          "why_hot": "在APEC深圳会议引发热议后，国际社会正密切关注即将召开的G20迈阿密峰会。中国拟围绕“促进经济增长和繁荣”提出具体主张，旨在为全球经济发展提供新思路与解决方案，这一系列外交经济动作备受瞩目。",
+          "one_liner": "美国迈阿密完成城市景观装点，迎接 G20 领导人第二十一次峰会举行。",
+          "why_hot": "G20 峰会是美国主办的重大国际多边活动，迈阿密的盛大准备彰显了其对全球政经议程的重视。峰会期间将聚焦全球经济治理与地缘政治对话。",
           "top_comment_zh": "",
           "tags": [
             "G20峰会",
-            "中国方案",
-            "经济发展",
-            "国际外交"
+            "国际外交",
+            "迈阿密"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:55.613767+00:00"
+          "updated_at": "2026-12-14T14:52:54.354433+00:00"
         }
       },
       {
-        "id": "v2ex-ddba98d22399",
+        "id": "v2ex-b239052693e1",
         "platform": "V2EX",
         "section": "cn",
-        "title": "gpt 6.3 astra ultra 未能解决我的项目问题，花了一天 10-20 小时高强度使用未果，换 gemini 不到 1 小时完美解决",
-        "description": "节点: OpenAI｜看样子 gpt 6.3 astra 所谓的 [陆地神仙] 还在睡大觉中，我暂时唤不醒它",
-        "heat_label": "34 条回复",
-        "url": "https://www.v2ex.com/t/1264237",
+        "title": "这个月杠杆赚了 32.1W 刀，怎么运回国难住我了，特来请教",
+        "description": "节点: 问与答｜我已经很久不玩了，刚开始接触还是十年前，第一次接触 btc 还是 7000 左右人民币的时候，后来 18 年又玩了一阵，当时是冲这狗狗币去的，扔里点钱最后也没剩下啥，然后也就没管剩下的钱，这个月把剩下的钱直接梭哈 btc 了，现在着实已经回本，但不知道怎么把米运回国，我想着用币安 c2c 的方式，感觉这个是不是靠谱点？有没有人了解给出个主意",
+        "heat_label": "149 条回复",
+        "url": "https://www.v2ex.com/t/1264519",
         "rank": 8,
         "summary": {
-          "title_zh": "V2EX用户吐槽GPT 6.3乏力，Gemini快速解决难题",
-          "category": "AI与科技",
-          "one_liner": "用户经历发现GPT 6.3难以解决项目问题，换用Gemini迅速搞定。",
-          "why_hot": "开发者社区近期热议AI模型表现差异。一位用户高强度使用GPT 6.3一天未获解，而切换至Gemini后一小时完美解决，引发关于“陆地神仙”模型实际落地能力与竞品优势的激烈讨论。",
-          "top_comment_zh": "看样子 gpt 6.3 astra 所谓的 [陆地神仙] 还在睡大觉中，我暂时唤不醒它",
+          "title_zh": "加密币获利32万美金，回国转账成难题",
+          "category": "社会民生",
+          "one_liner": "老玩家本月梭哈比特币获利颇丰，因跨境合规风险不知如何安全将资产转入国内。",
+          "why_hot": "该用户分享从2014年至2018年亏损后，近期重仓比特币成功回本并获利32.1万美金的经历。由于加密货币在中国大陆属于灰色地带，大额资金通过C2C等渠道转回国内涉及严格的反洗钱审查与税务合规，社区热议其安全变现的可行性与风险。",
+          "top_comment_zh": "",
           "tags": [
-            "GPT 6.3",
-            "Gemini",
-            "AI编程",
-            "模型对比"
+            "加密货币",
+            "跨境理财",
+            "金融合规"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:55.613767+00:00"
+          "updated_at": "2026-12-14T14:53:07.969716+00:00"
         }
       },
       {
-        "id": "juejin-4346383dd751",
+        "id": "juejin-74d0c83f6c76",
         "platform": "掘金",
         "section": "cn",
-        "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
-        "description": "作者: 仙人抚我顶（570 阅读）",
-        "heat_label": "热度值 378",
-        "url": "https://juejin.cn/post/7717591358976229419",
+        "title": "Android 17 QPR2 解读，看下谷歌还有什么花活",
+        "description": "作者: 恋猫de小郭（458 阅读）",
+        "heat_label": "热度值 252",
+        "url": "https://juejin.cn/post/7718207197440507913",
         "rank": 9,
         "summary": {
-          "title_zh": "ERP老兵为高三孩子开发AI错题工具，分享心得",
-          "category": "产品工具",
-          "one_liner": "资深工程师跨界教育，自研AI工具帮孩子整理错题。",
-          "why_hot": "程序员利用专业技术解决家庭实际需求的故事引发共鸣。作者“仙人抚我顶”作为二十年的ERP专家，专门为高三学生开发了AI错题整理工具，这种技术赋能教育的实践在技术社区获得较高关注度。",
+          "title_zh": "深度解析Android 17 QPR2新特性",
+          "category": "AI与科技",
+          "one_liner": "开发者聚焦谷歌系统最新季度更新，探索新功能及潜在技术变化。",
+          "why_hot": "随着谷歌发布Android 17 QPR2更新，国内开发者社区迅速跟进解读。文章旨在通过技术视角剖析该版本中可能新增的API、安全补丁及用户体验优化，帮助开发者预判设备适配与功能开发的新趋势。",
           "top_comment_zh": "",
           "tags": [
-            "AI应用",
-            "教育科技",
-            "程序员日常",
-            "错题本"
+            "Android",
+            "系统更新",
+            "移动端开发"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:55.613767+00:00"
+          "updated_at": "2026-12-14T14:53:07.969716+00:00"
         }
       },
       {
-        "id": "baidu-f1b86c100f74",
+        "id": "baidu-a7bcdecf6562",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "南京大屠杀照片震动欧美",
-        "description": "1938年，美国《生活》杂志刊出南京大屠杀照片。杂志收录了幼儿被炸死、大规模屠杀平民、同胞头颅被挂铁丝网等四张照片，震动欧美。",
+        "title": "银行理财大面积回撤",
+        "description": "近期，银行理财大面积回撤‌，这次下跌的不只是固收+，甚至一向被当成“存款平替”、风险等级为R1的理财也出现了小部分回撤。12月以来，多家银行理财公司表示旗下有产品因募集规模不达下限而募集失败，涉及产品达到13只。",
         "heat_label": "热度 752万",
-        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E9%93%B6%E8%A1%8C%E7%90%86%E8%B4%A2%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%9B%9E%E6%92%A4&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 10,
         "summary": {
-          "title_zh": "1938年《生活》杂志南京大屠杀照片震动欧美",
-          "category": "历史人文",
-          "one_liner": "回顾1938年美国杂志刊发南京大屠杀影像，首次震惊西方世界。",
-          "why_hot": "近期关于南京大屠杀历史影像的讨论热度上升。1938年《生活》杂志刊登的屠杀照片，包括幼儿遇难及平民被杀等画面，是早期震惊欧美的直观证据，再次引发公众对这段历史及其国际传播历程的关注。",
+          "title_zh": "银行理财大面积回撤，存款平替遇冷",
+          "category": "商业财经",
+          "one_liner": "低风险理财出现回撤且多只产品募集失败，市场避险情绪显著升温。",
+          "why_hot": "近期包括R1级在内的多类银行理财产品出现净值下跌，且12月以来13只产品因募集不足下限而发行失败。这打破了大众对理财“保本稳赚”的固有认知，反映出当前经济环境下居民投资信心不足及机构募资难度加大。",
           "top_comment_zh": "",
           "tags": [
-            "南京大屠杀",
-            "历史影像",
-            "二战历史",
-            "国际传播"
+            "银行理财",
+            "金融风险",
+            "投资理财"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:55.613767+00:00"
+          "updated_at": "2026-12-14T14:53:07.969716+00:00"
         }
       },
       {
-        "id": "v2ex-3466e9f0a1de",
+        "id": "v2ex-86d964697a57",
         "platform": "V2EX",
         "section": "cn",
-        "title": "macOS 加密备份工具 Arklet 更新到 0.5.0：新增 Apple 照片冷备、压缩限速与快照对比（送 Pro 买断码）",
-        "description": "节点: 分享创造｜前几天在 V2EX 发了 Arklet 0.1.0 的介绍贴（基础定位和原理详情可以看上一篇：https://v2ex.com/t/1263281 ）。这几天集中迭代了一轮，连发了几个版本，刚刚把 **0.5.0** 推了上去，整理一下相对 0.1.0 比较大的变化，也再送一批 Pro 买断码给 V 友体验。 ### 一、几个主要的新功能 1. **Apple 照片零锁定冷备份（0.5.0）** 新增了独立的 Apple 照片备份计划，不再是把整个封闭的 `.photoslibrary` 硬塞进去，而是将原图、Live Photo（`.heic` + `.mov`）、RAW+JPEG 配对和编辑成片，按拍摄时间整理成跨平台可读的普通目录（`Apple Photos/YYYY/YYYY-MM/` 或 `YYYY/`）。恢复到 macOS、Windows、Linux 或 NAS 上都能直接打开",
-        "heat_label": "31 条回复",
-        "url": "https://www.v2ex.com/t/1264242",
+        "title": "20261214 深圳买车买哪个油车还是电车？",
+        "description": "节点: 深圳｜# 目前深漂十几年了，从没摸过车，只是有驾照，想买个车 ## 看的有 rav4 和 宋 ultra 和 model y #### 需求是没有用车的地方，仅仅只是为了回老家过年拜年 #### 深圳回老家 700km 左右，买电车怕充电好久，自己也没冲电固定车位 #### 目前主推看了 rav4 落地龙华店 15.8w 挂东莞惠州牌还没试驾 #### 请问有车的大佬们选哪个好呀谢谢",
+        "heat_label": "123 条回复",
+        "url": "https://www.v2ex.com/t/1264437",
         "rank": 11,
         "summary": {
-          "title_zh": "macOS备份工具Arklet 0.5.0更新，支持照片冷备",
-          "category": "产品工具",
-          "one_liner": "开源工具Arklet升级，新增Apple照片跨平台备份功能。",
-          "why_hot": "V2EX社区工具分享版块活跃。Arklet从0.1.0迭代至0.5.0，重点解决了iOS/macOS照片封闭生态的备份痛点，将原图、Live Photo等整理为通用目录，支持跨平台恢复，并赠送Pro码，受到mac用户欢迎。",
+          "title_zh": "深圳购车纠结：无固定车位选油车还是电车？",
+          "category": "综合热点",
+          "one_liner": "深漂用户因缺乏固定充电桩且需长途回家，在Rav4、宋Ultra和Model Y间犹豫。",
+          "why_hot": "发帖人计划购买用于长途返乡的私家车，核心痛点在于无固定车位导致充电不便，且担心冬季续航焦虑。社区讨论集中在“无桩环境下电车的实际使用体验”与“油车可靠性”的权衡，引发对新能源车落地成本的探讨。",
           "top_comment_zh": "",
           "tags": [
-            "macOS工具",
-            "数据备份",
-            "开源软件",
-            "Apple Photos"
+            "购车指南",
+            "新能源车",
+            "深圳生活"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:50:55.613767+00:00"
+          "updated_at": "2026-12-14T14:53:07.969716+00:00"
         }
       },
       {
-        "id": "juejin-f2624fe6c33b",
+        "id": "juejin-91bd10b0e635",
         "platform": "掘金",
         "section": "cn",
-        "title": "TypeScript 创始人使用 MoonBit 实现黎曼猜想证明器",
-        "description": "作者: 前端之虎陈随易（444 阅读）",
-        "heat_label": "热度值 243",
-        "url": "https://juejin.cn/post/7717667079604600882",
+        "title": "告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践",
+        "description": "作者: _Coco_（247 阅读）",
+        "heat_label": "热度值 225",
+        "url": "https://juejin.cn/post/7718670531814506506",
         "rank": 12,
         "summary": {
-          "title_zh": "TypeScript创始人用MoonBit实现黎曼猜想证明器",
+          "title_zh": "构建顶级科技官网：去AI化动效实践",
           "category": "AI与科技",
-          "one_liner": "TypeScript创始人Andrei使用MoonBit语言开发了黎曼猜想形式化证明工具。",
-          "why_hot": "TypeScript创始人Andrei Krizhevsky跨界应用MoonBit语言，利用其高级特性实现黎曼猜想的证明器，展示了MoonBit在数学形式化验证领域的应用潜力，引发编程社区对新兴语言在硬核计算领域应用的热议。",
+          "one_liner": "设计师分享如何避免网页设计的AI审美疲劳，打造高质量动效的完整方案。",
+          "why_hot": "针对当前AI生成内容泛滥导致的“紫粉味”和静态化问题，文章提出了一套前端动效工程实践。通过展示具体的代码与视觉技巧，帮助开发者摆脱平庸的AI模板，提升网站的专业度与交互体验，满足对高品质界面的需求。",
           "top_comment_zh": "",
           "tags": [
-            "MoonBit",
-            "TypeScript",
-            "黎曼猜想",
-            "编程语言"
+            "前端开发",
+            "UI设计",
+            "Web动效"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-13T13:51:02.983999+00:00"
+          "updated_at": "2026-12-14T14:53:07.969716+00:00"
         }
       }
     ]

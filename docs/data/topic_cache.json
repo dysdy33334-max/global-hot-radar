@@ -1,244 +1,4 @@
 {
-  "global-6061863623f8": {
-    "title_zh": "NSA介入互联网安全标准引发争议",
-    "category": "国际时事",
-    "one_liner": "NSA对网络安全标准制定施加影响，技术社区担忧后门风险。",
-    "why_hot": "NSA在网络安全标准制定中的角色引发广泛讨论，技术社区担忧政府介入可能引入安全隐患，社区热议如何平衡国家安全与技术中立。",
-    "top_comment_zh": "来自同一份新闻稿：'我们的当前评估，在与这些科技公司协商后认为，最近的安全改进并不构成即时和广泛的威胁。'",
-    "tags": [
-      "网络安全",
-      "NSA",
-      "技术标准"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:07.746124+00:00"
-  },
-  "global-1c2ad10e4833": {
-    "title_zh": "Jensen Huang被指辞职传闻",
-    "category": "商业财经",
-    "one_liner": "NVIDIA CEO Jensen Huang被指辞职，引发技术圈热议。",
-    "why_hot": "Jensen Huang作为AI芯片巨头CEO，其动态影响全球科技产业，传闻引发对NVIDIA未来领导层的讨论。",
-    "top_comment_zh": "我认为这里的讨论有些短视。显然他做错了什么，但也显然政府成员和其他参与者可能早在这件事发生好几年之前就知晓一切……",
-    "tags": [
-      "NVIDIA",
-      "AI芯片",
-      "领导层变动"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:07.746124+00:00"
-  },
-  "global-155061265ec7": {
-    "title_zh": "GitHub Sponsors捐款收费争议",
-    "category": "产品工具",
-    "one_liner": "GitHub Sponsors对1000美元捐款收取1000美元手续费，引发开发者不满。",
-    "why_hot": "GitHub Sponsors的收费政策异常，社区质疑其合理性和透明度，讨论如何修正以恢复信任。",
-    "top_comment_zh": "哇，这太糟糕了。可能是某处计算错误，但这把GitHub置于一个难以理清的局面。如果他们要修复，有多少笔支付……",
-    "tags": [
-      "GitHub",
-      "开源",
-      "收费政策"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:07.746124+00:00"
-  },
-  "global-95372d9bf317": {
-    "title_zh": "Cloudflare撤回比利时DNS服务",
-    "category": "AI与科技",
-    "one_liner": "Cloudflare因监管压力撤回比利时1.1.1.1 DNS服务。",
-    "why_hot": "Cloudflare在比利时的服务受限，引发对欧洲科技监管与创新的讨论，社区担忧监管过度影响技术发展。",
-    "top_comment_zh": "作为一个相对自豪的欧洲人，这读起来很悲伤……继续这种'自毁长城'的行为只会伤害我们的进步和未来相关性。我希望我们……",
-    "tags": [
-      "Cloudflare",
-      "DNS",
-      "欧盟监管"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:07.746124+00:00"
-  },
-  "baidu-99b6f0837124": {
-    "title_zh": "中央定调生育政策支持",
-    "category": "社会民生",
-    "one_liner": "中央经济工作会议强调落实生育支持政策，促进人口长期均衡。",
-    "why_hot": "国家层面强化生育支持，包括育儿补贴、教育扣除等具体措施，地方配套细则陆续出台，引发社会广泛关注。",
-    "top_comment_zh": "",
-    "tags": [
-      "生育政策",
-      "人口发展",
-      "育儿补贴"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:07.746124+00:00"
-  },
-  "v2ex-ad05a744ff2f": {
-    "title_zh": "运营用AI重构系统致技术部受训",
-    "category": "AI与科技",
-    "one_liner": "运营人员用Claude套餐低成本重构系统，引发高层对技术部高薪低效的质疑。",
-    "why_hot": "该案例生动展示了AI编码工具对传统开发岗位的冲击。社区热议焦点在于，当非技术人员能用千元成本替代高薪团队数月的工作量时，技术部门的价值定位与生存危机成为职场焦虑的新源头。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI编程",
-      "职场危机",
-      "效率革命"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:14.171423+00:00"
-  },
-  "baidu-271e7e1e36ca": {
-    "title_zh": "中央明确明年继续提高养老金",
-    "category": "社会民生",
-    "one_liner": "中央经济工作会议确认明年将提高城乡居民及退休人员养老金，并补助困难群众。",
-    "why_hot": "作为扩大内需的重要政策信号，此举直接惠及1.8亿人。在当前经济环境下，民生保障政策的明确释放极大提振了公众信心，成为近期社会关注度最高的利好消息之一。",
-    "top_comment_zh": "",
-    "tags": [
-      "养老金",
-      "经济政策",
-      "民生福祉"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:14.171423+00:00"
-  },
-  "v2ex-04634acd3217": {
-    "title_zh": "程序员为何没推荐WD-40？",
-    "category": "综合热点",
-    "one_liner": "楼主疑惑V2EX技术社区为何缺乏对WD-40这一实用生活工具的推荐。",
-    "why_hot": "话题以轻松视角切入，折射出技术社区讨论边界与生活常识脱节的有趣现象。网友借此调侃“信息茧房”，既分享了维修干货，也引发了对极客社区实际生活能力短板的幽默反思。",
-    "top_comment_zh": "",
-    "tags": [
-      "生活工具",
-      "社区文化",
-      "数码维修"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:14.171423+00:00"
-  },
-  "juejin-88c754eecd59": {
-    "title_zh": "Prompt要求输出JSON为何总翻车？",
-    "category": "AI与科技",
-    "one_liner": "探讨大模型在强制JSON输出场景下频繁失败的技术原因与优化策略。",
-    "why_hot": "结构化输出是AI工程化落地的核心痛点。文章直击开发者在实际应用（如Agent调用工具）中遇到的稳定性难题，引发了关于提示词工程技巧与模型底层机制的深入技术讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "大模型",
-      "Prompt工程",
-      "JSON输出"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:14.171423+00:00"
-  },
-  "baidu-440a3a80796d": {
-    "title_zh": "中国加入世贸组织25周年",
-    "category": "国际时事",
-    "one_liner": "国新办发布会回顾入世25年，关税水平降至7.3%，履行承诺并共享机遇。",
-    "why_hot": "作为重大历史节点，此次发布会系统梳理了中国融入全球贸易体系的成就。数据直观展示了关税降低与开放程度提升，在复杂国际背景下强化了“合作共赢”与开放型经济建设的信号。",
-    "top_comment_zh": "",
-    "tags": [
-      "入世25周年",
-      "国际贸易",
-      "开放政策"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:14.171423+00:00"
-  },
-  "v2ex-27a52959cdb4": {
-    "title_zh": "115网盘高价无空间会员引跑路担忧",
-    "category": "商业财经",
-    "one_liner": "115网盘18周年促销无空间会员被指性价比低，用户担忧其资金链稳定性。",
-    "why_hot": "115网盘因早期涉及灰色地带业务及长期缺乏正规化资金监管，用户对其长期经营稳定性存疑。此次促销“无空间”限制引发质疑，社区热议其是否具备长久服务能力及潜在跑路风险。",
-    "top_comment_zh": "",
-    "tags": [
-      "网盘",
-      "云服务",
-      "消费决策"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:20.779374+00:00"
-  },
-  "juejin-01ad76d4e3ea": {
-    "title_zh": "Agent集群调度20个Codex重写Rust项目",
-    "category": "AI与科技",
-    "one_liner": "开发者探索用智能体集群并行驱动多个AI编码助手重写基础组件。",
-    "why_hot": "AI Agent（智能体）自主协作是前沿探索方向。该实践展示了大规模并行调用AI模型进行复杂代码重写的可行性，虽具实验性质，但引发了对AI自主编程能力边界的热议。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI Agent",
-      "自动编程",
-      "Rust"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:20.779374+00:00"
-  },
-  "baidu-29c6ee4955eb": {
-    "title_zh": "世羽总收官21分制，15分制改革引争议",
-    "category": "文娱游戏",
-    "one_liner": "羽总最后一次采用21分制，即将转向15分制以缩短时长，球员分歧大。",
-    "why_hot": "世界羽联为提升转播商业价值推行计分改革，直接改变比赛节奏与战术体系。该变动涉及球员核心利益，引发职业选手与球迷关于竞技公平性与观赏性的大幅讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "羽毛球",
-      "赛制改革",
-      "体育商业"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:20.779374+00:00"
-  },
-  "v2ex-3468c1d657ec": {
-    "title_zh": "程序员吐槽公司要求应用容忍Redis宕机",
-    "category": "综合热点",
-    "one_liner": "规范强制应用容忍缓存层故障，被开发者批评为忽视基础设施高可用的形式主义。",
-    "why_hot": "某公司将网络变更导致的故障简单归咎于“缓存非数据源”规范，强行要求应用降级。这种忽视运维基建改进、将基础设施问题转嫁给业务开发的决策，暴露了企业内部管理僵化与责任转嫁痛点。",
-    "top_comment_zh": "",
-    "tags": [
-      "Redis",
-      "架构设计",
-      "职场吐槽"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:20.779374+00:00"
-  },
-  "juejin-ffbb3db7002e": {
-    "title_zh": "Spring AI整合DeepSeek构建AI客服实战",
-    "category": "产品工具",
-    "one_liner": "教程演示用Spring框架结合国产大模型，30分钟快速构建生产级客服系统。",
-    "why_hot": "企业级应用快速集成开源大模型成为刚需。该实战教程提供了可落地的完整方案，契合了Java开发者将AI能力融入现有业务系统的热点需求，降低了技术接入门槛。",
-    "top_comment_zh": "",
-    "tags": [
-      "Spring AI",
-      "DeepSeek",
-      "企业开发"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-10T14:51:20.779374+00:00"
-  },
   "global-6cf22060f93a": {
     "title_zh": "Amodei提议TRACE法案旨在限制开源LLM",
     "category": "AI与科技",
@@ -749,5 +509,245 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-13T13:51:02.983999+00:00"
+  },
+  "global-155061265ec7": {
+    "title_zh": "GitHub捐款平台被曝收取千元手续费",
+    "category": "商业财经",
+    "one_liner": "用户投诉GitHub Sponsors对小额一次性捐款收取巨额费用，官方承认存在计算Bug。",
+    "why_hot": "GitHub官方突然介入讨论，承认部分一次性付款因Bug导致维护者实收金额低于预期。该事件引发开发者社区对平台收费机制透明度的强烈质疑，高赞评论均聚焦于官方修复进度与赔付方案。",
+    "top_comment_zh": "官方再次回应：发现少量一次性支付存在Bug导致维护者少收款，正在紧急修复并核算影响范围。",
+    "tags": [
+      "GitHub",
+      "开发者社区",
+      "平台纠纷"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:52:49.507433+00:00"
+  },
+  "global-040d280220da": {
+    "title_zh": "HackerNews热议：你在打造什么产品",
+    "category": "AI与科技",
+    "one_liner": "HackerNews发起月度开发进展分享，全球开发者聚焦新兴创意项目与行业趋势。",
+    "why_hot": "作为开发者核心阵地，该月度贴引发近1500条评论的高额互动。社区热情在于通过高频交流洞察技术风向，高赞评论展示了结合AI与地图技术的创新应用案例。",
+    "top_comment_zh": "正在开发World Watcher：整合全球YouTube实时直播流的高清交互式地图，旨在提供沉浸式全球探索体验。",
+    "tags": [
+      "独立开发",
+      "HackerNews",
+      "科技趋势"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:52:49.507433+00:00"
+  },
+  "global-35f0cc4f5df6": {
+    "title_zh": "DeepSeek新模型Flash发布引爆热议",
+    "category": "AI与科技",
+    "one_liner": "DeepSeek上线最新Flash模型，其高性价比推理能力引发全球科技圈强烈关注。",
+    "why_hot": "该模型被社区视为对OpenAI的强力挑战，讨论聚焦于其极致的性能价格比与开放生态优势。高赞评论直接将其定位为行业巨头的“噩梦”，突显了开源模型竞争格局的剧烈变化。",
+    "top_comment_zh": "太震撼了！这就是OpenAI CEO Dario（达里奥）最害怕的场景成真。DeepSeek应保持这种高频且高质量的模型迭代。",
+    "tags": [
+      "DeepSeek",
+      "开源大模型",
+      "AI竞争"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:52:49.507433+00:00"
+  },
+  "baidu-824bd429d52b": {
+    "title_zh": "甘肃会宁5.8级地震伤亡加剧原因解析",
+    "category": "社会民生",
+    "one_liner": "甘肃地震局通报会宁5.8级地震，指出浅源、逆冲及凌晨发震三大特征致伤亡加重。",
+    "why_hot": "作为突发自然灾害，该事件持续牵动民众神经。官方明确界定地震学属性并启动一级应急响应，社区高度关注后续救援进展及震区地质监测通报。",
+    "top_comment_zh": "",
+    "tags": [
+      "甘肃地震",
+      "灾害救援",
+      "公共安全"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:52:49.507433+00:00"
+  },
+  "v2ex-546e814aee65": {
+    "title_zh": "V2EX用户年度选车结果：最终选大众",
+    "category": "综合热点",
+    "one_liner": "V2EX用户提车一年回顾贴，记录从纠结BYD与大众到最终选择大众的品牌消费决策。",
+    "why_hot": "在新能源汽车全面渗透的当下，该“反向选择”燃油车或合资品牌的案例极具讨论度。168条回复聚焦于传统合资与新能源品牌在长期持有中的实际体验对比。",
+    "top_comment_zh": "",
+    "tags": [
+      "汽车品牌",
+      "消费决策",
+      "V2EX"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:52:49.507433+00:00"
+  },
+  "juejin-5e846bc14b97": {
+    "title_zh": "GPT-6.3 Astra 实测：额度三倍成本降九成",
+    "category": "AI与科技",
+    "one_liner": "开发者实测 GPT-6.3 Astra，发现其性价比极高，能高效应对复杂编程挑战。",
+    "why_hot": "全网热议该模型的高性价比，用户实测显示其额度翻倍且成本大幅降低，显著提升了开发效率。这种突破引发了关于AI工具未来定价与性能边界的广泛讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "GPT-6.3",
+      "AI编程",
+      "成本优化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:52:54.354433+00:00"
+  },
+  "baidu-a98bbc961c1b": {
+    "title_zh": "DeepSeek 创始人密集接触人形机器人企业",
+    "category": "AI与科技",
+    "one_liner": "梁文锋因数据瓶颈布局机器人领域，为 DeepSeek 探索物理世界入口。",
+    "why_hot": "文本数据耗尽迫使大模型转向物理世界，DeepSeek 创始人密集洽谈机器人投资，意图为其AI大脑寻找身体。这一跨界举动标志着AI竞争从纯算法转向具身智能。",
+    "top_comment_zh": "",
+    "tags": [
+      "DeepSeek",
+      "具身智能",
+      "行业转折"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:52:54.354433+00:00"
+  },
+  "v2ex-02dc6ff1874c": {
+    "title_zh": "纳指回撤17%：定投 vs 一次性买入怎么选",
+    "category": "商业财经",
+    "one_liner": "老驴基于数据建议，在单边上涨市场中，存量资金一次性买入通常优于定投。",
+    "why_hot": "美股大跌引发投资焦虑，社区聚焦“分批 vs 一次性”争论。数据表明纳指长期向上，定投往往错失收益，但需警惕ETF溢价及浮亏承受力。",
+    "top_comment_zh": "",
+    "tags": [
+      "纳斯达克",
+      "投资策略",
+      "定投"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:52:54.354433+00:00"
+  },
+  "juejin-07369e044e4a": {
+    "title_zh": "GPT-6.3 Astra 深度实测：8 个实验与 10 个作品",
+    "category": "AI与科技",
+    "one_liner": "博主通过多重实验与社区作品分析，评估 GPT-6.3 Astra 的真实表现与创意应用。",
+    "why_hot": "在GPT-6.3 Astra热潮中，博主不盲目吹捧，而是结合10个社区作品与8个实验进行理性评测，甚至用它剪辑视频。这种客观视角满足了用户对AI实际能力的验证需求。",
+    "top_comment_zh": "",
+    "tags": [
+      "GPT-6.3",
+      "工具评测",
+      "创意应用"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:52:54.354433+00:00"
+  },
+  "baidu-289b3cfae5fb": {
+    "title_zh": "迈阿密盛装迎接 G20 领导人峰会召开",
+    "category": "国际时事",
+    "one_liner": "美国迈阿密完成城市景观装点，迎接 G20 领导人第二十一次峰会举行。",
+    "why_hot": "G20 峰会是美国主办的重大国际多边活动，迈阿密的盛大准备彰显了其对全球政经议程的重视。峰会期间将聚焦全球经济治理与地缘政治对话。",
+    "top_comment_zh": "",
+    "tags": [
+      "G20峰会",
+      "国际外交",
+      "迈阿密"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:52:54.354433+00:00"
+  },
+  "v2ex-b239052693e1": {
+    "title_zh": "加密币获利32万美金，回国转账成难题",
+    "category": "社会民生",
+    "one_liner": "老玩家本月梭哈比特币获利颇丰，因跨境合规风险不知如何安全将资产转入国内。",
+    "why_hot": "该用户分享从2014年至2018年亏损后，近期重仓比特币成功回本并获利32.1万美金的经历。由于加密货币在中国大陆属于灰色地带，大额资金通过C2C等渠道转回国内涉及严格的反洗钱审查与税务合规，社区热议其安全变现的可行性与风险。",
+    "top_comment_zh": "",
+    "tags": [
+      "加密货币",
+      "跨境理财",
+      "金融合规"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:53:07.969716+00:00"
+  },
+  "juejin-74d0c83f6c76": {
+    "title_zh": "深度解析Android 17 QPR2新特性",
+    "category": "AI与科技",
+    "one_liner": "开发者聚焦谷歌系统最新季度更新，探索新功能及潜在技术变化。",
+    "why_hot": "随着谷歌发布Android 17 QPR2更新，国内开发者社区迅速跟进解读。文章旨在通过技术视角剖析该版本中可能新增的API、安全补丁及用户体验优化，帮助开发者预判设备适配与功能开发的新趋势。",
+    "top_comment_zh": "",
+    "tags": [
+      "Android",
+      "系统更新",
+      "移动端开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:53:07.969716+00:00"
+  },
+  "baidu-a7bcdecf6562": {
+    "title_zh": "银行理财大面积回撤，存款平替遇冷",
+    "category": "商业财经",
+    "one_liner": "低风险理财出现回撤且多只产品募集失败，市场避险情绪显著升温。",
+    "why_hot": "近期包括R1级在内的多类银行理财产品出现净值下跌，且12月以来13只产品因募集不足下限而发行失败。这打破了大众对理财“保本稳赚”的固有认知，反映出当前经济环境下居民投资信心不足及机构募资难度加大。",
+    "top_comment_zh": "",
+    "tags": [
+      "银行理财",
+      "金融风险",
+      "投资理财"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:53:07.969716+00:00"
+  },
+  "v2ex-86d964697a57": {
+    "title_zh": "深圳购车纠结：无固定车位选油车还是电车？",
+    "category": "综合热点",
+    "one_liner": "深漂用户因缺乏固定充电桩且需长途回家，在Rav4、宋Ultra和Model Y间犹豫。",
+    "why_hot": "发帖人计划购买用于长途返乡的私家车，核心痛点在于无固定车位导致充电不便，且担心冬季续航焦虑。社区讨论集中在“无桩环境下电车的实际使用体验”与“油车可靠性”的权衡，引发对新能源车落地成本的探讨。",
+    "top_comment_zh": "",
+    "tags": [
+      "购车指南",
+      "新能源车",
+      "深圳生活"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:53:07.969716+00:00"
+  },
+  "juejin-91bd10b0e635": {
+    "title_zh": "构建顶级科技官网：去AI化动效实践",
+    "category": "AI与科技",
+    "one_liner": "设计师分享如何避免网页设计的AI审美疲劳，打造高质量动效的完整方案。",
+    "why_hot": "针对当前AI生成内容泛滥导致的“紫粉味”和静态化问题，文章提出了一套前端动效工程实践。通过展示具体的代码与视觉技巧，帮助开发者摆脱平庸的AI模板，提升网站的专业度与交互体验，满足对高品质界面的需求。",
+    "top_comment_zh": "",
+    "tags": [
+      "前端开发",
+      "UI设计",
+      "Web动效"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:53:07.969716+00:00"
   }
 }
