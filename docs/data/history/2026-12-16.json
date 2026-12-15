@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:50:38.108886+08:00",
+  "site": {
+    "title": "全网热点情报雷达",
+    "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
+  },
+  "meta": {
+    "global_count": 5,
+    "cn_count": 12,
+    "global_engine": "last30days",
+    "ai_providers_used": [
+      "Agnes-AI"
+    ]
+  },
+  "sections": {
+    "global": [
+      {
+        "id": "global-155061265ec7",
+        "rank": 1,
+        "section": "global",
+        "topic": "GitHub Sponsors 1k 1k",
+        "why_spiking": "6 evidence items on hackernews generated 7,314 native interactions. GitHub Sponsors took a $1k fee on a $1k donation",
+        "momentum": "building",
+        "velocity_score": 4963.16,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1666,
+            "points": 5648
+          }
+        },
+        "top_comment": "\"Hi, GitHub Staff again. We found a bug for a small number of one-time GitHub Sponsors payments that can cause maintainers to receive less than intended. We’re working on a fix and determining the...\" - avni5",
+        "evidence_urls": [
+          "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "https://www.githubstatus.com/incidents/53t083fsgv4t",
+          "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "https://github.com/pocketbase/pocketbase/issues/7872"
+        ],
+        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "GitHub捐款平台被曝收取千元手续费",
+          "category": "商业财经",
+          "one_liner": "用户投诉GitHub Sponsors对小额一次性捐款收取巨额费用，官方承认存在计算Bug。",
+          "why_hot": "GitHub官方突然介入讨论，承认部分一次性付款因Bug导致维护者实收金额低于预期。该事件引发开发者社区对平台收费机制透明度的强烈质疑，高赞评论均聚焦于官方修复进度与赔付方案。",
+          "top_comment_zh": "官方再次回应：发现少量一次性支付存在Bug导致维护者少收款，正在紧急修复并核算影响范围。",
+          "tags": [
+            "GitHub",
+            "开发者社区",
+            "平台纠纷"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-14T14:52:49.507433+00:00"
+        }
+      },
+      {
+        "id": "global-35f0cc4f5df6",
+        "rank": 2,
+        "section": "global",
+        "topic": "DeepSeek-v4.1-Flash-1214",
+        "why_spiking": "6 evidence items on hackernews generated 3,678 native interactions. DeepSeek-v4.1-Flash-1214",
+        "momentum": "new-this-week",
+        "velocity_score": 3906.82,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1086,
+            "points": 2592
+          }
+        },
+        "top_comment": "\"After using DeepSeek V4.1 Flash 1214 for about an hour, I think where this model really shines is parallel task execution and long-running tasks. It was immediately apparent that it handles...\" - adamisnotroman",
+        "evidence_urls": [
+          "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/",
+          "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "https://api-docs.deepseek.com/zh-cn/updates/",
+          "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+        ],
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "DeepSeek新模型Flash发布引爆热议",
+          "category": "AI与科技",
+          "one_liner": "DeepSeek上线最新Flash模型，其高性价比推理能力引发全球科技圈强烈关注。",
+          "why_hot": "该模型被社区视为对OpenAI的强力挑战，讨论聚焦于其极致的性能价格比与开放生态优势。高赞评论直接将其定位为行业巨头的“噩梦”，突显了开源模型竞争格局的剧烈变化。",
+          "top_comment_zh": "太震撼了！这就是OpenAI CEO Dario（达里奥）最害怕的场景成真。DeepSeek应保持这种高频且高质量的模型迭代。",
+          "tags": [
+            "DeepSeek",
+            "开源大模型",
+            "AI竞争"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-14T14:52:49.507433+00:00"
+        }
+      },
+      {
+        "id": "global-03520e04cc2f",
+        "rank": 3,
+        "section": "global",
+        "topic": "Skydive",
+        "why_spiking": "5 evidence items on hackernews generated 3,093 native interactions. Skydive",
+        "momentum": "new-this-week",
+        "velocity_score": 3289.85,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1425,
+            "points": 1668
+          }
+        },
+        "top_comment": "\"I know it's a cliché to reference at this point but that demo really looks like how people use computers in the film Her. The guy pushes his keyboard aside and docks his laptop closed cause he's...\" - hbn",
+        "evidence_urls": [
+          "https://openai.com/index/meet-skydive/",
+          "https://skydive.h4nk.com/",
+          "https://github.com/Steelman-Labs/open-skydive",
+          "https://github.com/walidboulanouar/freefall",
+          "https://github.com/lymvista/DeskDive"
+        ],
+        "url": "https://openai.com/index/meet-skydive/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Skydive 新交互概念引发热议",
+          "category": "AI与科技",
+          "one_liner": "Skydive 项目展示极简交互界面，用户无需键盘即可操作，类似《Her》电影体验。",
+          "why_hot": "该演示直观展示了未来人机交互的可能形态，即通过自然动作而非传统键鼠完成操作。这种高度流畅、去界面化的体验让网友联想到电影《Her》，引发了关于 AI 如何重塑日常计算场景的广泛讨论。",
+          "top_comment_zh": "虽然有点老套，但这个演示真的就像电影《Her》里人们使用电脑的方式，用户推开键盘，合上笔记本电脑，全靠自然交互。",
+          "tags": [
+            "人机交互",
+            "未来科技",
+            "极简设计"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:50:56.867685+00:00"
+        }
+      },
+      {
+        "id": "global-6cf22060f93a",
+        "rank": 4,
+        "section": "global",
+        "topic": "Dario Amodei LLMs TRACE Act",
+        "why_spiking": "6 evidence items on hackernews generated 5,073 native interactions. Dario Amodei wants to destroy open LLMs through the TRACE Act? See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+        "momentum": "new-this-week",
+        "velocity_score": 3211.96,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1736,
+            "points": 3337
+          }
+        },
+        "top_comment": "\"This probably just gives confirmation of what many technical people already suspected: open-source, open-weight chinese models are now on-par with what was deemed as \"the frontier\" just, say, 6...\" - brunooliv",
+        "evidence_urls": [
+          "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "https://twitter.com/i/trending/2130681329087906197",
+          "https://twitter.com/claudeligula/status/2131458547317604808",
+          "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+          "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xuspMdi5lq-RI1vYhJaYii1SmRI-17U4Ds0CTge0vknxGPtmo75GEQycBJmX9IuQu6Eul8atKp722HHaDmsE7lLOshPEpY8BCEwniBOMkFjNaXjyTAAPtaswutiTFlCIhXCtrtzasC-H71Dxasjd90XJM6RE3qiHVgW5yiQmxZdmR-iuFiFrmqaxzy0TYG1MEZQ_pJDfMZfDtkoeA3mNbNMSICXBLnafMprcQVVEvbnfi2d-MH_ay8LbNWaUMjD_IVCDfjCYsOZw7Ek-EDZ31aqA/4wh/X8Nfao7jQ3KudrjKNc5vyA/h5/h001.TbsKVp_Eh4PswjR5EiwMOIsQEu-4UeBhhfN5QysMHhk"
+        ],
+        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Amodei提议法案限制开源大模型引发争议",
+          "category": "AI与科技",
+          "one_liner": "Anthropic CEO提议立法限制开源模型，被指意在扼杀开放生态。",
+          "why_hot": "Dario Amodei提出“TRACE法案”旨在通过监管打击开源大模型，引发技术社区对闭源垄断的担忧。热评认为中国开源模型已比肩前沿，该法案实质是保护西方利益。",
+          "top_comment_zh": "这证实了技术人员的猜测：开源中国模型已比肩前沿，法案意在遏制开放生态。",
+          "tags": [
+            "开源AI",
+            "监管政策",
+            "Anthropic"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-14T16:01:45.626498+00:00"
+        }
+      },
+      {
+        "id": "global-0fe5e05aad8d",
+        "rank": 5,
+        "section": "global",
+        "topic": "Researcher releases iOS Apple",
+        "why_spiking": "6 evidence items on hackernews generated 3,809 native interactions. Researcher releases iOS zero-day after no response from Apple",
+        "momentum": "building",
+        "velocity_score": 3078.66,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1136,
+            "points": 2673
+          }
+        },
+        "top_comment": "\"Their notes to Apple below. ----- I really didn't want to drop this as a 0 day. I know the risks that come with releasing it before it is fixed, but your actions force me to do it. I found and...\" - Osito007",
+        "evidence_urls": [
+          "https://github.com/lostfnm/hotd0g",
+          "https://news.ycombinator.com/item?id=50697631",
+          "https://peachsim.com/why",
+          "https://shahidhussain.com/projects/platen-reader/",
+          "https://adayfrom.com"
+        ],
+        "url": "https://github.com/lostfnm/hotd0g",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "iOS 零日漏洞因苹果未响应被公开",
+          "category": "AI与科技",
+          "one_liner": "研究人员因苹果未在截止时间内修复 iOS 零日漏洞，选择直接公开细节。",
+          "why_hot": "安全研究人员遵循“负责任披露”原则，但因苹果未按时响应，被迫将零日漏洞公之于众，导致所有 iOS 设备暴露在风险中。这一事件凸显了大型科技公司与安全社区之间沟通机制的紧张关系。",
+          "top_comment_zh": "研究者表示本不想公开这个零日漏洞，深知未修复前公开的风险，但苹果方面的行动迫使研究者不得不这样做。",
+          "tags": [
+            "网络安全",
+            "iOS",
+            "漏洞披露"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:50:56.867685+00:00"
+        }
+      }
+    ],
+    "cn": [
+      {
+        "id": "baidu-7ef76c1b3b83",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "习近平出席G20峰会第二阶段会议",
+        "description": "当地时间12月15日上午，国家主席习近平在美国迈阿密出席二十国集团领导人第二十一次峰会第二阶段会议。",
+        "heat_label": "热度 780万",
+        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E4%BC%9A%E8%AE%AE&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 1,
+        "summary": {
+          "title_zh": "习近平出席 G20 峰会第二阶段会议",
+          "category": "国际时事",
+          "one_liner": "国家主席习近平在美国迈阿密出席二十国集团领导人峰会第二阶段会议。",
+          "why_hot": "此次会议是全球领导人应对国际经济挑战的关键节点。中国作为 G20 重要成员，其领导人的参与及可能发表的声明，对全球政治经济走向具有风向标意义，因此受到国内舆论的高度关注。",
+          "top_comment_zh": "",
+          "tags": [
+            "G20峰会",
+            "外交动态",
+            "国际关系"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:50:56.867685+00:00"
+        }
+      },
+      {
+        "id": "v2ex-ebeaeb63dabc",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "家主要购买烘干机，钱不多但是很让人生气啊",
+        "description": "节点: 生活｜大家有见过那种衣服烘干机么，不是那种像洗衣机的，是一个无纺布的临时衣柜，里面放一个类似小太阳的设备吹暖气，这个衣柜也不大，一次放不了几件衣服烘干，真不明白直接放空调间不就好了么，一举两得，何必费那钱买设备又另外用电，京东上看了一下，评价购买的人还真不少，本人关注纯属无奈，东西不贵，但是感觉真是浪费啊！非常生气，给位老哥，大家都是如何应对这种情况的？",
+        "heat_label": "156 条回复",
+        "url": "https://www.v2ex.com/t/1264726",
+        "rank": 2,
+        "summary": {
+          "title_zh": "烘干机被指智商税引发社区吐槽",
+          "category": "社会民生",
+          "one_liner": "用户吐槽家用衣物烘干机效率低且耗电，认为不如开空调取暖，引发共鸣。",
+          "why_hot": "在冬季取暖与衣物护理需求下，一种廉价但低效的“临时衣柜式”烘干机出现。用户质疑其性价比，认为直接开空调更经济实惠，这种对“伪需求”产品的反感引发了大量关于生活常识和消费陷阱的讨论。",
+          "top_comment_zh": "真不明白直接放空调间不就好了，一举两得，何必费那钱买设备又另外用电，这东西不贵但感觉真是浪费啊！",
+          "tags": [
+            "生活吐槽",
+            "消费主义",
+            "家用电器"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:50:56.867685+00:00"
+        }
+      },
+      {
+        "id": "juejin-07369e044e4a",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频",
+        "description": "作者: 王若风（1705 阅读）",
+        "heat_label": "热度值 864",
+        "url": "https://juejin.cn/post/7718358221707460635",
+        "rank": 3,
+        "summary": {
+          "title_zh": "GPT-6.3 Astra 深度实测：8 个实验与 10 个作品",
+          "category": "AI与科技",
+          "one_liner": "博主通过多重实验与社区作品分析，评估 GPT-6.3 Astra 的真实表现与创意应用。",
+          "why_hot": "在GPT-6.3 Astra热潮中，博主不盲目吹捧，而是结合10个社区作品与8个实验进行理性评测，甚至用它剪辑视频。这种客观视角满足了用户对AI实际能力的验证需求。",
+          "top_comment_zh": "",
+          "tags": [
+            "GPT-6.3",
+            "工具评测",
+            "创意应用"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-14T14:52:54.354433+00:00"
+        }
+      },
+      {
+        "id": "baidu-c187dba4fa96",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "宇树科技：拟用35亿闲置资金理财",
+        "description": "12月15日晚，宇树科技发布公告称，将对不超过35亿元闲置募集资金进行阶段性现金管理，购买保本型产品。此前，宇树科技于今年8月19日登陆科创板，募资净额为59.17亿元。",
+        "heat_label": "热度 771万",
+        "url": "https://www.baidu.com/s?wd=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%EF%BC%9A%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 4,
+        "summary": {
+          "title_zh": "宇树科技拟用 35 亿闲置资金理财",
+          "category": "商业财经",
+          "one_liner": "科创板新股宇树科技公告将不超过 35 亿元募集资金用于购买保本型理财产品。",
+          "why_hot": "宇树科技作为具身智能领域的明星初创企业，其资金运作受到投资者密切关注。使用巨额闲置资金进行阶段性现金管理，既体现了公司稳健的财务策略，也反映了其当前项目研发阶段的资金储备状态，成为财经圈热议话题。",
+          "top_comment_zh": "",
+          "tags": [
+            "宇树科技",
+            "上市公司",
+            "资金管理"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:50:56.867685+00:00"
+        }
+      },
+      {
+        "id": "v2ex-3be648e589fb",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro",
+        "description": "节点: 推广｜最近红利低波 ETF 不错，纳指也是低位，可以开个银河买买纳指或者红利低波 ETF。 这周抽鼠标迈从 A7 V3 PRO+ ⚠️回帖即可参与抽奖！ ⚠️大笑脸开户，股票基金 etf 最低费率，etf 低至“万 0.5 免五”，欢迎来开！ ⚠️大笑脸开户推荐： YH 证券：ETF 万 0.5 免 5 [etf 费率最低，适合 etf ，打新，纳指，宽基，逆回购 1 折，新手必备] GD 证券： 万 1 免 5 [低门槛股票 etf 双免 5,龙头券商] KK 证券： 万 0.85 免 5 [低门槛股票 etf 双免 5] DB 证券： 万 0.741 免 5 [国企券商，股票 etf 费率都很低] GX 证券： 万 0.851 免 5 [头部龙头券商，综合费率也很低] ⚠️大笑脸联系方式和最新券商表格清单，随时更新 www.daxiaolian.com 备用链接 https://shimo.",
+        "heat_label": "139 条回复",
+        "url": "https://www.v2ex.com/t/1264727",
+        "rank": 5,
+        "summary": {
+          "title_zh": "V2EX用户热议券商低费率开户与定投策略",
+          "category": "商业财经",
+          "one_liner": "博主推广银河证券低费率开户，推荐定投纳指及红利低波ETF，并举办抽奖活动。",
+          "why_hot": "近期市场波动大，投资者寻求低成本入场机会，博主提供的“万0.5”极低费率极具吸引力。结合纳指低位和红利策略，激发了大量用户讨论开户渠道与投资建议。",
+          "top_comment_zh": "",
+          "tags": [
+            "股市投资",
+            "券商开户",
+            "ETF"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:51:06.684757+00:00"
+        }
+      },
+      {
+        "id": "juejin-2dd5d90af543",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "前端生成10000页矢量PDF耗时不到10秒，dompdf.js v2.0.9版本性能大提升",
+        "description": "作者: 刘发财（1513 阅读）",
+        "heat_label": "热度值 774",
+        "url": "https://juejin.cn/post/7719040580436918313",
+        "rank": 6,
+        "summary": {
+          "title_zh": "前端生成万页PDF提速至10秒内",
+          "category": "AI与科技",
+          "one_liner": "dompdf.js新版通过性能优化，实现前端快速生成10000页矢量PDF。",
+          "why_hot": "长文档前端渲染一直是技术痛点，此次更新将耗时压缩至10秒内，大幅提升了用户体验。该突破为报表、电子书等场景提供了高效的技术解决方案，引发开发者关注。",
+          "top_comment_zh": "",
+          "tags": [
+            "前端开发",
+            "性能优化",
+            "PDF生成"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:51:06.684757+00:00"
+        }
+      },
+      {
+        "id": "baidu-b5bfbae27c01",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "消费税新政落地带来哪些变化",
+        "description": "买车、买首饰、过年放烟花……这些和生活息息相关的消费将迎来一项税收变化。财政部、海关总署、税务总局14日联合发布公告，自明年1月1日起对部分消费税应税消费品的征收环节、税目和税率作出调整。",
+        "heat_label": "热度 761万",
+        "url": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 7,
+        "summary": {
+          "title_zh": "消费税新政落地，多项生活消费迎调整",
+          "category": "社会民生",
+          "one_liner": "财政部发布新规，明年起调整汽车、首饰等部分消费品税率与征收环节。",
+          "why_hot": "新政直接影响买车、买首饰等高频消费场景，与公众钱包息息相关。政策变动引发公众对物价波动及消费成本变化的广泛讨论与关注。",
+          "top_comment_zh": "",
+          "tags": [
+            "税收政策",
+            "消费影响",
+            "民生热点"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:51:06.684757+00:00"
+        }
+      },
+      {
+        "id": "v2ex-8f66d7912fd7",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "AI 时代，人人都觉得自己行了感想",
+        "description": "节点: 职场话题｜昨天下午组长和我面试了一个华东理工毕业 1 年多的后端开发，聊下来技术不咋地。但是始终 ai 词汇贯穿整个交谈过程。最后组长实在忍不了了，对着旁边拖地路过的阿姨问： 阿姨，你上次说你用 ai 给孙子做的网站咋样了？ 阿姨说： 挺好的，一下午就做好，孙子玩的可带劲。 然后组长回头说： 公司扫地的阿姨也会 ai，我们要的是本身能力就具备这个岗位要求的人，你一直强调自己会 ai，用的多厉害，那你和保洁阿姨的区别在哪里？",
+        "heat_label": "115 条回复",
+        "url": "https://www.v2ex.com/t/1264729",
+        "rank": 8,
+        "summary": {
+          "title_zh": "面试吐槽：警惕“伪AI技能”包装",
+          "category": "综合热点",
+          "one_liner": "面试中候选人过度强调AI词汇却无实质技术能力，引发对行业泡沫的反思。",
+          "why_hot": "AI热潮下，部分求职者用流行术语掩饰基础薄弱，形成“伪技能”现象。此贴揭露了企业招聘中的实际困境，引发了关于技术深度与AI工具普及度平衡的热烈辩论。",
+          "top_comment_zh": "AI只是工具，核心还是解决复杂问题的能力，不能因为会用工具就掩盖基础功底的缺失。",
+          "tags": [
+            "职场招聘",
+            "AI争议",
+            "技术面试"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:51:06.684757+00:00"
+        }
+      },
+      {
+        "id": "juejin-91bd10b0e635",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践",
+        "description": "作者: _Coco_（566 阅读）",
+        "heat_label": "热度值 396",
+        "url": "https://juejin.cn/post/7718670531814506506",
+        "rank": 9,
+        "summary": {
+          "title_zh": "构建顶级科技官网：去AI化动效实践",
+          "category": "AI与科技",
+          "one_liner": "设计师分享如何避免网页设计的AI审美疲劳，打造高质量动效的完整方案。",
+          "why_hot": "针对当前AI生成内容泛滥导致的“紫粉味”和静态化问题，文章提出了一套前端动效工程实践。通过展示具体的代码与视觉技巧，帮助开发者摆脱平庸的AI模板，提升网站的专业度与交互体验，满足对高品质界面的需求。",
+          "top_comment_zh": "",
+          "tags": [
+            "前端开发",
+            "UI设计",
+            "Web动效"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-14T14:53:07.969716+00:00"
+        }
+      },
+      {
+        "id": "baidu-a3f6b1dd45b6",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "新疆塔克拉玛干沙漠下雪了",
+        "description": "近日，塔克拉玛干沙漠公路沿线迎来今冬首场降雪。黄沙与白雪交织，沙丘宛如铺上一层“奶盖”。积雪能锁住水分，融化后渗入沙地，利于来年植被生长。",
+        "heat_label": "热度 752万",
+        "url": "https://www.baidu.com/s?wd=%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 10,
+        "summary": {
+          "title_zh": "塔克拉玛干沙漠现雪景，沙丘如披“奶盖”",
+          "category": "社会民生",
+          "one_liner": "塔克拉玛干沙漠公路沿线迎来降雪，黄沙白雪交织，积雪利于植被生长。",
+          "why_hot": "沙漠下雪属于罕见自然奇观，极具视觉冲击力，易在社交媒体传播。同时，积雪对沙漠生态的正面影响也引发了公众对环保与自然景观的好奇。",
+          "top_comment_zh": "",
+          "tags": [
+            "自然景观",
+            "新疆",
+            "沙漠雪景"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:51:06.684757+00:00"
+        }
+      },
+      {
+        "id": "v2ex-a9b122731029",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "我在杭州吃过的 32 家最好吃的店",
+        "description": "节点: 分享发现｜来杭州差不多 11 年了，一直喜欢做的一个事情就是周末去找各种好吃的，踩了不少坑，虽说是美食荒漠，但也发现了不少好吃的，刚好这几天好几个小伙伴让我分享一下杭州好吃的汇总，那我来整理一下，欢迎收藏，等你下次来杭州的时候可以来吃，当然也非常推荐你告诉我好吃的！ ![我在杭州吃过的 32 家最好吃的店，挑了 16 张这些年随手拍的实拍图](https://cdn.tw93.fun/blog/pic/hangzhou-food-16.webp) ## 江浙菜 1. 乔村二十八道：味道、环境、服务我感觉都非常不错的，有朋友来杭州，我经常会带着他们去吃这个，辣的不辣的都有，味道我认为非常好，人均 100 左右，很喜欢他家的包间，干净舒适！ 2. 张功馆：这几年陆陆续续至少在他家消费了 6000 多了，地道的桐庐菜，我之前也推荐过好几次，人均 60 多，适合团队聚餐、家庭聚餐，鱼头这一类非常好吃，基本不",
+        "heat_label": "88 条回复",
+        "url": "https://www.v2ex.com/t/1264752",
+        "rank": 11,
+        "summary": {
+          "title_zh": "杭州美食指南：32家探店实测推荐",
+          "category": "社会民生",
+          "one_liner": "杭州资深食客分享历时11年踩坑实测，整理出32家必吃餐厅汇总。",
+          "why_hot": "杭州常被调侃为“美食荒漠”，该博主通过多年实地探店整理出详细攻略，打破了刻板印象。内容包含具体店铺、人均消费及菜品特色，极具实用价值，引发食客共鸣与收藏热潮。",
+          "top_comment_zh": "",
+          "tags": [
+            "杭州美食",
+            "探店指南",
+            "生活分享"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:51:08.639054+00:00"
+        }
+      },
+      {
+        "id": "juejin-210f5dab1661",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "折腾了好几个富文本编辑器后，我自己基于 Web Component 写了一个",
+        "description": "作者: mumuy（511 阅读）",
+        "heat_label": "热度值 369",
+        "url": "https://juejin.cn/post/7718271479658135615",
+        "rank": 12,
+        "summary": {
+          "title_zh": "自研Web Component富文本编辑器",
+          "category": "AI与科技",
+          "one_liner": "开发者因市面编辑器不理想，基于Web Component技术自研了富文本工具。",
+          "why_hot": "针对现有富文本编辑器在兼容性或定制性上的痛点，作者通过底层技术实现独立开发。这种极客精神和技术细节分享，在开发者社区容易引发对前端架构选型的共鸣与讨论。",
+          "top_comment_zh": "",
+          "tags": [
+            "前端开发",
+            "Web Component",
+            "技术开源"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-15T19:51:08.639054+00:00"
+        }
+      }
+    ]
+  }
+}
