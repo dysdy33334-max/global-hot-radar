@@ -633,5 +633,211 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-19T05:42:48.834348+00:00"
+  },
+  "global-c03a8d10174d": {
+    "title_zh": "Anthropic被指威胁科学自由",
+    "category": "AI与科技",
+    "one_liner": "社区热议Anthropic限制AI用于科研，引发对其科学自由影响的担忧",
+    "why_hot": "Hacker News上大量讨论指出，Anthropic正成为科学自由的潜在威胁。这一观点因Yann LeCun等名人的发声而获得更多关注，引发了关于AI伦理边界的激烈辩论。",
+    "top_comment_zh": "相关讨论指向一种假设：近期发现的漏洞可能被用于网络攻击，如‘加密被破解’、‘RSA算法...’等模糊帖子，暗示了潜在的安全风险。",
+    "tags": [
+      "AI伦理",
+      "科学自由",
+      "Anthropic"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:13.256479+00:00"
+  },
+  "global-4290a8355e1d": {
+    "title_zh": "MITNOCLAUSE许可证出现",
+    "category": "AI与科技",
+    "one_liner": "新出现的MITNOCLAUSE许可证引发社区对AI工具使用限制的讨论",
+    "why_hot": "“MIT + NO CLAUDE”许可证（MITNC-1.0）在Hacker News上引发热议，社区关注Opus 5.5拒绝处理与生物学相关的代码，进一步加剧了对Anthropic限制措施的反感。",
+    "top_comment_zh": "相关持续讨论包括：Opus 5.5拒绝处理任何“生物学相关”的代码，Anthropic正在成为……",
+    "tags": [
+      "开源许可",
+      "AI限制",
+      "社区讨论"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:13.256479+00:00"
+  },
+  "baidu-85eea6e7f44c": {
+    "title_zh": "专家解释立春除夕春节相连",
+    "category": "社会民生",
+    "one_liner": "专家解释2027年立春、除夕、春节相连，属正常历法现象",
+    "why_hot": "“2027年立春除夕春节连一块”上热搜，引发网友对“无春年”不宜结婚的讨论。专家澄清，此现象由阴阳合历及闰月设置导致，福祸之说并无科学依据。",
+    "top_comment_zh": "",
+    "tags": [
+      "历法知识",
+      "民俗文化",
+      "专家科普"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:13.256479+00:00"
+  },
+  "v2ex-2c6c9eda6bff": {
+    "title_zh": "V2EX热议求职抉择",
+    "category": "社会民生",
+    "one_liner": "开发者在V2EX寻求建议，权衡保底Offer与等待更好机会",
+    "why_hot": "一位被裁三四十天的开发者在V2EX发帖，纠结是否接受上海某上市公司的保底Offer，还是继续等待更心仪的外企机会。帖子引发了职场策略的广泛讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "职场选择",
+      "求职策略",
+      "WLB"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:13.256479+00:00"
+  },
+  "baidu-d7ff50cfe4cf": {
+    "title_zh": "食品标签新国标解读",
+    "category": "社会民生",
+    "one_liner": "新国标允许长保质期食品仅标保质期，引发关注",
+    "why_hot": "依据即将施行的《预包装食品标签通则》新国标，保质期6个月以上的食品可仅标示保质期和到期日。这一变化引发消费者对食品信息透明度的讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "食品安全",
+      "新国标",
+      "消费者知情权"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:13.256479+00:00"
+  },
+  "v2ex-fd1d5e60ffd0": {
+    "title_zh": "V2EX热议本地大模型部署",
+    "category": "AI与科技",
+    "one_liner": "开发者探讨Mac M4 Pro能否流畅运行本地LLM",
+    "why_hot": "随着开源模型生态爆发，隐私保护与离线需求推动本地部署热。社区正对比不同硬件配置的性能瓶颈，64GB内存的M4 Pro成为焦点。",
+    "top_comment_zh": "",
+    "tags": [
+      "本地模型",
+      "硬件配置"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:18.928795+00:00"
+  },
+  "juejin-13b9eeeac7db": {
+    "title_zh": "GPT-6.3神视频被证为剪辑造假",
+    "category": "AI与科技",
+    "one_liner": "网络热传AI封神视频被扒，实为高超剪辑",
+    "why_hot": "AI圈流传的GPT-6.3惊艳演示被证实通过剪辑手法伪造。此事引发对AI演示真实性的信任危机，社区开始反思技术展示中的夸大现象。",
+    "top_comment_zh": "",
+    "tags": [
+      "GPT",
+      "AI谣言"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:18.928795+00:00"
+  },
+  "baidu-4c6d116cdc6e": {
+    "title_zh": "多领域数据印证中国经济底气",
+    "category": "国际时事",
+    "one_liner": "快递与能源数据显示中国经济稳健前行",
+    "why_hot": "近期多领域高频发布数据，快递规模新高与能源保供强劲。在宏观讨论中，这些高频微观数据成为公众感知经济韧性的直观依据。",
+    "top_comment_zh": "",
+    "tags": [
+      "中国经济",
+      "宏观数据"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:18.928795+00:00"
+  },
+  "v2ex-2dc101ae687a": {
+    "title_zh": "苹果ID支付Claude订阅讨论",
+    "category": "产品工具",
+    "one_liner": "用户分享苹果ID支付Claude的充值方式",
+    "why_hot": "Claude订阅服务在用户中普及，但国内支付渠道存在差异。开发者社区正通过互助分享，探索利用苹果ID实现顺畅订阅的具体操作路径。",
+    "top_comment_zh": "",
+    "tags": [
+      "Claude",
+      "订阅支付"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:18.928795+00:00"
+  },
+  "juejin-9b93b2ff5221": {
+    "title_zh": "预测2027年AI速度十倍提升",
+    "category": "科学前沿",
+    "one_liner": "开发者撰文预测2027年AI性能激增",
+    "why_hot": "基于算力与算法趋势的推演文章引发关注。作者提出2027年AI将迎来十倍加速，社区正围绕算力增长与模型效率展开热烈预测。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI趋势",
+      "算力发展"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:18.928795+00:00"
+  },
+  "baidu-27128a347483": {
+    "title_zh": "特朗普表态芯片在台产即在华产",
+    "category": "国际时事",
+    "one_liner": "特朗普在谈半导体管制时明确称台湾是中国一部分。",
+    "why_hot": "特朗普在讨论芯片出口管制时罕见直接承认台湾属于中国，学者视其为美国对华政治承诺的回归。这一表态为后续美台政策提供了新依据，引发舆论对中美关系走向的强烈关注。",
+    "top_comment_zh": "",
+    "tags": [
+      "特朗普",
+      "台湾",
+      "中美关系",
+      "芯片管制"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:37.153185+00:00"
+  },
+  "v2ex-93f6be726e0a": {
+    "title_zh": "AlDente 在 2026 仍有电池管理价值",
+    "category": "产品工具",
+    "one_liner": "用户认为苹果默认80%充电上限过高，AlDente可设更优SOC。",
+    "why_hot": "虽然苹果已开放充电限制，但默认80%上限被认为不利于极致电池健康。观点类比电动汽车家桩场景，主张将充电上限设在50%左右以延长寿命，因此确认该工具仍有使用价值。",
+    "top_comment_zh": "锂电池最理想SOC应在50%左右，苹果默认80%太高，笔记本长期插电使用可手动控制更优上限。",
+    "tags": [
+      "AlDente",
+      "MacBook",
+      "电池健康",
+      "充电限制"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:37.153185+00:00"
+  },
+  "juejin-68e1328fac03": {
+    "title_zh": "港大开源 Game-Anything 知识游戏化",
+    "category": "AI与科技",
+    "one_liner": "港大开源项目将想学的知识自动转化为小游戏辅助学习。",
+    "why_hot": "该开源项目展示了AI在知识获取与娱乐结合上的新玩法，允许用户将任意知识内容制作成游戏。这种将抽象知识具象化、游戏化的创新形式，降低了学习门槛，在开发者社区引发关注。",
+    "top_comment_zh": "",
+    "tags": [
+      "港大",
+      "开源项目",
+      "Game-Anything",
+      "知识游戏化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:37:37.153185+00:00"
   }
 }
