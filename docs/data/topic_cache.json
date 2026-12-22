@@ -1,220 +1,4 @@
 {
-  "global-13a342c53145": {
-    "title_zh": "xkcd漫画《互联网朋友》引发科技圈对网络关系的集体怀旧",
-    "category": "综合热点",
-    "one_liner": "xkcd发布回顾早期网络社区文化的漫画，唤起老网民对黄金时代情谊的共鸣。",
-    "why_hot": "该漫画以极简风格描绘了早期BBS、论坛时代的非实名交流模式，唤起了大量技术人群的青春记忆。在当下社交媒体充满戾气的对比下，这种纯粹的互联网情谊显得格外珍贵，引发了关于网络社区进化与退化的深层讨论。",
-    "top_comment_zh": "2000年代我曾运营一个《上古卷轴3》论坛，虽然小众但聚集了一群真正的爱好者。那时我们因热爱游戏而连接，而非算法推荐，那种跨越地理界限的纯粹友谊令人怀念。",
-    "tags": [
-      "网络文化",
-      "xkcd",
-      "怀旧",
-      "社区"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:34.067345+00:00"
-  },
-  "global-0fe5e05aad8d": {
-    "title_zh": "研究员因苹果未及时响应，公开释放iOS零日漏洞",
-    "category": "AI与科技",
-    "one_liner": "研究员在苹果未回应安全报告的情况下，公开披露了iOS零日漏洞细节。",
-    "why_hot": "这一行为打破了安全界“先修复后披露”的潜规则，被视为对苹果庞大用户基数所承担安全责任的一种激进挑战。社区对苹果是否因傲慢而忽视了普通用户安全，以及这种公开披露可能带来的即时风险展开了激烈辩论。",
-    "top_comment_zh": "我并没有因未收到回复就纠缠研究员。我认为在苹果没有做出回应后，研究员没有义务继续等待，公开漏洞是迫不得已的合理选择。",
-    "tags": [
-      "iOS",
-      "零日漏洞",
-      "安全响应",
-      "苹果"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:34.067345+00:00"
-  },
-  "baidu-d4a43433f5b8": {
-    "title_zh": "尊界V800制动踏板断裂调查公布：设计评估缺失致强度不足",
-    "category": "商业财经",
-    "one_liner": "联合调查通报尊界V800踏板支架断裂主因是江淮未充分评估结构修改影响。",
-    "why_hot": "作为华为系高端车型，尊界的安全问题本应受高度关注。此次事件不仅暴露了供应链在车型衍生开发中的技术疏忽，更引发了公众对高端品牌背后代工方品控能力的质疑，以及对“华为赋能”能否完全解决工程细节安全问题的思考。",
-    "top_comment_zh": "",
-    "tags": [
-      "尊界",
-      "江淮汽车",
-      "质量调查",
-      "汽车零部件"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:34.067345+00:00"
-  },
-  "v2ex-ceaa2901b14c": {
-    "title_zh": "男子发现妻子长期与闺蜜议论贬低自己，决定提出离婚",
-    "category": "社会民生",
-    "one_liner": "一男子因发现妻子长期在亲友面前贬低自己，认为婚姻已丧失尊重基础。",
-    "why_hot": "该帖子因“发现枕边人私下对自己的评价”这一极具冲击性的细节引发强烈共鸣。评论区聚焦于亲密关系中“尊重”与“自我价值”的博弈，许多用户分享了类似经历，探讨了当沟通无效且遭遇隐性贬低时，如何评估婚姻存续的必要性。",
-    "top_comment_zh": "",
-    "tags": [
-      "婚姻情感",
-      "V2EX",
-      "夫妻沟通",
-      "离婚"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:34.067345+00:00"
-  },
-  "baidu-b72100d986bd": {
-    "title_zh": "四部门约谈哈尔滨负责人，彻查濒死病猪非法屠宰销售事件",
-    "category": "社会民生",
-    "one_liner": "国务院食安办等四部门就哈尔滨病猪事件约谈市政府，要求严追责。",
-    "why_hot": "食品安全是民生底线，此次事件涉及将濒死病猪流入市场，性质恶劣。高层部门的直接约谈显示了监管力度，公众关注点在于能否深挖背后利益链条、杜绝类似监管漏洞，以及问责是否真正落到实处。",
-    "top_comment_zh": "",
-    "tags": [
-      "食品安全",
-      "监管问责",
-      "哈尔滨",
-      "国务院食安办"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:34.067345+00:00"
-  },
-  "v2ex-9a388c0f1f81": {
-    "title_zh": "Vibe Coding在垂直领域是否真的好用引热议",
-    "category": "AI与科技",
-    "one_liner": "开发者抱怨AI写小众插件代码质量差，质疑“氛围编程”的实际能力",
-    "why_hot": "随着Claude等工具普及，社区出现“Vibe Coding”热潮。但用户实测发现，在Excel插件等小众领域，AI生成的代码Bug多且难维护。这引发了对AI编程局限性的广泛讨论，许多人反思是否只是盲目跟风或自身使用姿势有误。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI编程",
-      "VibeCoding",
-      "开发者争议"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:41.300837+00:00"
-  },
-  "juejin-32767bc9b940": {
-    "title_zh": "多Agent并行运行导致屏幕空间不足",
-    "category": "AI与科技",
-    "one_liner": "用户发现同时运行4个AI智能体后，物理屏幕成为最大瓶颈",
-    "why_hot": "随着AI Agent能力增强，用户开始尝试多任务并行处理。然而实际体验显示，监控多个智能体的输出窗口占据了大量屏幕空间，导致操作效率下降。这种硬件限制与软件能力增长的不匹配，引发了技术用户对工作流优化的新思考。",
-    "top_comment_zh": "",
-    "tags": [
-      "AIAgent",
-      "工作效率",
-      "硬件瓶颈"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:41.300837+00:00"
-  },
-  "baidu-2f9320cb4bb0": {
-    "title_zh": "中国粮食产量连续三年稳超万亿斤",
-    "category": "社会民生",
-    "one_liner": "全球粮价趋紧背景下，中国实现高位增产，粮食安全底气充足",
-    "why_hot": "国家统计局发布最新数据，2026年粮食总产量突破1.44万亿斤，单产首次超过400公斤。在国际粮食市场供应紧张的宏观环境下，中国不仅维持了高产，还实现了增产，这一“紧”与“稳”的对比强化了公众对国家粮食安全的信心。",
-    "top_comment_zh": "",
-    "tags": [
-      "粮食安全",
-      "国家统计局",
-      "农业增产"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:41.300837+00:00"
-  },
-  "v2ex-f0e4bbf5c601": {
-    "title_zh": "普通人无框架思维反而更利于AI创作",
-    "category": "AI与科技",
-    "one_liner": "非程序员因无预设框架，在Vibe Coding中表现优于受限的码农",
-    "why_hot": "讨论指出，程序员常因既有经验被“框住”，而普通人没有技术思维定势，能更自由地与AI协作。在AI大幅降低试错成本的当下，传统的专家经验可能转化为认知束缚，这种观点颠覆了“专家更懂AI”的直觉，引发职场认知大讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI协作",
-      "思维定势",
-      "职场洞察"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:41.300837+00:00"
-  },
-  "juejin-7e3e1ce9106c": {
-    "title_zh": "目标工程取代提示词成为AI顶层概念",
-    "category": "AI与科技",
-    "one_liner": "业界观点认为Goal Engineering正成为比Prompt更核心的AI交互范式",
-    "why_hot": "在Prompt、Context等技术术语迭代后，社区开始关注“Goal Engineering”（目标工程）。讨论指出，单纯优化提示词已不足以应对复杂任务，明确工程化的目标设定才是驾驭高级AI的关键，这一观点反映了AI应用从“聊天”向“工程化落地”的深层转变。",
-    "top_comment_zh": "",
-    "tags": [
-      "提示词工程",
-      "AI范式",
-      "技术趋势"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:41.300837+00:00"
-  },
-  "baidu-e827b2c08589": {
-    "title_zh": "德国女友吐槽中国男友一日三餐热食",
-    "category": "社会民生",
-    "one_liner": "德国女孩因男友坚持一日三餐吃热食及周末早起做早餐而表示困扰。",
-    "why_hot": "该话题因折射出中西方饮食文化及生活理念的差异而引发热议。网友对‘中式热饭’vs‘西式简餐’的优劣争论不断，同时也对跨国情侣生活中的磨合挑战产生共鸣，成为轻松又具争议性的社交谈资。",
-    "top_comment_zh": "文化差异确实存在，但一日三餐吃热饭是东亚人养生的基本盘，德国女友可能习惯了高热量快餐或冷食，这种差异需要双方沟通包容，否则很容易变成日常摩擦。",
-    "tags": [
-      "饮食文化差异",
-      "跨国恋",
-      "中式生活",
-      "百度热搜"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:48.834348+00:00"
-  },
-  "v2ex-31dac0b8c8c3": {
-    "title_zh": "家长求助如何用AI辅助高中生高考提分",
-    "category": "AI与科技",
-    "one_liner": "高二家长因孩子高考提分受阻，发帖咨询如何利用Codex和Antigravity等AI工具辅助学习。",
-    "why_hot": "家长对高考分数的焦虑与对AI强大能力的认知产生了强烈连接。讨论核心不在于AI本身，而在于‘如何将顶级AI工具有效转化为高中生解题效率’，反映了教育焦虑下技术工具化的新趋势。",
-    "top_comment_zh": "对于高中生来说，现阶段直接让AI给答案或深度解析可能会损害基础逻辑锻炼，不如利用AI生成错题集、定制复习计划或作为答疑辅导，关键在于家长能否引导孩子正确使用而非依赖。",
-    "tags": [
-      "AI教育应用",
-      "高考焦虑",
-      "家长求助",
-      "V2EX热议"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:48.834348+00:00"
-  },
-  "juejin-42e6d729aee7": {
-    "title_zh": "基于Node.js和Ollama的本地RAG知识库实践",
-    "category": "AI与科技",
-    "one_liner": "技术博主分享使用Node.js、Ollama和Vectra搭建本地RAG知识库的实战教程。",
-    "why_hot": "该话题契合了当前隐私安全和本地化大模型部署的技术热潮。使用Vectra等新兴向量数据库以及Ollama进行本地模型管理，为开发者提供了低门槛的私有知识库落地方案，引发大量工程师关注和跟练。",
-    "top_comment_zh": "",
-    "tags": [
-      "RAG教程",
-      "本地大模型",
-      "Node.js",
-      "Ollama"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:42:48.834348+00:00"
-  },
   "global-c03a8d10174d": {
     "title_zh": "Anthropic被指威胁科学自由",
     "category": "AI与科技",
@@ -634,5 +418,213 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-21T06:17:29.080092+00:00"
+  },
+  "global-d915f6a7eb9b": {
+    "title_zh": "Anthropic发布Claude 5.6系列模型系统卡",
+    "category": "AI与科技",
+    "one_liner": "Anthropic正式推出Opus 5.6与Sonnet 5.6，社区热议其数学推理能力。",
+    "why_hot": "新模型系统卡公布引发热议。社区焦点在于其是否解决复杂数学与算法停机判断难题。",
+    "top_comment_zh": "我让Opus 5.6解两道数学题，包括判断忙忙碌碌兽的停机行为，效果令人印象深刻。",
+    "tags": [
+      "Claude 5.6",
+      "大模型发布",
+      "AI推理能力"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:34.587331+00:00"
+  },
+  "global-13a342c53145": {
+    "title_zh": "xkcd漫画引发关于网络友情的集体反思",
+    "category": "文娱游戏",
+    "one_liner": "xkcd新漫探讨互联网朋友，触发网民分享早年论坛社区的真实情感。",
+    "why_hot": "漫画戳中互联网老用户痛点。大家纷纷回忆2000年代论坛管理者的情谊与社区氛围。",
+    "top_comment_zh": "2000年代我管理一个《辐射3》论坛，虽非最大，但大家来自各地，彼此热爱，那是真实的友谊。",
+    "tags": [
+      "网络社交",
+      "xkcd",
+      "互联网怀旧"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:34.587331+00:00"
+  },
+  "global-8a7c3a5b8ff4": {
+    "title_zh": "开发者抱怨Anthropic拒绝提供特定分词器",
+    "category": "AI与科技",
+    "one_liner": "Anthropic拒绝开放特定模型分词器，引发工程师对工具可靠性的担忧。",
+    "why_hot": "大厂出于安全或商业考量限制工具透明度。开发者认为此举破坏了API的可靠预期。",
+    "top_comment_zh": "抛开道德不谈，工程师需要可靠工具。Anthropic的这种做法让依赖其服务的开发工作变得不可靠。",
+    "tags": [
+      "开源争议",
+      "开发者生态",
+      "工具透明度"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:34.587331+00:00"
+  },
+  "baidu-2b4f3504e27f": {
+    "title_zh": "中方严正敦促美方停止出口管制新法案",
+    "category": "国际时事",
+    "one_liner": "商务部回应美通过2026出口管制法案，警告将坚决反制。",
+    "why_hot": "美方泛化国家安全概念，冲击全球供应链。中方立场强硬，强调将采取反制措施。",
+    "top_comment_zh": "",
+    "tags": [
+      "中美关系",
+      "出口管制",
+      "全球供应链"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:34.587331+00:00"
+  },
+  "v2ex-37c6a3f750a9": {
+    "title_zh": "V2EX十年后上线虚拟世界游戏板块",
+    "category": "产品工具",
+    "one_liner": "V2EX上线实体化虚拟世界，玩家可进行砍树、采矿等模拟经营。",
+    "why_hot": "老牌技术社区推出跨界产品。游戏设定与现实数据结合，引发开发者社群浓厚兴趣。",
+    "top_comment_zh": "",
+    "tags": [
+      "V2EX",
+      "虚拟社区",
+      "开发者文化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:34.587331+00:00"
+  },
+  "baidu-ae9337237a69": {
+    "title_zh": "上海出租新政生效，司机日入有望破千",
+    "category": "社会民生",
+    "one_liner": "新政实施后上海出租车订单大增，司机表示努努力一天能跑1300元。",
+    "why_hot": "上海出租车行业长期面临收入低迷的困境，此次新政实施后市场反响热烈，订单量显著回升。司机们从最初的观望到亲身体验收益增长，认为新政短期内确实激发了市场活力，这种立竿见影的收入变化直接引发了从业者与公众的广泛热议。",
+    "top_comment_zh": "",
+    "tags": [
+      "上海出租车",
+      "民生政策",
+      "收入改善"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:46.218772+00:00"
+  },
+  "v2ex-eb1cb1655e4c": {
+    "title_zh": "感动网友的神级Prompt：让AI写年终信",
+    "category": "AI与科技",
+    "one_liner": "一款让AI回顾过去一年并写一封信的Prompt在程序员社区刷屏。",
+    "why_hot": "该Prompt通过极具共情力的指令，要求AI打破常规，基于长期记忆向用户发送一封真挚的年终信。在年终之际，这种充满仪式感与情感深度的互动方式击中了用户的内心，引发了大量关于人机关系、情感寄托与Prompt艺术性的讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "Prompt工程",
+      "情感交互",
+      "年终总结"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:46.218772+00:00"
+  },
+  "baidu-cfd304da3de6": {
+    "title_zh": "中央部署2027三农，关乎你菜篮子",
+    "category": "国际时事",
+    "one_liner": "中央农村工作会议召开，部署明年三农工作，影响民生与就业。",
+    "why_hot": "作为定调“三农”工作的最高级别会议，其释放的政策信号直接关系全国粮食安全和农产品价格。会议不仅强调了必须守住的安全底线，还部署了促进农民增收的举措，涉及外出务工与就业等现实议题，因此备受关注。",
+    "top_comment_zh": "",
+    "tags": [
+      "三农政策",
+      "粮食安全",
+      "农民收入"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:46.218772+00:00"
+  },
+  "v2ex-3bfb5083a081": {
+    "title_zh": "程序员吐槽：非创业者别硬充大腕用顶模",
+    "category": "AI与科技",
+    "one_liner": "热帖调侃非老板群体滥用顶级大模型的真实用途，引大量点赞。",
+    "why_hot": "在AI资源普及化的今天，许多普通开发者或非核心岗位的员工仍习惯调用最昂贵的大模型，引发关于工具性价比与盲目跟风的讨论。该帖子以辛辣幽默的排比句一针见血地戳破了部分人的自欺与虚荣，道出了普通人在AI时代的技术焦虑与身份认同困境。",
+    "top_comment_zh": "",
+    "tags": [
+      "大模型应用",
+      "职场吐槽",
+      "工具性价比"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:46.218772+00:00"
+  },
+  "juejin-2ddce7c939e3": {
+    "title_zh": "Flutter多平台插件化重构，鸿蒙迎挑战",
+    "category": "AI与科技",
+    "one_liner": "Flutter官方推动Android与iOS成可插拔平台，引发对鸿蒙生态的深思。",
+    "why_hot": "Flutter底层架构的此次重大调整，旨在解决跨平台开发中的深层痛点，使底层系统成为可替换的模块。这一技术趋势对国产操作系统鸿蒙的跨端适配方案及国内开发者的技术选型产生了深远影响，使得“如何在不同平台间平滑迁移代码”成为移动端开发者热议的话题。",
+    "top_comment_zh": "",
+    "tags": [
+      "Flutter开发",
+      "鸿蒙系统",
+      "跨平台架构"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:46.218772+00:00"
+  },
+  "baidu-eb8003cee353": {
+    "title_zh": "求婚买99朵玫瑰被拒退款引热议",
+    "category": "社会民生",
+    "one_liner": "男子求婚买花后嫌贵申请退款，花店因鲜花易坏依法拒绝。",
+    "why_hot": "该事件触及消费者权益争议，男子称其他商家更便宜要求退款，但律师指出鲜花属于鲜活易腐品，非质量问题商家拒退合理。讨论焦点在于特殊商品退款边界与价格欺诈认定标准。",
+    "top_comment_zh": "",
+    "tags": [
+      "消费者权益",
+      "鲜花拒退",
+      "法律常识"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:51.159687+00:00"
+  },
+  "v2ex-4b091908d20e": {
+    "title_zh": "券商赞助V2EX发帖抽奖送纪念币",
+    "category": "商业财经",
+    "one_liner": "某券商赞助V2EX发帖搞抽奖送羊币，附带开户优惠推广。",
+    "why_hot": "推广帖采用每100楼抽奖的互动模式吸引回复，核心在于推广聚合券商的开户优惠与低费率服务。虽附有风险提示，但社区主要围绕抽奖机制与券商营销手段展开讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "券商开户",
+      "社区营销",
+      "抽奖活动"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:51.159687+00:00"
+  },
+  "juejin-5d38b5310ec1": {
+    "title_zh": "开发者2026年度总结聚焦职业与家庭",
+    "category": "综合热点",
+    "one_liner": "程序员博主发布年度总结，探讨跳槽、买房与转型全栈规划。",
+    "why_hot": "文章直面技术人普遍面临的人生节点与职业瓶颈，涵盖跳槽抉择、资产积累及全栈转型等现实焦虑。引发同路人共鸣，成为探讨程序员工生与事业发展路径的典型案例。",
+    "top_comment_zh": "",
+    "tags": [
+      "程序员",
+      "年度总结",
+      "职业规划"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T07:01:51.159687+00:00"
   }
 }
