@@ -1,0 +1,608 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:30:31.421192+08:00",
+  "site": {
+    "title": "全网热点情报雷达",
+    "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
+  },
+  "meta": {
+    "global_count": 6,
+    "cn_count": 12,
+    "global_engine": "last30days",
+    "ai_providers_used": [
+      "Agnes-AI"
+    ]
+  },
+  "sections": {
+    "global": [
+      {
+        "id": "global-c03a8d10174d",
+        "rank": 1,
+        "section": "global",
+        "topic": "Anthropic",
+        "why_spiking": "743 evidence items on hackernews and jobs generated 10,385 native interactions. Anthropic is becoming one of the greatest threats to scientific freedom See also https://twitter.com/ylecun/status/2134295429923676256",
+        "momentum": "building",
+        "velocity_score": 9987.11,
+        "sources": [
+          "hackernews",
+          "jobs"
+        ],
+        "corroboration_count": 2,
+        "engagement": {
+          "hackernews": {
+            "comments": 2961,
+            "points": 6687
+          },
+          "jobs": {
+            "open_roles": 737
+          }
+        },
+        "top_comment": "\"Okay, let me play the (extremely unpopular, I know ) devil’s advocate here for a moment. It feels to me that this article, and others of its ilk, are simply upset that this decision negatively...\" - piazz",
+        "evidence_urls": [
+          "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5515236008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5515849008"
+        ],
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Anthropic限制科研使用遭质疑",
+          "category": "AI与科技",
+          "one_liner": "Anthropic被指限制AI用于科学自由研究引发争议。",
+          "why_hot": "社区热议认为Anthropic的新政策威胁科学自由。Yann LeCun等大佬发声引发关注，大量工程师和学者讨论其影响。",
+          "top_comment_zh": "我是少数派：这篇文章的作者只是对决定产生负面影响感到不满。",
+          "tags": [
+            "Anthropic",
+            "科研伦理",
+            "AI争议"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:10.984728+00:00"
+        }
+      },
+      {
+        "id": "global-7645ff0be02f",
+        "rank": 2,
+        "section": "global",
+        "topic": "Anna Archive",
+        "why_spiking": "6 evidence items on hackernews generated 9,491 native interactions. The end of Anna's Archive",
+        "momentum": "building",
+        "velocity_score": 4568.52,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 2062,
+            "points": 7429
+          }
+        },
+        "top_comment": "\"Every shadow library that disappears is another step towards greater global inequality. I grew up in a country where all the money in the world couldn’t buy me the books I wanted to read because...\" - alefnula",
+        "evidence_urls": [
+          "https://annas-archive.gl/",
+          "https://carette.xyz/posts/money_vs_justice/",
+          "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+          "https://project-elyx.github.io/ATor/",
+          "https://murugappan.com/long-live-annas-archive/"
+        ],
+        "url": "https://annas-archive.gl/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Anna Archive面临关闭，引发知识公平争议",
+          "category": "综合热点",
+          "one_liner": "著名影子图书馆Anna Archive宣布终止运营，引发关于全球知识获取不平等的大讨论。",
+          "why_hot": "Anna Archive作为全球最大的免费学术资源平台之一，其关闭被视为对知识开放获取运动的重大打击。社区认为，失去这类非正式渠道将使发展中国家和低收入群体更难获得前沿学术资源，加剧了全球教育不平等。",
+          "top_comment_zh": "每一个消失的影子图书馆，都是全球不平等加剧的一步。我长大在一个有钱也买不到想读的书的国度，失去这些资源让人心痛。",
+          "tags": [
+            "知识获取",
+            "学术资源",
+            "Anna Archive",
+            "数字不平等"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-21T06:17:10.493174+00:00"
+        }
+      },
+      {
+        "id": "global-03f03a13c4e3",
+        "rank": 3,
+        "section": "global",
+        "topic": "Mistral Discovery Frontier AI",
+        "why_spiking": "5 evidence items on hackernews generated 4,568 native interactions. Mistral Discovery: Frontier AI in the hands of scientists",
+        "momentum": "building",
+        "velocity_score": 3210.39,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 862,
+            "points": 3706
+          }
+        },
+        "top_comment": "\"Like many on here I'm a fan of Mistral and am testing the new nano release as an alternative to Qwen 3.8 Flash Next (..which has been really, really good). I've always seen Mistral as being in a...\" - rnxrx",
+        "evidence_urls": [
+          "https://mistral.ai/news/mistral-discovery/",
+          "https://mistral.ai/news/mistral-5/",
+          "https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84",
+          "https://docs.mistral.ai/models/mistral-5-flash",
+          "https://mistral.ai/products/vibe/"
+        ],
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Mistral发布面向科学家的前沿AI",
+          "category": "AI与科技",
+          "one_liner": "Mistral推出Discovery Frontier AI助力科研。",
+          "why_hot": "Mistral新模型将前沿AI能力开放给科学家，被视为Qwen等竞品的重要替代方案，引发开发者测试热潮。",
+          "top_comment_zh": "我是Mistral粉丝，正在测试新版本作为Qwen 3.8 Flash Next的替代品，后者表现确实出色。",
+          "tags": [
+            "Mistral",
+            "科研工具",
+            "大模型"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:10.984728+00:00"
+        }
+      },
+      {
+        "id": "global-8a7c3a5b8ff4",
+        "rank": 4,
+        "section": "global",
+        "topic": "I can't give you that tokenizer",
+        "why_spiking": "4 evidence items on hackernews generated 3,648 native interactions. “I can't give you that tokenizer”",
+        "momentum": "building",
+        "velocity_score": 3147.23,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 794,
+            "points": 2854
+          }
+        },
+        "top_comment": "\"Putting aside morals or whatever: as a software engineer I need tools that are reliable, but these stunts from Anthropic make it unreliable. For a long time, a popular complaint about LLMs was...\" - dantillberg",
+        "evidence_urls": [
+          "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "https://coderats.llc/",
+          "https://news.ycombinator.com/item?id=50713854",
+          "https://github.com/vicotrbb/cubebot"
+        ],
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "开发者抱怨Anthropic拒绝提供特定分词器",
+          "category": "AI与科技",
+          "one_liner": "Anthropic拒绝开放特定模型分词器，引发工程师对工具可靠性的担忧。",
+          "why_hot": "大厂出于安全或商业考量限制工具透明度。开发者认为此举破坏了API的可靠预期。",
+          "top_comment_zh": "抛开道德不谈，工程师需要可靠工具。Anthropic的这种做法让依赖其服务的开发工作变得不可靠。",
+          "tags": [
+            "开源争议",
+            "开发者生态",
+            "工具透明度"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-22T07:01:34.587331+00:00"
+        }
+      },
+      {
+        "id": "global-6ddd1e8c9a41",
+        "rank": 5,
+        "section": "global",
+        "topic": "Starship Caught",
+        "why_spiking": "6 evidence items on hackernews generated 2,508 native interactions. Starship Caught https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments)",
+        "momentum": "new-this-week",
+        "velocity_score": 2577.22,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 865,
+            "points": 1643
+          }
+        },
+        "top_comment": "\"Related ongoing thread: Starship Caught - https://news.ycombinator.com/item?id=51012156\" - dang",
+        "evidence_urls": [
+          "https://www.spacex.com/launches/starship-flight-16",
+          "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+          "https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt",
+          "https://www.youtube.com/watch?v=Atc9VPrTp7Q",
+          "https://twitter.com/SpaceX/status/2135109818964717922"
+        ],
+        "url": "https://www.spacex.com/launches/starship-flight-16",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "SpaceX星舰16次试飞画面曝光",
+          "category": "科学前沿",
+          "one_liner": "SpaceX星舰第16次飞行影像引发全网关注。",
+          "why_hot": "星舰试飞直播画面在BBC、CNN等媒体同步引爆，成为本周新兴热点，网友热议其工程进展。",
+          "top_comment_zh": "相关讨论串：星舰实拍",
+          "tags": [
+            "SpaceX",
+            "星舰",
+            "航天"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:10.984728+00:00"
+        }
+      },
+      {
+        "id": "global-4290a8355e1d",
+        "rank": 6,
+        "section": "global",
+        "topic": "MIT NO CLAUDE License MITNC-1.0",
+        "why_spiking": "6 evidence items on hackernews generated 2,722 native interactions. MIT + NO CLAUDE License (MITNC-1.0)",
+        "momentum": "building",
+        "velocity_score": 1818.21,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 544,
+            "points": 2178
+          }
+        },
+        "top_comment": "\"Related ongoing threads. Are there others? Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code - https://news.ycombinator.com/item?id=50968353 Anthropic is becoming one of the...\" - dang",
+        "evidence_urls": [
+          "https://github.com/the-shop/mitnc",
+          "https://gist.github.com/wieslawsoltes/251d7746bb105432e9726fcc0a413c9c",
+          "https://onsi.github.io/mosaic/",
+          "https://news.ycombinator.com/item?id=50801818",
+          "https://news.ycombinator.com/item?id=50722290"
+        ],
+        "url": "https://github.com/the-shop/mitnc",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "社区推出禁用Claude的MIT协议",
+          "category": "AI与科技",
+          "one_liner": "开发者发起MITNC-1.0协议明确排除Claude。",
+          "why_hot": "因Anthropic限制争议，社区快速响应推出“MIT无Claude”许可证，表达对AI厂商科研封锁的抗议。",
+          "top_comment_zh": "相关讨论：Opus 5.5拒绝处理“生物学相关”代码",
+          "tags": [
+            "开源协议",
+            "MITNC",
+            "AI抵制"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:10.984728+00:00"
+        }
+      }
+    ],
+    "cn": [
+      {
+        "id": "baidu-cd37e30d5e8a",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "数学家王虹再获国际大奖",
+        "description": "12月21日，美国数学学会宣布将2027年露丝·利特尔·萨特数学奖授予王虹，表彰其在调和分析与几何测度论领域的贡献及合作攻克三维挂谷猜想。此前，王虹已于2026年7月斩获菲尔兹奖，并接连获得求是杰出科学家奖、索菲·热尔曼奖。",
+        "heat_label": "热度 780万",
+        "url": "https://www.baidu.com/s?wd=%E6%95%B0%E5%AD%A6%E5%AE%B6%E7%8E%8B%E8%99%B9%E5%86%8D%E8%8E%B7%E5%9B%BD%E9%99%85%E5%A4%A7%E5%A5%96&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 1,
+        "summary": {
+          "title_zh": "数学家王虹再获国际顶级大奖",
+          "category": "科学前沿",
+          "one_liner": "王虹获2027年露丝·利特尔·萨特数学奖。",
+          "why_hot": "王虹在攻克三维挂谷猜想后接连获奖，继菲尔兹奖后再获殊荣，展现中国数学家在国际顶流的持续影响力。",
+          "top_comment_zh": "",
+          "tags": [
+            "王虹",
+            "数学大奖",
+            "科研成果"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:10.984728+00:00"
+        }
+      },
+      {
+        "id": "v2ex-ba517da5d28e",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "你们真的分得清 ai 的强弱吗?",
+        "description": "节点: 程序员｜每天都有\"发现 xxxx 降智了\",\"xxxx 不如 xxx\"之类的对比言论.内容说得有理有据有模有样,一副看透底层,尽在掌握的样子. 我想起一句话:\"以绝大多数人的努力程度还不到拼天赋的地步\". 对应现在这种场景就是:\"以绝大多数人干的活,还不到拼 ai 的地步\" 我自己买的 cursor,主要用 Grok 4.7. 公司发的是 codebuddy 和 qoder,主要用 ds4.1 flash. 其他的什么杂七杂八的 GLM,Qwen 之类,用下来真感受不到差距. 我是觉得网上的评分比个人主观评价有说服力得多. 难道 80 分能写的代码,60 分就写不了吗?",
+        "heat_label": "157 条回复",
+        "url": "https://www.v2ex.com/t/1266813",
+        "rank": 2,
+        "summary": {
+          "title_zh": "程序员热议：普通任务下AI模型差距感知弱",
+          "category": "AI与科技",
+          "one_liner": "多位开发者表示日常写代码时不同模型表现差异不大",
+          "why_hot": "近期网上充斥大量AI模型跑分对比，但一线开发者发现日常开发场景中，高分模型与中分模型的实际体验差异并未想象中明显。这引发了社区对当前AI评测体系与实际生产力脱节的质疑，认为只有极复杂任务才能体现模型强弱，普通人的工作甚至还没达到需要拼AI顶尖水平的门槛。",
+          "top_comment_zh": "“80分能写的代码，60分也能写”，主观感受远不如客观基准测试有说服力。",
+          "tags": [
+            "AI模型对比",
+            "编程体验",
+            "开发者社区"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:18.883273+00:00"
+        }
+      },
+      {
+        "id": "juejin-fa03820b0cde",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "2027 年，AI 将加速十倍",
+        "description": "作者: 王若风（1748 阅读）",
+        "heat_label": "热度值 900",
+        "url": "https://juejin.cn/post/7721267154368282664",
+        "rank": 3,
+        "summary": {
+          "title_zh": "王若风预测：2027年AI进化速度将翻倍",
+          "category": "AI与科技",
+          "one_liner": "知名观察者发文预测AI将在2027年迎来十倍加速",
+          "why_hot": "在AI迭代速度不断加快的背景下，作者王若风提出了一个激进的时间表预测，即2027年AI能力将实现十倍加速。这一观点在科技圈引发了关于奇点是否临近的激烈讨论，支持者认为算力与算法突破正在累积，反对者则担忧基础设施瓶颈。",
+          "top_comment_zh": "",
+          "tags": [
+            "AI预测",
+            "科技趋势",
+            "王若风"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:18.883273+00:00"
+        }
+      },
+      {
+        "id": "baidu-afd1baa229aa",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "武契奇：下一个被抓的就是我",
+        "description": "12月22日，塞尔维亚前总统武契奇在会见支持者时称，自己可能成为下一个被新政府拘捕的对象，并表示已就前总理武切维奇被捕事件向国际机构申诉。此前，当地时间21日，诺维萨德高级公共检察官办公室通报前总理武切维奇等9人因涉嫌滥用职权等被捕。",
+        "heat_label": "热度 771万",
+        "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E5%A5%91%E5%A5%87%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%B8%AA%E8%A2%AB%E6%8A%93%E7%9A%84%E5%B0%B1%E6%98%AF%E6%88%91&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 4,
+        "summary": {
+          "title_zh": "塞尔维亚前总统武契奇：我可能是下一个被拘者",
+          "category": "国际时事",
+          "one_liner": "武契奇在支持者面前自称可能面临被捕风险",
+          "why_hot": "塞尔维亚前总理武切维奇等人因涉嫌滥用职权被捕后，前总统武契奇随即公开表态，暗示自己可能是当局下一个目标，并向国际机构申诉。这一言论迅速将国内政治司法事件推向舆论中心，加剧了外界对塞尔维亚政治稳定及亲欧/亲俄路线摇摆的担忧，热度飙升。",
+          "top_comment_zh": "",
+          "tags": [
+            "塞尔维亚",
+            "武契奇",
+            "国际政治"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:18.883273+00:00"
+        }
+      },
+      {
+        "id": "v2ex-e2f11e601757",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "相亲对象说我不会来事",
+        "description": "节点: 生活｜今年的冬天，不知为何，格外寒冷。 前几年，我的电脑还在卧室里面放着，客厅炉子生上火后，把卧室门打开就行了。今年实在扛不住，早早就把电脑搬了出来。幸好客厅足够大，炉子北边是我小小的工作间，南边摆着沙发与电视。 前几天晚饭后，家里来了位客人，论辈分，我得叫他一声爷爷。爷爷和老爸一边看电视，一边聊天。我正坐在电脑前许愿式编程，伯伯推门走了进来。老爸起身招呼了一下，倒上水，他们三个人围坐在炉子边聊了起来。聊着聊着，突然说起了去年七月底伯伯给我介绍的相亲对象。 伯伯这人做事负责，相亲无果后，他还特意问了问相亲女对我的看法。她倒也直接。之前她说我堂弟瘦弱，这回对我做了一番废物测试，给出的评价也一针见血：不会来事。伯伯很遗憾，觉得我没有好好表现。 我心里面在冷笑。请你吃饭花的那些钱，我要是拿去买 token，汇集了人类顶尖技术的 AI 够我用上好几个月。再不济，请兄弟们吃几顿饭，还能收获一堆义子。偏偏让",
+        "heat_label": "87 条回复",
+        "url": "https://www.v2ex.com/t/1266868",
+        "rank": 5,
+        "summary": {
+          "title_zh": "吐槽相亲评价：不如用社交预算买AI服务",
+          "category": "综合热点",
+          "one_liner": "程序员自嘲相亲社交成本不如投入AI工具划算",
+          "why_hot": "该帖子生动描绘了北方农村冬日围炉的场景，博主因相亲对象评价自己“不会来事”而感到无奈，转而吐槽请将客吃饭的社交成本若用于购买AI Token，能带来更高的性价比和“义子”（社交关系）。这种将极客视角强行代入传统相亲社交尴尬的行为艺术式对比，引发了大量程序员的共鸣与调侃。",
+          "top_comment_zh": "",
+          "tags": [
+            "相亲",
+            "程序员生活",
+            "社交成本"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:18.883273+00:00"
+        }
+      },
+      {
+        "id": "juejin-2ddce7c939e3",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "Flutter 官方要把 Android 和 iOS 也做成可插拔平台了，这对鸿蒙意味着什么？",
+        "description": "作者: 恋猫de小郭（1251 阅读）",
+        "heat_label": "热度值 702",
+        "url": "https://juejin.cn/post/7721175831317970995",
+        "rank": 6,
+        "summary": {
+          "title_zh": "Flutter多平台插件化重构，鸿蒙迎挑战",
+          "category": "AI与科技",
+          "one_liner": "Flutter官方推动Android与iOS成可插拔平台，引发对鸿蒙生态的深思。",
+          "why_hot": "Flutter底层架构的此次重大调整，旨在解决跨平台开发中的深层痛点，使底层系统成为可替换的模块。这一技术趋势对国产操作系统鸿蒙的跨端适配方案及国内开发者的技术选型产生了深远影响，使得“如何在不同平台间平滑迁移代码”成为移动端开发者热议的话题。",
+          "top_comment_zh": "",
+          "tags": [
+            "Flutter开发",
+            "鸿蒙系统",
+            "跨平台架构"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-22T07:01:46.218772+00:00"
+        }
+      },
+      {
+        "id": "baidu-d86c2826e8c8",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "这组数据太提气",
+        "description": "透过数据看活力。12月22日，一组权威数据发布，彰显了中国经济强劲的韧性与底气。我国交通固定资产投资保持高位，预计达3.4万亿元。我国快递年业务量首次突破2000亿件，创历史新高。我国消费品品种总量超2.6亿款，消费品供给动能从东南沿海向内陆多点扩散。",
+        "heat_label": "热度 761万",
+        "url": "https://www.baidu.com/s?wd=%E8%BF%99%E7%BB%84%E6%95%B0%E6%8D%AE%E5%A4%AA%E6%8F%90%E6%B0%94&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 7,
+        "summary": {
+          "title_zh": "权威数据发布：多项指标刷新纪录提振信心",
+          "category": "商业财经",
+          "one_liner": "交通投资高位运行，快递量首破2000亿件",
+          "why_hot": "针对近期市场对经济复苏的疑虑，官方发布了一组强劲数据：交通固定资产投资保持高位，快递年业务量首次突破2000亿件，消费品供给向内陆扩散。这些数据被视为经济韧性的直接证明，在社交媒体上引发了“提气”的正面讨论，旨在稳定社会预期和投资者信心。",
+          "top_comment_zh": "",
+          "tags": [
+            "经济数据",
+            "宏观经济",
+            "民生指标"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:18.883273+00:00"
+        }
+      },
+      {
+        "id": "v2ex-ee913bf6f9fd",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "黑五订购的 Google AI Pro 突然被退款了",
+        "description": "节点: Google｜![图片.png](https://i.249595.xyz/2026/12/22/MFa0zHJN.png)",
+        "heat_label": "67 条回复",
+        "url": "https://www.v2ex.com/t/1266707",
+        "rank": 8,
+        "summary": {
+          "title_zh": "黑五购Google AI Pro遭无理由退款引争议",
+          "category": "AI与科技",
+          "one_liner": "用户反映黑五期间购买的Google AI Pro会员订单被官方强制退款。",
+          "why_hot": "用户在黑五促销期间下单的AI服务突然被退款，引发对促销规则公平性的质疑。核心争议在于这是系统误判还是用户不符合资格，社区焦点集中在如何维权及服务连续性上。",
+          "top_comment_zh": "",
+          "tags": [
+            "Google",
+            "会员退款",
+            "黑五促销"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:33.412469+00:00"
+        }
+      },
+      {
+        "id": "juejin-2de11563683b",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "设计师发来的 5MB 大图，前端 30 秒压到 159KB",
+        "description": "作者: kyriewen（1003 阅读）",
+        "heat_label": "热度值 603",
+        "url": "https://juejin.cn/post/7721386713448972330",
+        "rank": 9,
+        "summary": {
+          "title_zh": "前端秒压设计图：5MB降至159KB",
+          "category": "AI与科技",
+          "one_liner": "分享高效图片压缩技巧，将5MB设计图30秒压至159KB。",
+          "why_hot": "设计大图占用带宽且渲染慢，该方案展示了快速无损/高质压缩能力。开发者关注如何在保持视觉清晰度的前提下极速减小体积，以提升页面加载性能。",
+          "top_comment_zh": "",
+          "tags": [
+            "前端性能",
+            "图片压缩",
+            "工程技巧"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:33.412469+00:00"
+        }
+      },
+      {
+        "id": "baidu-5070fcf28fa5",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "女子不缴暖气费靠蹭邻居暖气过冬",
+        "description": "今年入冬后，杭州城东小区陈女士住中间楼层不开地暖，靠邻居家热量，室内维持17℃。专家称这不等于蹭地暖，新房楼板带隔热层一般仅提升4至5℃，老小区传热相对明显。",
+        "heat_label": "热度 752万",
+        "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B8%8D%E7%BC%B4%E6%9A%96%E6%B0%94%E8%B4%B9%E9%9D%A0%E8%B9%AD%E9%82%BB%E5%B1%85%E6%9A%96%E6%B0%94%E8%BF%87%E5%86%AC&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 10,
+        "summary": {
+          "title_zh": "女子不交暖气费靠蹭邻居暖气过冬",
+          "category": "社会民生",
+          "one_liner": "杭州女子不开自家地暖，靠邻居室内传热保持17℃过冬。",
+          "why_hot": "极端天气下省钱过冬的方法引发热议。专家解释新房隔热层会削弱“蹭暖”效果，该现象反映了居民对供暖成本的关注及邻里热传递的科普话题。",
+          "top_comment_zh": "",
+          "tags": [
+            "供暖",
+            "生活常识",
+            "杭州"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:33.412469+00:00"
+        }
+      },
+      {
+        "id": "v2ex-2c2b56c23dd9",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "这次 115 只需 1800 就能开通长期高级会员",
+        "description": "节点: 问与答｜大家有上车吗？思来想去，感觉 115 也就下一些通过磁力链下载的旧资源，追剧轮不到 115，然后就是小黄片。有点犹豫",
+        "heat_label": "59 条回复",
+        "url": "https://www.v2ex.com/t/1266830",
+        "rank": 11,
+        "summary": {
+          "title_zh": "115网盘1800元长期高级会员促销",
+          "category": "产品工具",
+          "one_liner": "115推出1800元长期高级会员促销，引发用户是否购买的讨论。",
+          "why_hot": "115网盘以极速下载著称，但主要需求集中在磁力链旧资源下载。用户对会员性价比产生犹豫，讨论点在于其功能是否满足当前主要使用场景。",
+          "top_comment_zh": "",
+          "tags": [
+            "115网盘",
+            "网盘会员",
+            "存储"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:33.412469+00:00"
+        }
+      },
+      {
+        "id": "juejin-e5e53676b9f2",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
+        "description": "作者: ZzT（954 阅读）",
+        "heat_label": "热度值 486",
+        "url": "https://juejin.cn/post/7720948298132504614",
+        "rank": 12,
+        "summary": {
+          "title_zh": "Claude Code推Skills over MCP新架构",
+          "category": "AI与科技",
+          "one_liner": "Claude Code上线正式版Skills over MCP架构与/eval-builder工具。",
+          "why_hot": "Claude Code发布重大工程升级，旨在提升AI代理的任务执行效率与评估闭环。开发者关注新架构如何降低工具调用成本并优化开发工作流。",
+          "top_comment_zh": "",
+          "tags": [
+            "Claude",
+            "AI编程",
+            "MCP"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:33.412469+00:00"
+        }
+      }
+    ]
+  }
+}

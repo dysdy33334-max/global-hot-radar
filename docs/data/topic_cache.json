@@ -1,210 +1,4 @@
 {
-  "global-c03a8d10174d": {
-    "title_zh": "Anthropic被指威胁科学自由",
-    "category": "AI与科技",
-    "one_liner": "社区热议Anthropic限制AI用于科研，引发对其科学自由影响的担忧",
-    "why_hot": "Hacker News上大量讨论指出，Anthropic正成为科学自由的潜在威胁。这一观点因Yann LeCun等名人的发声而获得更多关注，引发了关于AI伦理边界的激烈辩论。",
-    "top_comment_zh": "相关讨论指向一种假设：近期发现的漏洞可能被用于网络攻击，如‘加密被破解’、‘RSA算法...’等模糊帖子，暗示了潜在的安全风险。",
-    "tags": [
-      "AI伦理",
-      "科学自由",
-      "Anthropic"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:13.256479+00:00"
-  },
-  "global-4290a8355e1d": {
-    "title_zh": "MITNOCLAUSE许可证出现",
-    "category": "AI与科技",
-    "one_liner": "新出现的MITNOCLAUSE许可证引发社区对AI工具使用限制的讨论",
-    "why_hot": "“MIT + NO CLAUDE”许可证（MITNC-1.0）在Hacker News上引发热议，社区关注Opus 5.5拒绝处理与生物学相关的代码，进一步加剧了对Anthropic限制措施的反感。",
-    "top_comment_zh": "相关持续讨论包括：Opus 5.5拒绝处理任何“生物学相关”的代码，Anthropic正在成为……",
-    "tags": [
-      "开源许可",
-      "AI限制",
-      "社区讨论"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:13.256479+00:00"
-  },
-  "baidu-85eea6e7f44c": {
-    "title_zh": "专家解释立春除夕春节相连",
-    "category": "社会民生",
-    "one_liner": "专家解释2027年立春、除夕、春节相连，属正常历法现象",
-    "why_hot": "“2027年立春除夕春节连一块”上热搜，引发网友对“无春年”不宜结婚的讨论。专家澄清，此现象由阴阳合历及闰月设置导致，福祸之说并无科学依据。",
-    "top_comment_zh": "",
-    "tags": [
-      "历法知识",
-      "民俗文化",
-      "专家科普"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:13.256479+00:00"
-  },
-  "v2ex-2c6c9eda6bff": {
-    "title_zh": "V2EX热议求职抉择",
-    "category": "社会民生",
-    "one_liner": "开发者在V2EX寻求建议，权衡保底Offer与等待更好机会",
-    "why_hot": "一位被裁三四十天的开发者在V2EX发帖，纠结是否接受上海某上市公司的保底Offer，还是继续等待更心仪的外企机会。帖子引发了职场策略的广泛讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "职场选择",
-      "求职策略",
-      "WLB"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:13.256479+00:00"
-  },
-  "baidu-d7ff50cfe4cf": {
-    "title_zh": "食品标签新国标解读",
-    "category": "社会民生",
-    "one_liner": "新国标允许长保质期食品仅标保质期，引发关注",
-    "why_hot": "依据即将施行的《预包装食品标签通则》新国标，保质期6个月以上的食品可仅标示保质期和到期日。这一变化引发消费者对食品信息透明度的讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "食品安全",
-      "新国标",
-      "消费者知情权"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:13.256479+00:00"
-  },
-  "v2ex-fd1d5e60ffd0": {
-    "title_zh": "V2EX热议本地大模型部署",
-    "category": "AI与科技",
-    "one_liner": "开发者探讨Mac M4 Pro能否流畅运行本地LLM",
-    "why_hot": "随着开源模型生态爆发，隐私保护与离线需求推动本地部署热。社区正对比不同硬件配置的性能瓶颈，64GB内存的M4 Pro成为焦点。",
-    "top_comment_zh": "",
-    "tags": [
-      "本地模型",
-      "硬件配置"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:18.928795+00:00"
-  },
-  "juejin-13b9eeeac7db": {
-    "title_zh": "GPT-6.3神视频被证为剪辑造假",
-    "category": "AI与科技",
-    "one_liner": "网络热传AI封神视频被扒，实为高超剪辑",
-    "why_hot": "AI圈流传的GPT-6.3惊艳演示被证实通过剪辑手法伪造。此事引发对AI演示真实性的信任危机，社区开始反思技术展示中的夸大现象。",
-    "top_comment_zh": "",
-    "tags": [
-      "GPT",
-      "AI谣言"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:18.928795+00:00"
-  },
-  "baidu-4c6d116cdc6e": {
-    "title_zh": "多领域数据印证中国经济底气",
-    "category": "国际时事",
-    "one_liner": "快递与能源数据显示中国经济稳健前行",
-    "why_hot": "近期多领域高频发布数据，快递规模新高与能源保供强劲。在宏观讨论中，这些高频微观数据成为公众感知经济韧性的直观依据。",
-    "top_comment_zh": "",
-    "tags": [
-      "中国经济",
-      "宏观数据"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:18.928795+00:00"
-  },
-  "v2ex-2dc101ae687a": {
-    "title_zh": "苹果ID支付Claude订阅讨论",
-    "category": "产品工具",
-    "one_liner": "用户分享苹果ID支付Claude的充值方式",
-    "why_hot": "Claude订阅服务在用户中普及，但国内支付渠道存在差异。开发者社区正通过互助分享，探索利用苹果ID实现顺畅订阅的具体操作路径。",
-    "top_comment_zh": "",
-    "tags": [
-      "Claude",
-      "订阅支付"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:18.928795+00:00"
-  },
-  "juejin-9b93b2ff5221": {
-    "title_zh": "预测2027年AI速度十倍提升",
-    "category": "科学前沿",
-    "one_liner": "开发者撰文预测2027年AI性能激增",
-    "why_hot": "基于算力与算法趋势的推演文章引发关注。作者提出2027年AI将迎来十倍加速，社区正围绕算力增长与模型效率展开热烈预测。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI趋势",
-      "算力发展"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:18.928795+00:00"
-  },
-  "baidu-27128a347483": {
-    "title_zh": "特朗普表态芯片在台产即在华产",
-    "category": "国际时事",
-    "one_liner": "特朗普在谈半导体管制时明确称台湾是中国一部分。",
-    "why_hot": "特朗普在讨论芯片出口管制时罕见直接承认台湾属于中国，学者视其为美国对华政治承诺的回归。这一表态为后续美台政策提供了新依据，引发舆论对中美关系走向的强烈关注。",
-    "top_comment_zh": "",
-    "tags": [
-      "特朗普",
-      "台湾",
-      "中美关系",
-      "芯片管制"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:37.153185+00:00"
-  },
-  "v2ex-93f6be726e0a": {
-    "title_zh": "AlDente 在 2026 仍有电池管理价值",
-    "category": "产品工具",
-    "one_liner": "用户认为苹果默认80%充电上限过高，AlDente可设更优SOC。",
-    "why_hot": "虽然苹果已开放充电限制，但默认80%上限被认为不利于极致电池健康。观点类比电动汽车家桩场景，主张将充电上限设在50%左右以延长寿命，因此确认该工具仍有使用价值。",
-    "top_comment_zh": "锂电池最理想SOC应在50%左右，苹果默认80%太高，笔记本长期插电使用可手动控制更优上限。",
-    "tags": [
-      "AlDente",
-      "MacBook",
-      "电池健康",
-      "充电限制"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:37.153185+00:00"
-  },
-  "juejin-68e1328fac03": {
-    "title_zh": "港大开源 Game-Anything 知识游戏化",
-    "category": "AI与科技",
-    "one_liner": "港大开源项目将想学的知识自动转化为小游戏辅助学习。",
-    "why_hot": "该开源项目展示了AI在知识获取与娱乐结合上的新玩法，允许用户将任意知识内容制作成游戏。这种将抽象知识具象化、游戏化的创新形式，降低了学习门槛，在开发者社区引发关注。",
-    "top_comment_zh": "",
-    "tags": [
-      "港大",
-      "开源项目",
-      "Game-Anything",
-      "知识游戏化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:37:37.153185+00:00"
-  },
   "global-7645ff0be02f": {
     "title_zh": "Anna Archive面临关闭，引发知识公平争议",
     "category": "综合热点",
@@ -626,5 +420,245 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-22T07:01:51.159687+00:00"
+  },
+  "global-c03a8d10174d": {
+    "title_zh": "Anthropic限制科研使用遭质疑",
+    "category": "AI与科技",
+    "one_liner": "Anthropic被指限制AI用于科学自由研究引发争议。",
+    "why_hot": "社区热议认为Anthropic的新政策威胁科学自由。Yann LeCun等大佬发声引发关注，大量工程师和学者讨论其影响。",
+    "top_comment_zh": "我是少数派：这篇文章的作者只是对决定产生负面影响感到不满。",
+    "tags": [
+      "Anthropic",
+      "科研伦理",
+      "AI争议"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:10.984728+00:00"
+  },
+  "global-03f03a13c4e3": {
+    "title_zh": "Mistral发布面向科学家的前沿AI",
+    "category": "AI与科技",
+    "one_liner": "Mistral推出Discovery Frontier AI助力科研。",
+    "why_hot": "Mistral新模型将前沿AI能力开放给科学家，被视为Qwen等竞品的重要替代方案，引发开发者测试热潮。",
+    "top_comment_zh": "我是Mistral粉丝，正在测试新版本作为Qwen 3.8 Flash Next的替代品，后者表现确实出色。",
+    "tags": [
+      "Mistral",
+      "科研工具",
+      "大模型"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:10.984728+00:00"
+  },
+  "global-6ddd1e8c9a41": {
+    "title_zh": "SpaceX星舰16次试飞画面曝光",
+    "category": "科学前沿",
+    "one_liner": "SpaceX星舰第16次飞行影像引发全网关注。",
+    "why_hot": "星舰试飞直播画面在BBC、CNN等媒体同步引爆，成为本周新兴热点，网友热议其工程进展。",
+    "top_comment_zh": "相关讨论串：星舰实拍",
+    "tags": [
+      "SpaceX",
+      "星舰",
+      "航天"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:10.984728+00:00"
+  },
+  "global-4290a8355e1d": {
+    "title_zh": "社区推出禁用Claude的MIT协议",
+    "category": "AI与科技",
+    "one_liner": "开发者发起MITNC-1.0协议明确排除Claude。",
+    "why_hot": "因Anthropic限制争议，社区快速响应推出“MIT无Claude”许可证，表达对AI厂商科研封锁的抗议。",
+    "top_comment_zh": "相关讨论：Opus 5.5拒绝处理“生物学相关”代码",
+    "tags": [
+      "开源协议",
+      "MITNC",
+      "AI抵制"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:10.984728+00:00"
+  },
+  "baidu-cd37e30d5e8a": {
+    "title_zh": "数学家王虹再获国际顶级大奖",
+    "category": "科学前沿",
+    "one_liner": "王虹获2027年露丝·利特尔·萨特数学奖。",
+    "why_hot": "王虹在攻克三维挂谷猜想后接连获奖，继菲尔兹奖后再获殊荣，展现中国数学家在国际顶流的持续影响力。",
+    "top_comment_zh": "",
+    "tags": [
+      "王虹",
+      "数学大奖",
+      "科研成果"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:10.984728+00:00"
+  },
+  "v2ex-ba517da5d28e": {
+    "title_zh": "程序员热议：普通任务下AI模型差距感知弱",
+    "category": "AI与科技",
+    "one_liner": "多位开发者表示日常写代码时不同模型表现差异不大",
+    "why_hot": "近期网上充斥大量AI模型跑分对比，但一线开发者发现日常开发场景中，高分模型与中分模型的实际体验差异并未想象中明显。这引发了社区对当前AI评测体系与实际生产力脱节的质疑，认为只有极复杂任务才能体现模型强弱，普通人的工作甚至还没达到需要拼AI顶尖水平的门槛。",
+    "top_comment_zh": "“80分能写的代码，60分也能写”，主观感受远不如客观基准测试有说服力。",
+    "tags": [
+      "AI模型对比",
+      "编程体验",
+      "开发者社区"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:18.883273+00:00"
+  },
+  "juejin-fa03820b0cde": {
+    "title_zh": "王若风预测：2027年AI进化速度将翻倍",
+    "category": "AI与科技",
+    "one_liner": "知名观察者发文预测AI将在2027年迎来十倍加速",
+    "why_hot": "在AI迭代速度不断加快的背景下，作者王若风提出了一个激进的时间表预测，即2027年AI能力将实现十倍加速。这一观点在科技圈引发了关于奇点是否临近的激烈讨论，支持者认为算力与算法突破正在累积，反对者则担忧基础设施瓶颈。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI预测",
+      "科技趋势",
+      "王若风"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:18.883273+00:00"
+  },
+  "baidu-afd1baa229aa": {
+    "title_zh": "塞尔维亚前总统武契奇：我可能是下一个被拘者",
+    "category": "国际时事",
+    "one_liner": "武契奇在支持者面前自称可能面临被捕风险",
+    "why_hot": "塞尔维亚前总理武切维奇等人因涉嫌滥用职权被捕后，前总统武契奇随即公开表态，暗示自己可能是当局下一个目标，并向国际机构申诉。这一言论迅速将国内政治司法事件推向舆论中心，加剧了外界对塞尔维亚政治稳定及亲欧/亲俄路线摇摆的担忧，热度飙升。",
+    "top_comment_zh": "",
+    "tags": [
+      "塞尔维亚",
+      "武契奇",
+      "国际政治"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:18.883273+00:00"
+  },
+  "v2ex-e2f11e601757": {
+    "title_zh": "吐槽相亲评价：不如用社交预算买AI服务",
+    "category": "综合热点",
+    "one_liner": "程序员自嘲相亲社交成本不如投入AI工具划算",
+    "why_hot": "该帖子生动描绘了北方农村冬日围炉的场景，博主因相亲对象评价自己“不会来事”而感到无奈，转而吐槽请将客吃饭的社交成本若用于购买AI Token，能带来更高的性价比和“义子”（社交关系）。这种将极客视角强行代入传统相亲社交尴尬的行为艺术式对比，引发了大量程序员的共鸣与调侃。",
+    "top_comment_zh": "",
+    "tags": [
+      "相亲",
+      "程序员生活",
+      "社交成本"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:18.883273+00:00"
+  },
+  "baidu-d86c2826e8c8": {
+    "title_zh": "权威数据发布：多项指标刷新纪录提振信心",
+    "category": "商业财经",
+    "one_liner": "交通投资高位运行，快递量首破2000亿件",
+    "why_hot": "针对近期市场对经济复苏的疑虑，官方发布了一组强劲数据：交通固定资产投资保持高位，快递年业务量首次突破2000亿件，消费品供给向内陆扩散。这些数据被视为经济韧性的直接证明，在社交媒体上引发了“提气”的正面讨论，旨在稳定社会预期和投资者信心。",
+    "top_comment_zh": "",
+    "tags": [
+      "经济数据",
+      "宏观经济",
+      "民生指标"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:18.883273+00:00"
+  },
+  "v2ex-ee913bf6f9fd": {
+    "title_zh": "黑五购Google AI Pro遭无理由退款引争议",
+    "category": "AI与科技",
+    "one_liner": "用户反映黑五期间购买的Google AI Pro会员订单被官方强制退款。",
+    "why_hot": "用户在黑五促销期间下单的AI服务突然被退款，引发对促销规则公平性的质疑。核心争议在于这是系统误判还是用户不符合资格，社区焦点集中在如何维权及服务连续性上。",
+    "top_comment_zh": "",
+    "tags": [
+      "Google",
+      "会员退款",
+      "黑五促销"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:33.412469+00:00"
+  },
+  "juejin-2de11563683b": {
+    "title_zh": "前端秒压设计图：5MB降至159KB",
+    "category": "AI与科技",
+    "one_liner": "分享高效图片压缩技巧，将5MB设计图30秒压至159KB。",
+    "why_hot": "设计大图占用带宽且渲染慢，该方案展示了快速无损/高质压缩能力。开发者关注如何在保持视觉清晰度的前提下极速减小体积，以提升页面加载性能。",
+    "top_comment_zh": "",
+    "tags": [
+      "前端性能",
+      "图片压缩",
+      "工程技巧"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:33.412469+00:00"
+  },
+  "baidu-5070fcf28fa5": {
+    "title_zh": "女子不交暖气费靠蹭邻居暖气过冬",
+    "category": "社会民生",
+    "one_liner": "杭州女子不开自家地暖，靠邻居室内传热保持17℃过冬。",
+    "why_hot": "极端天气下省钱过冬的方法引发热议。专家解释新房隔热层会削弱“蹭暖”效果，该现象反映了居民对供暖成本的关注及邻里热传递的科普话题。",
+    "top_comment_zh": "",
+    "tags": [
+      "供暖",
+      "生活常识",
+      "杭州"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:33.412469+00:00"
+  },
+  "v2ex-2c2b56c23dd9": {
+    "title_zh": "115网盘1800元长期高级会员促销",
+    "category": "产品工具",
+    "one_liner": "115推出1800元长期高级会员促销，引发用户是否购买的讨论。",
+    "why_hot": "115网盘以极速下载著称，但主要需求集中在磁力链旧资源下载。用户对会员性价比产生犹豫，讨论点在于其功能是否满足当前主要使用场景。",
+    "top_comment_zh": "",
+    "tags": [
+      "115网盘",
+      "网盘会员",
+      "存储"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:33.412469+00:00"
+  },
+  "juejin-e5e53676b9f2": {
+    "title_zh": "Claude Code推Skills over MCP新架构",
+    "category": "AI与科技",
+    "one_liner": "Claude Code上线正式版Skills over MCP架构与/eval-builder工具。",
+    "why_hot": "Claude Code发布重大工程升级，旨在提升AI代理的任务执行效率与评估闭环。开发者关注新架构如何降低工具调用成本并优化开发工作流。",
+    "top_comment_zh": "",
+    "tags": [
+      "Claude",
+      "AI编程",
+      "MCP"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-23T06:31:33.412469+00:00"
   }
 }
