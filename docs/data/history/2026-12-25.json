@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T14:55:33.817976+08:00",
+  "site": {
+    "title": "全网热点情报雷达",
+    "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
+  },
+  "meta": {
+    "global_count": 5,
+    "cn_count": 12,
+    "global_engine": "last30days",
+    "ai_providers_used": [
+      "Agnes-AI"
+    ]
+  },
+  "sections": {
+    "global": [
+      {
+        "id": "global-c03a8d10174d",
+        "rank": 1,
+        "section": "global",
+        "topic": "Anthropic",
+        "why_spiking": "742 evidence items on hackernews and jobs generated 10,557 native interactions. Anthropic is becoming one of the greatest threats to scientific freedom See also https://twitter.com/ylecun/status/2134295429923676256",
+        "momentum": "building",
+        "velocity_score": 7465.24,
+        "sources": [
+          "hackernews",
+          "jobs"
+        ],
+        "corroboration_count": 2,
+        "engagement": {
+          "hackernews": {
+            "comments": 3024,
+            "points": 6797
+          },
+          "jobs": {
+            "open_roles": 736
+          }
+        },
+        "top_comment": "\"Okay, let me play the (extremely unpopular, I know ) devil’s advocate here for a moment. It feels to me that this article, and others of its ilk, are simply upset that this decision negatively...\" - piazz",
+        "evidence_urls": [
+          "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5415529008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5515236008"
+        ],
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Anthropic限制科研使用遭质疑",
+          "category": "AI与科技",
+          "one_liner": "Anthropic被指限制AI用于科学自由研究引发争议。",
+          "why_hot": "社区热议认为Anthropic的新政策威胁科学自由。Yann LeCun等大佬发声引发关注，大量工程师和学者讨论其影响。",
+          "top_comment_zh": "我是少数派：这篇文章的作者只是对决定产生负面影响感到不满。",
+          "tags": [
+            "Anthropic",
+            "科研伦理",
+            "AI争议"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-23T06:31:10.984728+00:00"
+        }
+      },
+      {
+        "id": "global-b8acd8d66908",
+        "rank": 2,
+        "section": "global",
+        "topic": "Dutch court orders Meta Netherlands",
+        "why_spiking": "6 evidence items on hackernews generated 3,854 native interactions. Dutch court orders Meta to halt sales of smart glasses in the Netherlands https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
+        "momentum": "building",
+        "velocity_score": 4081.71,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1075,
+            "points": 2779
+          }
+        },
+        "top_comment": "\"Based judge: \"Secondly, because the decision by a group of consumers to wear Meta glasses in everyday life will mean that others must henceforth bear in mind that any ‘normal-looking glasses’ may...\" - BurnGpuBurn",
+        "evidence_urls": [
+          "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+          "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+          "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+          "https://www.nrc.nl/nieuws/2026/12/24/rechter-verbiedt-de-verkoop-van-meta-bril-in-een-baanbrekende-uitspraak-a4944595"
+        ],
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "荷兰法院禁售Meta智能眼镜",
+          "category": "国际时事",
+          "one_liner": "荷兰法院下令Meta停止销售智能眼镜，理由是普通眼镜可能被误认为监控设备。",
+          "why_hot": "这起案件的核心在于对隐私边界的司法认定。法院认为智能眼镜在公共场合使用会给他人带来持续被监控的心理压力。该判决被视为对AI可穿戴设备监管的重要先例，引发科技圈热议。",
+          "top_comment_zh": "法官基于保护公众隐私的考量作出判决，指出当智能眼镜在日常生活普及后，人们将不得不面对“普通眼镜可能是监控设备”的隐忧，必须时刻提防。",
+          "tags": [
+            "隐私保护",
+            "智能硬件",
+            "法律监管",
+            "Meta"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:07.461263+00:00"
+        }
+      },
+      {
+        "id": "global-8a7c3a5b8ff4",
+        "rank": 3,
+        "section": "global",
+        "topic": "I can't give you that tokenizer",
+        "why_spiking": "4 evidence items on hackernews generated 3,742 native interactions. “I can't give you that tokenizer”",
+        "momentum": "building",
+        "velocity_score": 2500.98,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 821,
+            "points": 2921
+          }
+        },
+        "top_comment": "\"Putting aside morals or whatever: as a software engineer I need tools that are reliable, but these stunts from Anthropic make it unreliable. For a long time, a popular complaint about LLMs was...\" - dantillberg",
+        "evidence_urls": [
+          "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "https://coderats.llc/",
+          "https://news.ycombinator.com/item?id=50713854",
+          "https://github.com/vicotrbb/cubebot"
+        ],
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "开发者抱怨Anthropic拒绝提供特定分词器",
+          "category": "AI与科技",
+          "one_liner": "Anthropic拒绝开放特定模型分词器，引发工程师对工具可靠性的担忧。",
+          "why_hot": "大厂出于安全或商业考量限制工具透明度。开发者认为此举破坏了API的可靠预期。",
+          "top_comment_zh": "抛开道德不谈，工程师需要可靠工具。Anthropic的这种做法让依赖其服务的开发工作变得不可靠。",
+          "tags": [
+            "开源争议",
+            "开发者生态",
+            "工具透明度"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-22T07:01:34.587331+00:00"
+        }
+      },
+      {
+        "id": "global-16dff704d587",
+        "rank": 4,
+        "section": "global",
+        "topic": "Jensen Huang Nvidia AI",
+        "why_spiking": "6 evidence items on hackernews generated 1,938 native interactions. Jensen Huang says Nvidia will now be a frontier AI model company",
+        "momentum": "building",
+        "velocity_score": 2005.4,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 723,
+            "points": 1215
+          }
+        },
+        "top_comment": "\"Every reference in the article points to another vectorwire article. Please give actual quotes from the podcast with timestamps. Is this essentially saying that, unlike the Blackwell chips, there...\" - prophesi",
+        "evidence_urls": [
+          "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+          "https://www.rnz.co.nz/news/world/2972950/nvidia-ceo-jensen-huang-concedes-ai-chips-being-smuggled-to-china",
+          "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html",
+          "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
+        ],
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "黄仁勋宣布英伟达将成前沿AI公司",
+          "category": "AI与科技",
+          "one_liner": "英伟达CEO黄仁勋在播客中宣布，公司将从单纯卖芯片转型为前沿AI模型开发公司。",
+          "why_hot": "这一战略转型意味着英伟达可能将自身开发的Nemotron等大模型推向市场，甚至挑战现有AI大厂的地位。社区对消息的准确性和后续影响充满好奇，探讨其是否意味着算力与模型的深度绑定。",
+          "top_comment_zh": "评论区对信息的真实性提出质疑，指出文章引用缺乏实际时间戳证据，并猜测这种“模型公司”的说法可能意味着未来硬件将绑定特定模型，或者是对现有算力架构的新定义。",
+          "tags": [
+            "英伟达",
+            "大模型",
+            "AI芯片",
+            "企业战略"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:07.461263+00:00"
+        }
+      },
+      {
+        "id": "global-26d6e9ec764a",
+        "rank": 5,
+        "section": "global",
+        "topic": "Merry Christmas",
+        "why_spiking": "6 evidence items on hackernews generated 1,734 native interactions. Tell HN: Merry Christmas Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th",
+        "momentum": "new-this-week",
+        "velocity_score": 1858.62,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 373,
+            "points": 1361
+          }
+        },
+        "top_comment": "\"I wasn't expecting my melody chip to become a whole thing on HN. Anyway, Merry Christmas and happy holidays, everyone!\" - kens",
+        "evidence_urls": [
+          "https://news.ycombinator.com/item?id=51039205",
+          "https://news.ycombinator.com/item?id=51044577",
+          "https://news.ycombinator.com/item?id=51044340",
+          "https://giftwrappedgames.com/?demo",
+          "https://wv.band/xmas/?c=hn"
+        ],
+        "url": "https://news.ycombinator.com/item?id=51039205",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "程序员逆向1980年代圣诞音乐芯片",
+          "category": "综合热点",
+          "one_liner": "资深程序员Ken Shirriff成功逆向工程了一款1980年代的圣诞旋律芯片，并在网上分享。",
+          "why_hot": "这属于极客圈的怀旧与硬核技术结合。作者通过“暴力”手段解析出6位数据编码方式，还原了这首老歌。在年底圣诞氛围下，技术博主亲自出马逆向老芯片的故事，在开发者社区引发了共鸣与节日欢乐。",
+          "top_comment_zh": "芯片作者Ken Shirriff亲自现身回复：他本来没预料到自己的旋律芯片会在这个程序员社区引起这么大的轰动，在此祝大家在节假日里过得开心快乐。",
+          "tags": [
+            "逆向工程",
+            "程序员文化",
+            "怀旧科技",
+            "逆向芯片"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:07.461263+00:00"
+        }
+      }
+    ],
+    "cn": [
+      {
+        "id": "baidu-c4ca3aa20481",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "研究生培养新方式来了",
+        "description": "近日，国务院学位委员会印发管理办法，提出试点实施“学位+专项”研究生培养方式。该方式旨在精准快速响应国家战略需求，以项目制联合行业领军企业等培养急需高层次人才。其突破单一学科与主体，灵活设置项目并跨学科配置资源，达到条件的毕业生可获专项证书。",
+        "heat_label": "热度 780万",
+        "url": "https://www.baidu.com/s?wd=%E7%A0%94%E7%A9%B6%E7%94%9F%E5%9F%B9%E5%85%BB%E6%96%B0%E6%96%B9%E5%BC%8F%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 1,
+        "summary": {
+          "title_zh": "研究生推行“学位+专项”联合培养",
+          "category": "社会民生",
+          "one_liner": "国务院学位委员会新规：研究生将试点跨学科联合企业培养，毕业获专项证书，精准响应国家战略。",
+          "why_hot": "政策打破了学科壁垒，将人才定向输送至行业领军企业，这改变了传统学术型研究生的培养路径。这关乎考研学生和高校未来的方向，引发公众对学术与就业关系以及“专才”培养的广泛讨论。",
+          "top_comment_zh": "",
+          "tags": [
+            "教育改革",
+            "人才培养",
+            "跨学科",
+            "研究生培养"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:07.461263+00:00"
+        }
+      },
+      {
+        "id": "v2ex-dbb886221c6c",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "人一定要结婚吗？",
+        "description": "节点: 情感问题｜与未婚妻（已给彩礼已办酒席的未婚妻）吵架了，起因是看到帖子也让 AI 骂了骂我，觉得挺好玩的，就给她说了一下。然后就开始批斗我。我 gap 了几个月，在这期间考了个证（在咱这里肯定不入流，但也是国际的证，就不踢名字了），gap 期间想创业项目，做了个 Agent 帮我找工作，也去做了兼职，但是没有实际创业，也没有跑外卖跑网约车，实际收入确实很少，她说，你这些有什么用，你赚到钱了吗？我一个亲戚事业去码头干了 20 天挣了一万多呢，你 gap 在家就只知道焦虑，不能去挣钱吗？我说我研究了个智能体帮我找工作，她说成果呢？挣到钱了吗？然后我就很生气很委屈。",
+        "heat_label": "212 条回复",
+        "url": "https://www.v2ex.com/t/1267444",
+        "rank": 2,
+        "summary": {
+          "title_zh": "未婚妻嫌我Gap做Agent没赚钱",
+          "category": "社会民生",
+          "one_liner": "未婚妻吵架，男方Gap期研究AI智能体找工作，被质问没有实际赚到钱，引发婚姻探讨。",
+          "why_hot": "该帖直击当下年轻人“Gap Year”期间面临的婚恋压力与价值观碰撞。男方试图通过AI（Agent）提升工作效率或创业，但在女方眼里“没赚到钱”就是没本事，引发社区对“实用主义”与“自我提升”的热烈讨论。",
+          "top_comment_zh": "",
+          "tags": [
+            "婚恋观",
+            "未婚夫妻",
+            "Gap Year",
+            "AI应用"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:07.461263+00:00"
+        }
+      },
+      {
+        "id": "juejin-580e5e07855f",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "2026年 AI Coding最佳实践",
+        "description": "作者: 苏三说技术（2330 阅读）",
+        "heat_label": "热度值 1377",
+        "url": "https://juejin.cn/post/7721908500590739510",
+        "rank": 3,
+        "summary": {
+          "title_zh": "掘金热文探讨2026年AI编码最佳实践",
+          "category": "AI与科技",
+          "one_liner": "技术博主发布2026年AI编程最佳实践指南，引发开发者关注。",
+          "why_hot": "随着AI编程工具普及，开发者开始总结下一阶段的实践规范。该文章在掘金获得较高热度，聚焦于如何更高效地利用AI辅助编码。",
+          "top_comment_zh": "",
+          "tags": [
+            "AI Coding",
+            "编程效率",
+            "技术趋势"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-24T06:41:53.857389+00:00"
+        }
+      },
+      {
+        "id": "baidu-bf9b3a9376c2",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "今年最火小生意两个月赚了上千万",
+        "description": "10月，义乌商人阿杰的捏捏工厂接到海外商超订单。此前，今年3月黄油条捏捏在海外走红，订单暴增致使工厂两月赚上千万。随后因价格战，阿杰于6月转型研发脆皮捏捏，通过改进包装解决运损难题，上月流水达500万元，获商超长线订单。",
+        "heat_label": "热度 771万",
+        "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%81%AB%E5%B0%8F%E7%94%9F%E6%84%8F%E4%B8%A4%E4%B8%AA%E6%9C%88%E8%B5%9A%E4%BA%86%E4%B8%8A%E5%8D%83%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 4,
+        "summary": {
+          "title_zh": "义乌捏捏工厂海外爆单两月赚千万",
+          "category": "商业财经",
+          "one_liner": "义乌小商品捏捏出海走红，工厂两月营收破千万，靠转型稳住市场。",
+          "why_hot": "“捏捏”玩具意外成为出海爆款，义乌商人阿杰工厂因订单暴增两月进账千万，引发对“小生意大机遇”的关注。随后行业陷入价格战，阿杰通过研发新品和包装升级解决痛点，展现了传统制造业快速迭代、应对内卷的生存智慧。",
+          "top_comment_zh": "",
+          "tags": [
+            "义乌制造",
+            "出海",
+            "小商品",
+            "创业故事"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:32.985044+00:00"
+        }
+      },
+      {
+        "id": "v2ex-1e111aa7a158",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "把这段提示词发给你的 AI，让他吐槽你，心脏小的勿试❌",
+        "description": "节点: 程序员｜Based on everything you know about me and our past chats, roast me and don’t hold back. Use Chinese slang and throw in way more Chinese swear words.",
+        "heat_label": "88 条回复",
+        "url": "https://www.v2ex.com/t/1267299",
+        "rank": 5,
+        "summary": {
+          "title_zh": "V2EX热议：让AI用脏话吐槽你的提示词",
+          "category": "综合热点",
+          "one_liner": "程序员分享恶搞AI提示词，要求其用中文脏话无情吐槽用户，引发趣味讨论。",
+          "why_hot": "该话题提供了一个反向使用AI的娱乐思路，通过“Roast Me”指令让AI打破礼貌边界，用激烈的中文俚语吐槽用户。这种带有黑色幽默和宣泄感的玩法，在紧张的职场和开发环境中迅速引发程序员的共鸣与玩梗。",
+          "top_comment_zh": "心脏大点的可以试试，AI骂得比老板还准，听完感觉豁然开朗，虽然有点想报警。",
+          "tags": [
+            "AI提示词",
+            "程序员玩梗",
+            "娱乐",
+            "V2EX"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:32.985044+00:00"
+        }
+      },
+      {
+        "id": "juejin-c2b1cdf3b84a",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "为什么大厂前端出来，在小公司反而干不下去？",
+        "description": "作者: ErpanOmer（1974 阅读）",
+        "heat_label": "热度值 1332",
+        "url": "https://juejin.cn/post/7722305708806176806",
+        "rank": 6,
+        "summary": {
+          "title_zh": "大厂前端降维打击小公司为何失效",
+          "category": "AI与科技",
+          "one_liner": "探讨大厂前端人才在小公司因技术栈差异及落地能力不足而难以适应的原因。",
+          "why_hot": "文章揭示了前端行业的人才流动困境，大厂强调的规范、架构在小公司往往因业务规模受限而“水土不服”。讨论聚焦于“大厂光环”背后的实际落地能力与业务理解的脱节，引发了从业者对职业发展路径的焦虑。",
+          "top_comment_zh": "",
+          "tags": [
+            "前端开发",
+            "职场生存",
+            "大厂 vs 小厂",
+            "技术落地"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-24T06:42:01.553542+00:00"
+        }
+      },
+      {
+        "id": "baidu-8aae1ea34933",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "城市更新近4.8万个项目落地",
+        "description": "这两天，全国住房城乡建设工作会议在京召开。会议预计2026年实施城市更新项目近4.8万个，涵盖改造老旧小区、加装电梯等。城市更新不只看“新”，更看重“心”，旨在让老百姓住得更舒心、生活更安心。",
+        "heat_label": "热度 761万",
+        "url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 7,
+        "summary": {
+          "title_zh": "2026年将实施近4.8万个城市更新项目",
+          "category": "社会民生",
+          "one_liner": "全国住建工作会议部署城市更新，明年将落地近4.8万个老旧小区改造项目。",
+          "why_hot": "城市更新被提升至新的战略高度，4.8万个具体项目涵盖了老旧小区改造、加装电梯等与民生直接相关的痛点。这一庞大工程不仅关乎居住体验，也是拉动经济、改善城市面貌的关键举措，成为公众热议的民生话题。",
+          "top_comment_zh": "",
+          "tags": [
+            "城市更新",
+            "老旧小区改造",
+            "民生",
+            "住建部"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:32.985044+00:00"
+        }
+      },
+      {
+        "id": "v2ex-b93bb473f09c",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "有多少兄弟已经靠独立开发或者 OPC，稳定月入 1w+ 了？",
+        "description": "节点: 程序员｜AI 这么猛，感觉被裁只是时间问题，一直靠上班也不是个办法。想提前给自己找路子。 主要想知道各位做得什么类型产品？到可以稳定收入（连续 3 个月）花了多久时间？",
+        "heat_label": "83 条回复",
+        "url": "https://www.v2ex.com/t/1267393",
+        "rank": 8,
+        "summary": {
+          "title_zh": "V2EX程序员焦虑：独立开发能稳定月入过万吗",
+          "category": "综合热点",
+          "one_liner": "受AI冲击担忧被裁，开发者热议独立开发变现路径，询问谁已稳定月入过万。",
+          "why_hot": "AI技术的迅猛发展加剧了程序员的职业不安全感，寻求副业或转型成为热门选择。帖子直面“独立开发”和“一人公司”的变现难题，询问具体的产品类型和回本周期，切中了当前技术圈对“第二曲线”的焦虑与探索。",
+          "top_comment_zh": "独立开发最难的不是写代码，而是获客和推广，稳定月入过万的兄弟基本都靠站外引流和精细化运营，光闷头做产品没用。",
+          "tags": [
+            "独立开发",
+            "程序员焦虑",
+            "副业变现",
+            "AI冲击"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:32.985044+00:00"
+        }
+      },
+      {
+        "id": "juejin-3172343cc1a5",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏",
+        "description": "作者: 柳杉（1596 阅读）",
+        "heat_label": "热度值 936",
+        "url": "https://juejin.cn/post/7722404239180300338",
+        "rank": 9,
+        "summary": {
+          "title_zh": "掘金：用GPT Astra 6.3打造3D数字校园大屏",
+          "category": "AI与科技",
+          "one_liner": "开发者分享利用最新AI模型为母校快速生成3D可视化校园大屏的案例。",
+          "why_hot": "该案例展示了AI辅助开发（尤其是3D可视化）的最新落地能力，将复杂的数据大屏制作流程大幅简化。结合“母校”这一情感切入点，引发了开发者对AI工具提效及低代码/无代码趋势的讨论。",
+          "top_comment_zh": "",
+          "tags": [
+            "AI辅助开发",
+            "3D可视化",
+            "前端技术",
+            "掘金"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:32.985044+00:00"
+        }
+      },
+      {
+        "id": "baidu-2130e0a92aff",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "马斯克：日本正在走向衰亡",
+        "description": "12月25日，马斯克在X平台发文警告日本严峻人口形势。他引用数据指出，日本每年死亡人数是出生人数两倍，正在走向衰亡。",
+        "heat_label": "热度 752万",
+        "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 10,
+        "summary": {
+          "title_zh": "马斯克警告日本人口危机",
+          "category": "国际时事",
+          "one_liner": "马斯克发文称日本死亡人数远超出生人数，国家正走向衰亡。",
+          "why_hot": "马斯克引用日本严峻的人口数据，指出每年死亡数是出生数两倍，这一尖锐言论迅速引发全球关注。结合日本少子化现状，该言论再次将老龄化社会的可持续性推上舆论风口。",
+          "top_comment_zh": "",
+          "tags": [
+            "马斯克",
+            "日本人口",
+            "老龄化"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:43.222003+00:00"
+        }
+      },
+      {
+        "id": "v2ex-27cdba8bdef3",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?",
+        "description": "节点: 🤖Vibe Coding｜先说我: 在我高中的时候, 我贼喜欢一款步步高电子词典游戏, 叫做 伏魔记, 后来上了大学, 我花了非常多的力气在研究通宵虫写的游戏引擎, 非常魔性, 但是说实话, 搞不定, 只能说当时的程序员真的是面向 bit 编程的, 实在太复杂了. 现在有了 AI 我又重启了这条路, 发现一个人可以完成. 再说我朋友: 之前一直想做一款给自己孩子用的 APP, 但是无奈他不会编程, 现在他也做到了. 你有哪些之前未实现, 但现在实现了的东西, 可以讲讲?",
+        "heat_label": "60 条回复",
+        "url": "https://www.v2ex.com/t/1267469",
+        "rank": 11,
+        "summary": {
+          "title_zh": "AI让普通人圆了编程梦",
+          "category": "AI与科技",
+          "one_liner": "开发者分享利用AI辅助，实现了过去因技术门槛放弃的个人项目。",
+          "why_hot": "社区热议“Vibe Coding”，多位用户表示借助AI突破了非技术背景的限制。这种低门槛的开发体验降低了代码壁垒，让曾经“一人难敌”的复杂项目变得触手可及。",
+          "top_comment_zh": "以前觉得面向bit编程太复杂搞不定，现在靠AI重启这条梦想之路，发现一个人也能完成复杂引擎开发。",
+          "tags": [
+            "Vibe Coding",
+            "AI编程",
+            "开发者工具"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:43.222003+00:00"
+        }
+      },
+      {
+        "id": "juejin-8574eb8393f7",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "GPT-Ada 再次论证了大睡理论的合理性",
+        "description": "作者: 陈大鱼头（1492 阅读）",
+        "heat_label": "热度值 756",
+        "url": "https://juejin.cn/post/7722023331121135656",
+        "rank": 12,
+        "summary": {
+          "title_zh": "GPT分析大睡理论合理性",
+          "category": "AI与科技",
+          "one_liner": "利用GPT-Ada模型论证“大睡理论”的可行性与科学依据。",
+          "why_hot": "作者通过调用特定模型对“大睡理论”进行逻辑论证，展示了AI在跨学科知识整合中的应用。虽然热度有限，但体现了技术爱好者探索AI推理边界的兴趣。",
+          "top_comment_zh": "",
+          "tags": [
+            "GPT-Ada",
+            "科学理论",
+            "AI应用"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:43.222003+00:00"
+        }
+      }
+    ]
+  }
+}
