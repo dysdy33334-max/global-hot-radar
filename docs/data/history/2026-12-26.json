@@ -1,0 +1,569 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:36:37.352430+08:00",
+  "site": {
+    "title": "全网热点情报雷达",
+    "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
+  },
+  "meta": {
+    "global_count": 5,
+    "cn_count": 12,
+    "global_engine": "last30days",
+    "ai_providers_used": [
+      "Agnes-AI"
+    ]
+  },
+  "sections": {
+    "global": [
+      {
+        "id": "global-c03a8d10174d",
+        "rank": 1,
+        "section": "global",
+        "topic": "Anthropic",
+        "why_spiking": "742 evidence items on hackernews and jobs generated 10,573 native interactions. Anthropic is becoming one of the greatest threats to scientific freedom See also https://twitter.com/ylecun/status/2134295429923676256",
+        "momentum": "building",
+        "velocity_score": 6804.25,
+        "sources": [
+          "hackernews",
+          "jobs"
+        ],
+        "corroboration_count": 2,
+        "engagement": {
+          "hackernews": {
+            "comments": 3034,
+            "points": 6803
+          },
+          "jobs": {
+            "open_roles": 736
+          }
+        },
+        "top_comment": "\"Okay, let me play the (extremely unpopular, I know ) devil’s advocate here for a moment. It feels to me that this article, and others of its ilk, are simply upset that this decision negatively...\" - piazz",
+        "evidence_urls": [
+          "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5415529008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5515236008"
+        ],
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Anthropic被指威胁科学自由",
+          "category": "AI与科技",
+          "one_liner": "知名学者批评Anthropic限制政策，引发关于AI开放性与科学探索的激烈辩论。",
+          "why_hot": "AI巨头Anthropic近期的某些限制措施（如阻止研究者使用其模型进行特定实验）被批评者（如Yann LeCun等）视为对科学自由的巨大威胁。尽管公司在招聘市场动作频繁，但其在科研伦理和开放度上的立场正面临来自顶级研究者社区的强烈反弹。",
+          "top_comment_zh": "我作为“魔鬼代言人”指出，该文章及类似文章仅仅因为这项决定对利益相关者不利而感到愤怒，这种批评缺乏对底层技术风险和安全性的深入考量。",
+          "tags": [
+            "Anthropic",
+            "AI伦理",
+            "科学自由",
+            "Yann LeCun"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:01.587554+00:00"
+        }
+      },
+      {
+        "id": "global-7645ff0be02f",
+        "rank": 2,
+        "section": "global",
+        "topic": "Anna Archive",
+        "why_spiking": "6 evidence items on hackernews generated 9,524 native interactions. The end of Anna's Archive",
+        "momentum": "building",
+        "velocity_score": 3116.45,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 2071,
+            "points": 7453
+          }
+        },
+        "top_comment": "\"Every shadow library that disappears is another step towards greater global inequality. I grew up in a country where all the money in the world couldn’t buy me the books I wanted to read because...\" - alefnula",
+        "evidence_urls": [
+          "https://annas-archive.gl/",
+          "https://carette.xyz/posts/money_vs_justice/",
+          "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+          "https://project-elyx.github.io/ATor/",
+          "https://murugappan.com/long-live-annas-archive/"
+        ],
+        "url": "https://annas-archive.gl/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "影子图书馆Anna Archive关闭引全球知识公平担忧",
+          "category": "综合热点",
+          "one_liner": "著名学术资源平台Anna Archive停止服务，引发对全球知识获取不平等的激烈讨论。",
+          "why_hot": "Anna Archive长期为发展中国家提供难以买到的学术书籍，其关闭被视为知识壁垒加高的标志。Hacker News用户大量互动，认为这加剧了全球教育不平等。",
+          "top_comment_zh": "每座消失的影子图书馆都让全球不平等加剧一步。我成长于连世界首富都买不到我想读的书的国家。",
+          "tags": [
+            "知识公平",
+            "Anna Archive",
+            "学术资源"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-24T06:41:53.857389+00:00"
+        }
+      },
+      {
+        "id": "global-8a7c3a5b8ff4",
+        "rank": 3,
+        "section": "global",
+        "topic": "I can't give you that tokenizer",
+        "why_spiking": "4 evidence items on hackernews generated 3,752 native interactions. “I can't give you that tokenizer”",
+        "momentum": "building",
+        "velocity_score": 2289.47,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 823,
+            "points": 2929
+          }
+        },
+        "top_comment": "\"Putting aside morals or whatever: as a software engineer I need tools that are reliable, but these stunts from Anthropic make it unreliable. For a long time, a popular complaint about LLMs was...\" - dantillberg",
+        "evidence_urls": [
+          "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "https://coderats.llc/",
+          "https://news.ycombinator.com/item?id=50713854",
+          "https://github.com/vicotrbb/cubebot"
+        ],
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "开发者痛斥Anthropic不可靠",
+          "category": "AI与科技",
+          "one_liner": "Anthropic在工具调用上的策略被指缺乏一致性，导致工程师难以构建稳定应用。",
+          "why_hot": "有开发者发帖表示无法向客户解释Anthropic为何拒绝提供特定的分词器（tokenizer）或工具接口，这被视为一种不切实际的“花招”。这种对技术透明度和工具可用性的质疑，反映了开发者社区对AI模型在实际工程落地中可靠性的担忧正在升温。",
+          "top_comment_zh": "抛开道德争议，作为软件工程师，我需要的是可靠的工具，但Anthropic的这些行为正在损害这种可靠性，使得LLM变得难以在生产环境中稳定使用。",
+          "tags": [
+            "软件工程",
+            "开发者工具",
+            "可靠性",
+            "API设计"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:01.587554+00:00"
+        }
+      },
+      {
+        "id": "global-09e7c811eefb",
+        "rank": 4,
+        "section": "global",
+        "topic": "Freenet 1.0",
+        "why_spiking": "1 evidence item on hackernews generated 1,259 native interactions. Freenet 1.0",
+        "momentum": "new-this-week",
+        "velocity_score": 1335.37,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 319,
+            "points": 940
+          }
+        },
+        "top_comment": "\"If Freenet doesn't provide strong anonymity then it has essentially no USP compared to the \"real\" internet upon which it runs. The current internet is more or less decentralized as well with some...\" - hn_submit",
+        "evidence_urls": [
+          "https://freenet.org/about/news/freenet-1-0/"
+        ],
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Freenet 1.0发布引热议",
+          "category": "AI与科技",
+          "one_liner": "去中心化网络Freenet发布1.0版本，社区讨论其匿名性与互联网本质。",
+          "why_hot": "Freenet作为一个试图构建更去中心化、更具隐私保护特性的网络项目发布了1.0版本。社区讨论集中在其是否能提供比现有互联网更强的匿名性优势，以及在实际技术架构中能否实现其所承诺的“去中心化”愿景。",
+          "top_comment_zh": "如果Freenet无法提供强大的匿名性，那么它与运行其上的现有互联网相比就没有独特的竞争优势，目前的互联网本身在某种程度上也是去中心化的。",
+          "tags": [
+            "网络隐私",
+            "去中心化",
+            "区块链",
+            "开源项目"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:01.587554+00:00"
+        }
+      },
+      {
+        "id": "global-d9505a70958e",
+        "rank": 5,
+        "section": "global",
+        "topic": "Open-source AI Washington",
+        "why_spiking": "6 evidence items on hackernews generated 2,747 native interactions. Open-source AI backers are organizing for a Washington fight",
+        "momentum": "building",
+        "velocity_score": 694.32,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 454,
+            "points": 2293
+          }
+        },
+        "top_comment": "\"Parody of: https://web.archive.org/web/20040611051253/http://www.adequa...\" - futhey",
+        "evidence_urls": [
+          "https://twitter.com/esrtweet/status/2133715280073244967",
+          "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "https://openface.co/",
+          "https://github.com/Kanai2003/shelp",
+          "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly"
+        ],
+        "url": "https://twitter.com/esrtweet/status/2133715280073244967",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "开源AI阵营进军华盛顿",
+          "category": "综合热点",
+          "one_liner": "开源AI支持者组织起来，试图在美国华盛顿游说以影响AI相关立法。",
+          "why_hot": "面对闭源AI巨头的崛起和政策监管，支持开源AI模型的各方利益相关者开始组织起来，前往华盛顿进行游说活动。这标志着AI开源社区从单纯的技术研发转向了政治和监管层面的积极干预，试图为开源生态争取更有利的政策环境。",
+          "top_comment_zh": "（此评论为一篇讽刺文章链接，未提供实质内容观点，故无法提炼）",
+          "tags": [
+            "开源AI",
+            "政策游说",
+            "美国政治",
+            "技术治理"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:01.587554+00:00"
+        }
+      }
+    ],
+    "cn": [
+      {
+        "id": "baidu-044c92eead02",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "中纪委直接指导县级打掉一批小官大贪",
+        "description": "最新一期《中国纪检监察》杂志刊文指出，中央纪委国家监委直接指导县级主战场办案，直办督办1.8万个典型案件。自2024年起开展集中整治以来，全国查处相关问题257万个、处分178.1万人、移送检察机关6.3万人，推动返还群众财物3132.1亿元。",
+        "heat_label": "热度 780万",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BA%AA%E5%A7%94%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%AF%BC%E5%8E%BF%E7%BA%A7%E6%89%93%E6%8E%89%E4%B8%80%E6%89%B9%E5%B0%8F%E5%AE%98%E5%A4%A7%E8%B4%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 1,
+        "summary": {
+          "title_zh": "中纪委直指导县级反腐",
+          "category": "社会民生",
+          "one_liner": "中纪委直接指导县级主战场办案，全国查处“蝇贪蚁腐”数百万起。",
+          "why_hot": "中央纪委国家监委通过《中国纪检监察》杂志通报，自2024年起开展集中整治以来，直接指导县级办案并直办督办大量案件，重点打击基层“小官大贪”。此举旨在解决群众身边的不正之风，推动巨额财物返还，体现了反腐向基层延伸、解决民生痛点的决心。",
+          "top_comment_zh": "",
+          "tags": [
+            "反腐败",
+            "基层减负",
+            "纪检监察",
+            "民生保障"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:01.587554+00:00"
+        }
+      },
+      {
+        "id": "v2ex-45e446c11c4e",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码",
+        "description": "节点: 分享创造｜### 前言 先祝大家圣诞节和周末快乐！ 之前重心主要是 macOS 和 Windows，后面发现还是手机端用户多，后续打算重视起来，当前安卓端应该还有一些小问题，还请见谅，后续会持续迭代优化。 下个版本新功能预告：原生 HDR、学习模式支持日语、飞牛影视、服务器线路（支持自动切换） ![](https://play-lh.googleusercontent.com/pcsb/AEecphYaJFwnc91CUEs1lrqCBxE9imU08JYLArQHftxAIxTcYZLurEV-Nx99U4E_7vQBUJeSRcMnLb4xOHV-9SLe5fCVLr_3ffo=w5120-h2880-rw) ### 送码 前 20 个评论区发送邮箱地址，我会直接发送兑换码 然后是抽 20 个码，评论区回复即可（前 20 个不再参与），抽中的 v 友需要提供下邮箱地址 如果发现功能 bug（公益",
+        "heat_label": "68 条回复",
+        "url": "https://www.v2ex.com/t/1267636",
+        "rank": 2,
+        "summary": {
+          "title_zh": "视频播放器Vidzer上架安卓端并送码",
+          "category": "产品工具",
+          "one_liner": "开发者的视频播放器Vidzer登陆Google Play，支持NAS流媒体，并发放兑换码。",
+          "why_hot": "这款工具主打支持Emby、Plex及NAS等私人影视服务器，解决了安卓用户观看本地高清影片的痛点。开发者通过“前20名送码+抽奖”的营销手段，迅速在开发者社区引发共鸣与互动。",
+          "top_comment_zh": "",
+          "tags": [
+            "Vidzer",
+            "安卓软件",
+            "NAS",
+            "流媒体"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:11.747915+00:00"
+        }
+      },
+      {
+        "id": "juejin-3172343cc1a5",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏",
+        "description": "作者: 柳杉（2826 阅读）",
+        "heat_label": "热度值 1575",
+        "url": "https://juejin.cn/post/7722404239180300338",
+        "rank": 3,
+        "summary": {
+          "title_zh": "掘金：用GPT Astra 6.3打造3D数字校园大屏",
+          "category": "AI与科技",
+          "one_liner": "开发者分享利用最新AI模型为母校快速生成3D可视化校园大屏的案例。",
+          "why_hot": "该案例展示了AI辅助开发（尤其是3D可视化）的最新落地能力，将复杂的数据大屏制作流程大幅简化。结合“母校”这一情感切入点，引发了开发者对AI工具提效及低代码/无代码趋势的讨论。",
+          "top_comment_zh": "",
+          "tags": [
+            "AI辅助开发",
+            "3D可视化",
+            "前端技术",
+            "掘金"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-25T06:56:32.985044+00:00"
+        }
+      },
+      {
+        "id": "baidu-9d755e92e516",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "金主爱从雪坡滑下 金正恩笑容灿烂",
+        "description": "朝鲜三池渊市北胞胎山地区滑雪文娱休养地竣工典礼12月24日举行，朝鲜劳动党总书记、国务委员长金正恩携家人出席。朝中社发布的照片显示，金正恩当天参观了滑雪运动。女儿金主爱身穿长款大衣，从雪坡上飒爽滑下，金正恩笑容灿烂。",
+        "heat_label": "热度 771万",
+        "url": "https://www.baidu.com/s?wd=%E9%87%91%E4%B8%BB%E7%88%B1%E4%BB%8E%E9%9B%AA%E5%9D%A1%E6%BB%91%E4%B8%8B+%E9%87%91%E6%AD%A3%E6%81%A9%E7%AC%91%E5%AE%B9%E7%81%BF%E7%83%82&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 4,
+        "summary": {
+          "title_zh": "金正恩携家人现身滑雪胜地",
+          "category": "国际时事",
+          "one_liner": "朝鲜三池渊市新滑雪地竣工，金正恩携女儿现身，画面打破刻板严肃印象。",
+          "why_hot": "官方罕见高调展示领导人家庭休闲时刻，女儿金主爱的出现本身具备极高关注度。雪道滑行场景与以往官方报道的“工作流”形成反差，让公众对朝鲜内部动态产生好奇。",
+          "top_comment_zh": "",
+          "tags": [
+            "金正恩",
+            "朝鲜",
+            "国际新闻",
+            "领导人动态"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:11.747915+00:00"
+        }
+      },
+      {
+        "id": "v2ex-f4e21ac5280f",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "关于个人的一些内容",
+        "description": "节点: 生活｜先说一下自己的情况：性别男，已经马上 30 岁了。 至今没有谈过一次恋爱，如今岁数大了，天天被催婚，但是相亲多年，相了几十个还是一个没成。也算是挺失败的，其实我也很想找一个，但是之前因为身体的原因错过了不少个。 我觉得自己性功能不行，我从小学五年级（大概十一二岁）开始就第一次手淫了，到现在也有快二十年了。 小学初中高中甚至到了大学阶段其实都不算频繁，最多一周可能两三次。但是因为一些错误的知识导致我从高中开始就感觉自己不行了，其实那时候应该是正常的，但是看多了，和自己一对比，老是感觉自己不行。那时候有一个女的还挺喜欢我，我们呢时候也在试着交往，但是后面就是因为这个原因我一直没敢跟女的确定，这个也就不了了之了。 出了大学，我在外面工作，最开始其实也还好， 但是自从自己出去住之后，频率越来越高，而且加上经常久坐熬夜，现在的确是真的不行了。 所以至今为止，我并没有发生过真正的恋爱关系，也没有过真正",
+        "heat_label": "53 条回复",
+        "url": "https://www.v2ex.com/t/1267650",
+        "rank": 5,
+        "summary": {
+          "title_zh": "30岁男子自述长期未谈恋爱的困惑",
+          "category": "社会民生",
+          "one_liner": "30岁男性因早年错误认知及生活习惯，导致长期单身并产生心理障碍。",
+          "why_hot": "帖子触及了当代年轻男性普遍存在的性焦虑、催婚压力以及“性教育缺失”导致的心理困境。楼内关于“如何走出自我怀疑”和“相亲策略”的讨论极易引发同龄人共鸣。",
+          "top_comment_zh": "",
+          "tags": [
+            "生活随想",
+            "情感咨询",
+            "单身",
+            "男性焦虑"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:11.747915+00:00"
+        }
+      },
+      {
+        "id": "juejin-037b165481fe",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "失业半月谈",
+        "description": "作者: 野生的码农（1422 阅读）",
+        "heat_label": "热度值 873",
+        "url": "https://juejin.cn/post/7722698251677925391",
+        "rank": 6,
+        "summary": {
+          "title_zh": "程序员失业半月后的职场感悟",
+          "category": "综合热点",
+          "one_liner": "知名技术博主分享失业半个月的生存现状，映射当下互联网就业寒冬。",
+          "why_hot": "标题直接点出“失业”这一技术圈敏感词。在行业裁员背景下，开发者的生存实录往往能引发职场人群的强烈共情，大家关注其后续的求职策略与心态变化。",
+          "top_comment_zh": "",
+          "tags": [
+            "互联网裁员",
+            "职场吐槽",
+            "程序员",
+            "行业现状"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:11.747915+00:00"
+        }
+      },
+      {
+        "id": "baidu-5d9328c113d4",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "2026这些突破振奋人心",
+        "description": "2026年是“十五五”开局之年，这一年“世界第一”“历史新高”频现，一桩桩突破、一份份荣光汇聚成向前生长的磅礴力量，一组海报骄傲回顾我国2026年高光时刻。2027年新的征程即将开启，让我们向着新的目标，出发！",
+        "heat_label": "热度 761万",
+        "url": "https://www.baidu.com/s?wd=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 7,
+        "summary": {
+          "title_zh": "官方总结2026年重大高光突破",
+          "category": "综合热点",
+          "one_liner": "媒体回顾2026年我国在科技、经济等领域的多项“世界第一”，提振信心。",
+          "why_hot": "作为“十五五”开局之年，该话题通过列举多项“历史新高”的成就，契合官方年度总结与展望的节奏，旨在为即将开启的2027年定下积极进取的基调。",
+          "top_comment_zh": "",
+          "tags": [
+            "年度总结",
+            "中国发展",
+            "十五五规划",
+            "时政观察"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:11.747915+00:00"
+        }
+      },
+      {
+        "id": "v2ex-41feae1170a2",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "公司 All in AI 后，一切变得光怪陆离。",
+        "description": "节点: 职场话题｜All in AI 后，常常是这样： 同事发过来的需求是 AI 的一个回答的截图/文档，或者就是直接把 AI 的回答复制发给我（又臭又长有时候我真的看都不想看），教我怎么对接； 我麻了，把需求截图/文档发给 AI 搞，AI 拉完，我也回复同事一张 AI 的截图/文档，这事就算搞完。 每次做这类事情时，跟 AI 说完需求后我都会加一句「做完后告诉我怎么回复同事，怎么让同事验证」。哎，，， 感觉现在也就靠人和人的分工撑着这些交流，每个人都有一个 AI 在做事，人成了整个系统的传话筒；也许以后会去掉人操作的这部分，整个系统让 AI 接管，AI 做需求自己对齐自己…… 突然想起以前很流行的微服务架构，为了解耦把复杂单体系统拆分，而在 AI 面前，再复杂的单体系统也只是费点 token 的事情，又从微服务整合？",
+        "heat_label": "37 条回复",
+        "url": "https://www.v2ex.com/t/1267622",
+        "rank": 8,
+        "summary": {
+          "title_zh": "AI时代职场沟通异化：人沦为传话筒",
+          "category": "AI与科技",
+          "one_liner": "同事用AI生成需求，开发者用AI应对，双方仅靠截图交换，人成了系统间的数据转发站。",
+          "why_hot": "该话题揭示了AI深入工作流后的沟通断层：需求方直接甩出AI生成的模糊指令，执行方再用AI生成回复，导致人类退化为“传话筒”。这种“AI对AI”的交互模式引发了开发者对职业价值感和未来工作流演变的焦虑。",
+          "top_comment_zh": "",
+          "tags": [
+            "职场内卷",
+            "AI工作流",
+            "开发者痛点"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:19.563537+00:00"
+        }
+      },
+      {
+        "id": "juejin-1f6d3cb61b4f",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "写给 Captain 的一封信",
+        "description": "作者: XCaptain（627 阅读）",
+        "heat_label": "热度值 522",
+        "url": "https://juejin.cn/post/7722332039302709284",
+        "rank": 9,
+        "summary": {
+          "title_zh": "致Captain信：反思前端框架演进",
+          "category": "AI与科技",
+          "one_liner": "开发者致信Captain，探讨技术选型背后的思考与前端框架的发展脉络。",
+          "why_hot": "在技术快速迭代的背景下，这篇长文通过“信件”形式回顾了Captain（可能指代特定框架或人物）的技术理念。文章引发了社区对技术信仰、框架选型原则及开发者初心的人文思考，而非单纯的技术讨论。",
+          "top_comment_zh": "",
+          "tags": [
+            "前端框架",
+            "技术思考",
+            "开发者文化"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:19.563537+00:00"
+        }
+      },
+      {
+        "id": "baidu-527ccce65190",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "演员周连生去世",
+        "description": "据中国评剧院消息，中国评剧院演员，评剧小生名家周连生同志，于2026年12月24日在京逝世，终年80岁。此前，他14岁投身评剧事业专工小生，代表作有《刘伶醉酒》等，曾多次荣获省市级汇演一等奖。退休后他仍坚守教学岗位，为评剧传承倾注心血。",
+        "heat_label": "热度 751万",
+        "url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 10,
+        "summary": {
+          "title_zh": "评剧名家周连生逝世，享年80岁",
+          "category": "社会民生",
+          "one_liner": "中国评剧院小生名家周连生在京去世，毕生致力于评剧传承与教学。",
+          "why_hot": "周连生是评剧界的重要人物，代表作《刘伶醉酒》广为流传。他的离世不仅是艺术界的损失，也引发了大众对传统戏曲文化传承现状的关注，许多网友留言悼念这位为评剧倾注心血的艺术家。",
+          "top_comment_zh": "",
+          "tags": [
+            "传统戏曲",
+            "讣告",
+            "文化传承"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:19.563537+00:00"
+        }
+      },
+      {
+        "id": "v2ex-e52b95a49727",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）",
+        "description": "节点: 分享创造｜大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原生桌面影院播放器 —— **Vision**，发来请各位 V 友体验拍砖。 --- ### 核心特性 1. **真 4K HDR 与实时画质增强** - 底层 `libmpv gpu-next` 原生硬解，支持 10-bit HDR 原色输出、暗部去色带、实时清晰度增强、功放/回音壁无损音频直通与夜间人声增强。 2. **多存储源一站聚合** - 本地硬盘、SMB、WebDAV、OpenList/AList； - **Emby 4.x / Jellyfin 10.8–12.x** - **国内主流网盘直连**：百度",
+        "heat_label": "36 条回复",
+        "url": "https://www.v2ex.com/t/1267747",
+        "rank": 11,
+        "summary": {
+          "title_zh": "Rust打造Windows原生4K播放器Vision",
+          "category": "产品工具",
+          "one_liner": "开发者用Rust替代Electron，发布支持4K HDR和网盘直连的Windows原生影院播放器。",
+          "why_hot": "针对Windows下缺乏像Apple Infuse那样优质播放器的痛点，该工具利用Rust的高性能和原生特性解决了资源占用高和体验差的问题。其支持国内网盘直连和Emby聚合功能极具吸引力，且提供终身Pro码引发大量下载试用。",
+          "top_comment_zh": "",
+          "tags": [
+            "Rust编程",
+            "视频播放",
+            "开源软件"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:19.563537+00:00"
+        }
+      },
+      {
+        "id": "juejin-c1ca9b720e47",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "国产编程语言 MoonBit 融资 7000 万，AI 时代为什么还需要新的编程语言？",
+        "description": "作者: 前端之虎陈随易（874 阅读）",
+        "heat_label": "热度值 486",
+        "url": "https://juejin.cn/post/7722423112956592137",
+        "rank": 12,
+        "summary": {
+          "title_zh": "MoonBit融资7000万：AI时代新语言逻辑",
+          "category": "AI与科技",
+          "one_liner": "国产语言MoonBit获大额融资，探讨在AI主导编程的浪潮下，创造新编程语言的必要性与挑战。",
+          "why_hot": "在AI能够生成代码的当下，底层语言仍在迭代。MoonBit的融资动作打破了“语言战争已结束”的固有认知，社区热议在AI时代，新语言如何在语法设计和AI适配上寻求差异化，以及商业化路径是否可行。",
+          "top_comment_zh": "",
+          "tags": [
+            "编程语言",
+            "科技融资",
+            "AI编程"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:19.563537+00:00"
+        }
+      }
+    ]
+  }
+}
