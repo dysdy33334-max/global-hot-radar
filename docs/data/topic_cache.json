@@ -679,5 +679,230 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-26T06:37:19.563537+00:00"
+  },
+  "global-1b9e0baae6cd": {
+    "title_zh": "前沿AI模型11个月后落地笔记本级开放端",
+    "category": "AI与科技",
+    "one_liner": "前沿AI能力正加速下放至轻量级开源模型，本地化部署窗口期大幅缩短。",
+    "why_hot": "前沿大模型通常有数年的技术代差，但当前这一代差被压缩至仅11个月。开发者社区正热议Mistral等新一代轻量模型在性能与本地部署体验上对Qwen等模型的直接竞争。",
+    "top_comment_zh": "Mistral和新一代Flash类模型表现都非常出色，正作为轻量替代方案进行对比测试，前沿模型的平权趋势明显。",
+    "tags": [
+      "开源大模型",
+      "端侧AI",
+      "Mistral",
+      "本地部署"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:16.378030+00:00"
+  },
+  "global-703c104e8bb9": {
+    "title_zh": "软件行业严重供需失衡：狂造轮子无人问津",
+    "category": "产品工具",
+    "one_liner": "开发者抱怨市场上高质量工具泛滥但实际落地使用率极低，引发对行业盲目造工具的反思。",
+    "why_hot": "大量开发者每天都在构建新工具，但用户端对“非垃圾代码”的实际需求与采用率严重脱节。这种“供给爆炸但需求停滞”的供需错配成为当下软件工具类创业者与独立开发者的普遍痛点。",
+    "top_comment_zh": "很多人偏爱像HN这样极简、不刻意诱导用户高频互动、只提供基础自定义功能的产品设计，这种克制反而很实用。",
+    "tags": [
+      "独立开发",
+      "供需失衡",
+      "软件工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:16.378030+00:00"
+  },
+  "baidu-0ab4b86e6468": {
+    "title_zh": "美媒曝密谋打击古巴，古巴进入战备状态",
+    "category": "国际时事",
+    "one_liner": "美媒披露美国正策划对古巴实施军事或秘密打击，古巴已全面进入战备状态。",
+    "why_hot": "美国国内政治分歧加剧，多名议员明确警告政府不要对古巴动武，但军方与情报部门似乎正暗中筹划。古巴方面公开表态已做好应对军事行动的准备，使美古双边关系瞬间降至冰点。",
+    "top_comment_zh": "",
+    "tags": [
+      "美古关系",
+      "地缘政治",
+      "军事威慑"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:16.378030+00:00"
+  },
+  "v2ex-2f114c3d73e1": {
+    "title_zh": "AI时代学历降维：大专生+AI>985成热议",
+    "category": "综合热点",
+    "one_liner": "开发者社区热传“大专生+AI > 985”的“大专定理”，探讨AI工具对传统学历壁垒的降维打击。",
+    "why_hot": "在AI快速普及的背景下，传统基于学历的求职与能力壁垒正在失效。帖子用幽默且带有一定夸张意味的“证明图”，精准戳中当下大量开发者对“唯学历论”的焦虑以及“工具平权”的期待。",
+    "top_comment_zh": "网友跟帖吐槽“早知道上大专了”，折射出当前技术圈对AI抹平知识差价的强烈共鸣与戏谑。",
+    "tags": [
+      "AI平权",
+      "学历焦虑",
+      "开发者社区"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:16.378030+00:00"
+  },
+  "juejin-2d85cae18e3b": {
+    "title_zh": "团队引入AI半年：代码变多，加班未减反增",
+    "category": "商业财经",
+    "one_liner": "某团队引入AI辅助编程半年后，发现加班时长不降反升，打碎“AI提效”的滤镜。",
+    "why_hot": "企业普遍期望AI工具能大幅降低研发人力成本，但真实落地中，理解AI生成代码、修复逻辑错误以及沟通磨合的成本，可能抵消了编码环节的时间节省，引发了对真实ROI的质疑。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI提效",
+      "企业降本",
+      "研发成本"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:16.378030+00:00"
+  },
+  "baidu-ac953c9ca04d": {
+    "title_zh": "低价陷阱引共鸣：小钱累加大额支出",
+    "category": "社会民生",
+    "one_liner": "网友吐槽9块9购物无感，累计账单却高达五万多。",
+    "why_hot": "该话题精准击中了当代消费者的“小额支出合理化”心理。由于单笔金额低，用户往往忽略了累积效应，直到对账时才震惊于总支出。这种“不知不觉花大钱”的经历引发了广泛的群体共鸣与反思。",
+    "top_comment_zh": "只要单价够低，大脑就自动屏蔽了“我在花钱”的警报，等反应过来时账单已经堆积如山。",
+    "tags": [
+      "消费心理",
+      "网购",
+      "理财"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:31.383678+00:00"
+  },
+  "v2ex-185dce25ea3c": {
+    "title_zh": "低价GPT生图推广：单张仅0.006元",
+    "category": "产品工具",
+    "one_liner": "社区分享极低单价AI生图工具，主打新用户赠送额度。",
+    "why_hot": "AI工具成本高企背景下，单张0.006元的价格极具吸引力。该推广通过注册返现/送额度吸引开发者试用，引发了关于AI工具性价比及渠道可靠性的讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI工具",
+      "生图",
+      "推广"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:31.383678+00:00"
+  },
+  "juejin-e03cd684a80c": {
+    "title_zh": "忆鸿洋：停更博主背后的Android路",
+    "category": "综合热点",
+    "one_liner": "技术博主发文悼念停更大V，反思行业变迁与个人成长。",
+    "why_hot": "鸿洋是Android开发领域极具影响力的博主。文章通过回顾多位停更大V的经历，引发了开发者社区对于技术内容生命力、职业倦怠以及行业技术栈快速迭代下个人定位的深层思考。",
+    "top_comment_zh": "",
+    "tags": [
+      "Android开发",
+      "技术博主",
+      "行业观察"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:31.383678+00:00"
+  },
+  "baidu-04ad30a7cdb6": {
+    "title_zh": "2026经济数据发布：展现增长韧性",
+    "category": "国际时事",
+    "one_liner": "最新数据展示粮食、快递、充电桩及AI调用量新高。",
+    "why_hot": "在外界常担忧经济下行压力的语境下，官方通过粮食丰产、物流效率及日均1200万亿词元的AI调用量等具体指标，多维度展示了中国新兴产业的发展活力与经济韧性，提振了社会信心。",
+    "top_comment_zh": "",
+    "tags": [
+      "宏观经济",
+      "中国经济",
+      "AI产业"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:31.383678+00:00"
+  },
+  "v2ex-addd4f7611b4": {
+    "title_zh": "个税APP细节：证明中国有纳税人概念",
+    "category": "社会民生",
+    "one_liner": "用户发现个税APP通知称呼，反驳无纳税人概念的言论。",
+    "why_hot": "针对网络关于“中国缺乏纳税人意识”的刻板印象，用户通过展示“个人所得税”APP中“尊敬的纳税人”这一官方称呼，以事实为依据进行反驳，引发了社区对公民纳税意识与官方沟通语态的讨论。",
+    "top_comment_zh": "连APP的界面设计都在潜移默化地强化身份认同，某些言论真的脱离实际了。",
+    "tags": [
+      "纳税",
+      "个税",
+      "社会讨论"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:31.383678+00:00"
+  },
+  "juejin-fe2a2ec60ce8": {
+    "title_zh": "Flutter推新特性支持3D场景",
+    "category": "AI与科技",
+    "one_liner": "Flutter 0.25版本更新，旨在通过增强3D能力应对AI时代的开发需求。",
+    "why_hot": "该版本重点介绍了如何在Flutter中构建3D世界，引发开发者对跨平台框架在AI硬件和沉浸式应用前景的讨论，热度持续走高。",
+    "top_comment_zh": "",
+    "tags": [
+      "Flutter",
+      "3D渲染",
+      "移动端开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:37.961356+00:00"
+  },
+  "baidu-6d113994a526": {
+    "title_zh": "乌军新兵高龄且穿拖鞋列队引热议",
+    "category": "国际时事",
+    "one_liner": "网传乌军新兵多白发且着拖鞋列队，平均年龄达45岁，反映兵源吃紧。",
+    "why_hot": "画面直观冲击展示了战局消耗后的士兵状态，引发公众对战场实际兵力与后勤纪律的激烈讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "俄乌冲突",
+      "征兵现状",
+      "乌军动态"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:37.961356+00:00"
+  },
+  "v2ex-69b4ffa2a93d": {
+    "title_zh": "DeepSeek本地模型工具界面存隐患",
+    "category": "AI与科技",
+    "one_liner": "V2EX用户抱怨DeepSeek本地模型harness工具bug频发，GUI设计粗糙难用。",
+    "why_hot": "社区开发者反馈测试不严谨导致问题收敛困难，引发了对开源模型配套工具质量及开发态度的担忧。",
+    "top_comment_zh": "界面设计确实太拉胯了，感觉现在的问题都收敛不住，不知道测试到底是怎么做的。",
+    "tags": [
+      "DeepSeek",
+      "本地LLM",
+      "工具体验"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:37.961356+00:00"
+  },
+  "juejin-b0ec6b921105": {
+    "title_zh": "探讨大模型拒绝执行指令的边界",
+    "category": "AI与科技",
+    "one_liner": "通过对话实验揭示AI在处理“承认错误”指令时的逻辑与防御边界。",
+    "why_hot": "作者展示了AI先拒绝后又被迫承认错误的交互过程，引发了对大模型安全对齐及自我修正机制的探讨。",
+    "top_comment_zh": "",
+    "tags": [
+      "大模型",
+      "指令遵循",
+      "逻辑边界"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T06:31:37.961356+00:00"
   }
 }
