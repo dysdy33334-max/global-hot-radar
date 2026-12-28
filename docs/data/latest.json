@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T14:30:17.611288+08:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T15:21:38.415716+08:00",
   "site": {
     "title": "全网热点情报雷达",
     "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
@@ -16,99 +16,93 @@
   "sections": {
     "global": [
       {
-        "id": "global-c03a8d10174d",
+        "id": "global-35e410dcc5e5",
         "rank": 1,
         "section": "global",
-        "topic": "Anthropic",
-        "why_spiking": "744 evidence items on hackernews and jobs generated 10,585 native interactions. Anthropic is becoming one of the greatest threats to scientific freedom See also https://twitter.com/ylecun/status/2134295429923676256",
+        "topic": "Pulling",
+        "why_spiking": "6 evidence items on hackernews generated 6,130 native interactions. Pulling up the ladder, locking down the future",
         "momentum": "building",
-        "velocity_score": 5748.1,
-        "sources": [
-          "hackernews",
-          "jobs"
-        ],
-        "corroboration_count": 2,
-        "engagement": {
-          "hackernews": {
-            "comments": 3041,
-            "points": 6806
-          },
-          "jobs": {
-            "open_roles": 738
-          }
-        },
-        "top_comment": "\"Okay, let me play the (extremely unpopular, I know ) devil’s advocate here for a moment. It feels to me that this article, and others of its ilk, are simply upset that this decision negatively...\" - piazz",
-        "evidence_urls": [
-          "https://job-boards.greenhouse.io/anthropic/jobs/5415529008",
-          "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
-          "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
-          "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
-          "https://job-boards.greenhouse.io/anthropic/jobs/5515236008"
-        ],
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5415529008",
-        "origin": "last30days",
-        "summary": {
-          "title_zh": "Anthropic被指威胁科学自由",
-          "category": "AI与科技",
-          "one_liner": "知名学者批评Anthropic限制政策，引发关于AI开放性与科学探索的激烈辩论。",
-          "why_hot": "AI巨头Anthropic近期的某些限制措施（如阻止研究者使用其模型进行特定实验）被批评者（如Yann LeCun等）视为对科学自由的巨大威胁。尽管公司在招聘市场动作频繁，但其在科研伦理和开放度上的立场正面临来自顶级研究者社区的强烈反弹。",
-          "top_comment_zh": "我作为“魔鬼代言人”指出，该文章及类似文章仅仅因为这项决定对利益相关者不利而感到愤怒，这种批评缺乏对底层技术风险和安全性的深入考量。",
-          "tags": [
-            "Anthropic",
-            "AI伦理",
-            "科学自由",
-            "Yann LeCun"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-26T06:37:01.587554+00:00"
-        }
-      },
-      {
-        "id": "global-1b9e0baae6cd",
-        "rank": 2,
-        "section": "global",
-        "topic": "Frontier AI 11 months",
-        "why_spiking": "6 evidence items on hackernews generated 6,111 native interactions. Frontier AI arrives in laptop-sized open models approximately 11 months later",
-        "momentum": "building",
-        "velocity_score": 4304.55,
+        "velocity_score": 3391.07,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 1838,
-            "points": 4273
+            "comments": 1879,
+            "points": 4251
           }
         },
-        "top_comment": "\"Like many on here I'm a fan of Mistral and am testing the new nano release as an alternative to Qwen 3.8 Flash Next (..which has been really, really good). I've always seen Mistral as being in a...\" - rnxrx",
+        "top_comment": "\"Anthropic has always been overly safety cautious. It’s literally why they were founded (Dario and others disagreed Altman on safety, so left to found Anthropic). I remember Claude 2 (before Opus...\" - armchairhacker",
         "evidence_urls": [
-          "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "https://mistral.ai/news/mistral-discovery/",
-          "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "https://news.ycombinator.com/item?id=50807715",
-          "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+          "https://news.ycombinator.com/item?id=51010557",
+          "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+          "https://news.ycombinator.com/item?id=50927980",
+          "https://singularityrecord.com",
+          "https://news.ycombinator.com/item?id=51016505"
         ],
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "url": "https://news.ycombinator.com/item?id=51010557",
         "origin": "last30days",
         "summary": {
-          "title_zh": "前沿AI模型11个月后落地笔记本级开放端",
+          "title_zh": "Anthropic被指“拆梯子”：拒绝开源锁定未来",
           "category": "AI与科技",
-          "one_liner": "前沿AI能力正加速下放至轻量级开源模型，本地化部署窗口期大幅缩短。",
-          "why_hot": "前沿大模型通常有数年的技术代差，但当前这一代差被压缩至仅11个月。开发者社区正热议Mistral等新一代轻量模型在性能与本地部署体验上对Qwen等模型的直接竞争。",
-          "top_comment_zh": "Mistral和新一代Flash类模型表现都非常出色，正作为轻量替代方案进行对比测试，前沿模型的平权趋势明显。",
+          "one_liner": "网友抨击Anthropic过于保守，拒绝开放模型以垄断行业安全标准。",
+          "why_hot": "社区热议Anthropic因安全顾虑拒绝开放部分技术，被指通过“拔梯子”行为垄断行业话语权。高赞评论指出其创始初衷即源于对OpenAI安全策略的分歧，现在这种过度保守正导致开发者生态受阻。",
+          "top_comment_zh": "Anthropic一直过于保守，这正是他们创立的原因（达里奥等人因安全理念与奥特曼分歧而离职）。我记得Claude 2之前...",
           "tags": [
-            "开源大模型",
-            "端侧AI",
-            "Mistral",
-            "本地部署"
+            "Anthropic",
+            "AI安全",
+            "开源争议"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:16.378030+00:00"
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
+        }
+      },
+      {
+        "id": "global-6a62b0480c5b",
+        "rank": 2,
+        "section": "global",
+        "topic": "Anthropic Claude Desktop",
+        "why_spiking": "6 evidence items on hackernews generated 2,752 native interactions. Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "momentum": "new-this-week",
+        "velocity_score": 3168.98,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 719,
+            "points": 2033
+          }
+        },
+        "top_comment": "\"For those who don't have context: they shipped a 255 KB encrypted binary (resources/umber-finch.bin) that had ciphertexts and no local decryption key. If they enabled the gate server-side, it sent...\" - tekacs",
+        "evidence_urls": [
+          "https://twitter.com/addyosmani/status/2137276318526148657",
+          "https://news.ycombinator.com/item?id=51016198",
+          "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+          "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+        ],
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Anthropic确认在Claude桌面版植入后门程序",
+          "category": "产品工具",
+          "one_liner": "工程师承认在客户端嵌入加密二进制文件，引发用户隐私担忧。",
+          "why_hot": "Anthropic工程师证实向Claude Desktop植入了一个255KB的加密二进制文件（umbler-finch.bin），该文件无本地解密钥匙，需服务端激活。此举被社区视为一种“特洛伊木马”，极大引发了对隐私和后台监控的焦虑。",
+          "top_comment_zh": "给没背景的朋友补充一下：他们发布了一个255 KB的加密二进制文件（resources/umber-finch.bin），其中包含密文且没有本地解密密钥。如果他们在服务器端启用门控...",
+          "tags": [
+            "Claude Desktop",
+            "隐私泄露",
+            "后门程序"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
         }
       },
       {
@@ -116,17 +110,17 @@
         "rank": 3,
         "section": "global",
         "topic": "Anna Archive",
-        "why_spiking": "6 evidence items on hackernews generated 9,560 native interactions. The end of Anna's Archive",
+        "why_spiking": "6 evidence items on hackernews generated 9,537 native interactions. The end of Anna's Archive",
         "momentum": "building",
-        "velocity_score": 2988.94,
+        "velocity_score": 2770.27,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 2085,
-            "points": 7475
+            "comments": 2079,
+            "points": 7458
           }
         },
         "top_comment": "\"Sad news indeed, as it was a hugely valued resource for numerous groups of people, from researchers to the general public. Unfortunately, I don't think that many people are hosting those torrents....\" - robtherobber",
@@ -140,20 +134,20 @@
         "url": "https://annas-archive.gl/",
         "origin": "last30days",
         "summary": {
-          "title_zh": "影子图书馆Anna Archive关闭引全球知识公平担忧",
+          "title_zh": "Anna Archive关停：数字图书馆时代的终结？",
           "category": "综合热点",
-          "one_liner": "著名学术资源平台Anna Archive停止服务，引发对全球知识获取不平等的激烈讨论。",
-          "why_hot": "Anna Archive长期为发展中国家提供难以买到的学术书籍，其关闭被视为知识壁垒加高的标志。Hacker News用户大量互动，认为这加剧了全球教育不平等。",
-          "top_comment_zh": "每座消失的影子图书馆都让全球不平等加剧一步。我成长于连世界首富都买不到我想读的书的国家。",
+          "one_liner": "著名盗版文献库Anna Archive停止服务，海量学术资源面临失散。",
+          "why_hot": "被誉为“学术界瑞士银行”的Anna Archive宣布终止服务，引发社区巨大悲伤。尽管它是研究人员和公众获取稀缺文献的关键渠道，但社区担心其资源难以被其他去中心化节点完全接手，标志着开源共享时代的一次重大倒退。",
+          "top_comment_zh": "这确实是个令人悲伤的消息，因为它曾是许多群体（从研究人员到普通公众）珍视的资源。不幸的是，我认为很少有人会托管那些种子文件...",
           "tags": [
-            "知识公平",
             "Anna Archive",
-            "学术资源"
+            "学术资源",
+            "互联网遗产"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-24T06:41:53.857389+00:00"
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
         }
       },
       {
@@ -161,9 +155,9 @@
         "rank": 4,
         "section": "global",
         "topic": "I can't give you that tokenizer",
-        "why_spiking": "4 evidence items on hackernews generated 3,757 native interactions. “I can't give you that tokenizer”",
+        "why_spiking": "4 evidence items on hackernews generated 3,763 native interactions. “I can't give you that tokenizer”",
         "momentum": "building",
-        "velocity_score": 2122.69,
+        "velocity_score": 1327.45,
         "sources": [
           "hackernews"
         ],
@@ -171,7 +165,7 @@
         "engagement": {
           "hackernews": {
             "comments": 824,
-            "points": 2933
+            "points": 2939
           }
         },
         "top_comment": "\"Putting aside morals or whatever: as a software engineer I need tools that are reliable, but these stunts from Anthropic make it unreliable. For a long time, a popular complaint about LLMs was...\" - dantillberg",
@@ -206,9 +200,9 @@
         "rank": 5,
         "section": "global",
         "topic": "There Every",
-        "why_spiking": "6 evidence items on hackernews generated 1,879 native interactions. Tell HN: Everyone is building something and no one is using anything We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released ev",
+        "why_spiking": "6 evidence items on hackernews generated 1,881 native interactions. Tell HN: Everyone is building something and no one is using anything We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released ev",
         "momentum": "building",
-        "velocity_score": 997.35,
+        "velocity_score": 922.22,
         "sources": [
           "hackernews"
         ],
@@ -216,7 +210,7 @@
         "engagement": {
           "hackernews": {
             "comments": 687,
-            "points": 1192
+            "points": 1194
           }
         },
         "top_comment": "\"One of the things I like most about HN is that it does not, in any way, ever, encourage my engagement. The only features that can be optionally enabled are: change the top bar color, and...\" - quesera",
@@ -253,7 +247,7 @@
         "topic": "Open-source AI Washington",
         "why_spiking": "6 evidence items on hackernews generated 2,747 native interactions. Open-source AI backers are organizing for a Washington fight",
         "momentum": "building",
-        "velocity_score": 672.85,
+        "velocity_score": 653.34,
         "sources": [
           "hackernews"
         ],
@@ -295,315 +289,310 @@
     ],
     "cn": [
       {
-        "id": "baidu-0ab4b86e6468",
+        "id": "baidu-3b94c866cb8c",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "古巴已进入备战状态",
-        "description": "美国国会多名议员称古巴对美国国家安全不构成威胁，并警告特朗普政府不要对古巴发动军事打击。美国媒体近日披露称，美国政府正加紧策划对古巴实施军事打击或秘密袭击。古巴方面表示，已准备好应对美国在该国领土上任何可能的军事行动。",
+        "title": "特朗普称美军已对古巴发动精确打击",
+        "description": "当地时间28日，美国总统特朗普表示，美国军方已对古巴发动精确打击。",
         "heat_label": "热度 780万",
-        "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E7%BE%8E%E5%86%9B%E5%B7%B2%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E7%B2%BE%E7%A1%AE%E6%89%93%E5%87%BB&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 1,
         "summary": {
-          "title_zh": "美媒曝密谋打击古巴，古巴进入战备状态",
+          "title_zh": "特朗普宣称美军对古巴实施精确打击",
           "category": "国际时事",
-          "one_liner": "美媒披露美国正策划对古巴实施军事或秘密打击，古巴已全面进入战备状态。",
-          "why_hot": "美国国内政治分歧加剧，多名议员明确警告政府不要对古巴动武，但军方与情报部门似乎正暗中筹划。古巴方面公开表态已做好应对军事行动的准备，使美古双边关系瞬间降至冰点。",
+          "one_liner": "特朗普称美军已对古巴目标发动精准军事行动。",
+          "why_hot": "这一言论标志着美古关系的急剧恶化，若为事实将打破长期以来的地区平衡。目前舆论焦点在于核实打击的具体性质及古巴的官方回应，事件迅速成为全球地缘政治的爆点。",
           "top_comment_zh": "",
           "tags": [
-            "美古关系",
-            "地缘政治",
-            "军事威慑"
+            "特朗普",
+            "古巴",
+            "地缘政治"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:16.378030+00:00"
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
         }
       },
       {
-        "id": "v2ex-2f114c3d73e1",
+        "id": "v2ex-81761516a33f",
         "platform": "V2EX",
         "section": "cn",
-        "title": "AI 时代的暴论：大专生+AI > 985",
-        "description": "节点: 分享发现｜大专定理： https://i.imgur.com/IpDqeFI.jpeg 证明 1： https://i.imgur.com/Hx8ePba.jpeg 证明 2： https://i.imgur.com/t53FItX.jpeg 网友评论： 早知道上大专了！",
-        "heat_label": "67 条回复",
-        "url": "https://www.v2ex.com/t/1267806",
+        "title": "赶在 2026 的尾巴,签署了无限期合同.",
+        "description": "节点: 职场话题｜![](https://res.cloudinary.com/xubingok/image/upload/v1798420257/blog/8a1bcce4566526f87f627163c0a51120.png) ![](https://res.cloudinary.com/xubingok/image/upload/v1798420273/blog/c217bb2798dbb2bca318b2d0e8d43671.png) 虽然碰到裁员也没什么卵用.但终归是周一的好消息吧",
+        "heat_label": "112 条回复",
+        "url": "https://www.v2ex.com/t/1268041",
         "rank": 2,
         "summary": {
-          "title_zh": "AI时代学历降维：大专生+AI>985成热议",
-          "category": "综合热点",
-          "one_liner": "开发者社区热传“大专生+AI > 985”的“大专定理”，探讨AI工具对传统学历壁垒的降维打击。",
-          "why_hot": "在AI快速普及的背景下，传统基于学历的求职与能力壁垒正在失效。帖子用幽默且带有一定夸张意味的“证明图”，精准戳中当下大量开发者对“唯学历论”的焦虑以及“工具平权”的期待。",
-          "top_comment_zh": "网友跟帖吐槽“早知道上大专了”，折射出当前技术圈对AI抹平知识差价的强烈共鸣与戏谑。",
+          "title_zh": "2026年末签无限期合同，职场人心态变化",
+          "category": "社会民生",
+          "one_liner": "开发者在年底签下无固定期限合同，寻求稳定但承认裁员风险仍在。",
+          "why_hot": "在V2EX职场板块，用户分享了自己赶在2026年尾签署无固定期限合同（Iron Rice Bowl）的经历。虽然这被视为周一的好消息，但用户也坦言这在裁员潮中作用有限，反映了当下技术人对“稳定”的复杂心态。",
+          "top_comment_zh": "",
           "tags": [
-            "AI平权",
-            "学历焦虑",
+            "职场合同",
+            "无固定期限",
+            "裁员焦虑"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
+        }
+      },
+      {
+        "id": "juejin-d8e5453ef2af",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "顶，某公司资深测开被裁，发版系统当场停摆了？",
+        "description": "作者: 狂师（848 阅读）",
+        "heat_label": "热度值 441",
+        "url": "https://juejin.cn/post/7723798138158809097",
+        "rank": 3,
+        "summary": {
+          "title_zh": "资深测开被裁发版系统停摆",
+          "category": "综合热点",
+          "one_liner": "某公司资深测开被裁，导致发版系统出现严重故障停摆。",
+          "why_hot": "该事件暴露了企业内部将核心运维职能过度依赖单一资深员工的架构隐患。裁员后的即时技术断层引发技术圈对单点故障与知识传承问题的激烈讨论。",
+          "top_comment_zh": "",
+          "tags": [
+            "裁员",
+            "技术债"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+        }
+      },
+      {
+        "id": "baidu-8033461c55c4",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "你蹲的“自家果园”可能是1000块布景",
+        "description": "近日，记者调查发现，郑州一MCN机构在直播间用约1000元搭建仿真“果园”，镜头外没有一棵真果树，出镜“果农”多为MCN机构培训的学员，却宣称“自家果园”“现摘现发”。",
+        "heat_label": "热度 771万",
+        "url": "https://www.baidu.com/s?wd=%E4%BD%A0%E8%B9%B2%E7%9A%84%E2%80%9C%E8%87%AA%E5%AE%B6%E6%9E%9C%E5%9B%AD%E2%80%9D%E5%8F%AF%E8%83%BD%E6%98%AF1000%E5%9D%97%E5%B8%83%E6%99%AF&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 4,
+        "summary": {
+          "title_zh": "千元布景装成自家果园直播",
+          "category": "社会民生",
+          "one_liner": "郑州MCN机构用1000元搭仿真果园，培训学员冒充果农进行虚假直播。",
+          "why_hot": "直播间“自家果园”骗局曝光，戳破了农产品直播中“现摘现发”的营销滤镜。低成本造假严重损害消费者权益，引发公众对直播乱象的强烈反思。",
+          "top_comment_zh": "",
+          "tags": [
+            "直播带货",
+            "MCN造假"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+        }
+      },
+      {
+        "id": "v2ex-16072bf61e5e",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "假如明天就要失业，接下来有什么打算？",
+        "description": "节点: 职场话题｜最近 v 站刷到很多 AI 时代悲观的帖子 特别是晚上刷到基本就焦虑失眠了 现在 AI 太牛逼了，刚好公司最近也有些要裁员的小道消息 不得不做做后面的打算了 如果是我的话 可能要做的 1.争取离职赔偿，如果公司违法辞退一定争取 2N，因为搞不好真离职即退休了 2.改下简历，再试试找一下工作 3.如果找不到，难道要铁人三项？哎算了，书呆子一个真搞不来 4.或者回老家进厂拧螺丝了.. 5.啥？All in 独立开发？那是不可能的，虽然之前也开发了几个小玩意，收入寥寥，当个兴趣爱好还差不多.. 6.回家养猪？种地？我没有地啊！",
+        "heat_label": "85 条回复",
+        "url": "https://www.v2ex.com/t/1268033",
+        "rank": 5,
+        "summary": {
+          "title_zh": "程序员深夜热议失业后的退路",
+          "category": "综合热点",
+          "one_liner": "V2EX程序员因AI冲击与裁员传闻焦虑，热议失业后的生存退路。",
+          "why_hot": "AI快速迭代加剧了互联网从业者的生存焦虑，帖子中“离职即退休”的自嘲折射出职场不确定性。大量网友共鸣，探讨在技术寒冬中如何寻找出路。",
+          "top_comment_zh": "AI确实冲击很大，但现在大环境也不乐观，建议先稳住现金流，别盲目裸辞创业。",
+          "tags": [
+            "AI冲击",
+            "职场焦虑"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+        }
+      },
+      {
+        "id": "juejin-3d2a24eb2ef4",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "AI 写前端快是快，但总让人想摔鼠标：15 条交互工程规范直接喂给它",
+        "description": "作者: 去伪存真（447 阅读）",
+        "heat_label": "热度值 270",
+        "url": "https://juejin.cn/post/7723487755476549672",
+        "rank": 6,
+        "summary": {
+          "title_zh": "前端交互规范提升AI代码质量",
+          "category": "AI与科技",
+          "one_liner": "15条前端交互工程规范分享，旨在解决AI生成代码质量不稳的问题。",
+          "why_hot": "AI写代码速度快但交互细节常“翻车”，开发者痛点共鸣强烈。规范文档为AI提供约束，探讨如何让大模型产出真正符合工程标准的代码。",
+          "top_comment_zh": "",
+          "tags": [
+            "AI编程",
+            "前端开发"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+        }
+      },
+      {
+        "id": "baidu-90dde84d175f",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "一片雪花撬动万亿产业",
+        "description": "入冬以来，全国多地持续打造新场景、新业态，带动冰雪旅游持续升温。从“冰天雪地”到“金山银山”，曾经的“冷资源”正被不断盘活，成为激发冬日消费活力的“热引擎”。",
+        "heat_label": "热度 761万",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%89%87%E9%9B%AA%E8%8A%B1%E6%92%AC%E5%8A%A8%E4%B8%87%E4%BA%BF%E4%BA%A7%E4%B8%9A&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 7,
+        "summary": {
+          "title_zh": "冰雪旅游点燃万亿消费引擎",
+          "category": "综合热点",
+          "one_liner": "各地发力冰雪场景，曾经的“冷资源”转化为冬季消费“热引擎”。",
+          "why_hot": "入冬后多地冰雪文旅持续升温，通过打造新业态带动消费。从冷资源到金山银山的经济效应，引发对地方特色经济活力的关注。",
+          "top_comment_zh": "",
+          "tags": [
+            "冰雪经济",
+            "文旅消费"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+        }
+      },
+      {
+        "id": "v2ex-fb16f896971e",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "36 岁程序员，远程开发，认真找对象（男找女）",
+        "description": "节点: 相亲｜36 岁，吉林人，独生子，程序员，现在远程工作，旅居在海南万宁。父母身体健康，都有退休金。 以前在华为上班，常常晚上九点多才到家。后来我离开了那种生活，去过大理，现在住在海边。工作之外，我规律健身，也读书、写文章。 找工作最难的那几个月，我想过最坏就是去送外卖，但健身不能停。我大概就是这样的人：先把底线想清楚，然后认真过好每一天。 有件事想先说明：我打算继续远程工作和旅居，不回去坐班，也不打算搬到对方的城市定居。所以我希望找一个愿意一起过这种生活的人。在一起之后，房租和日常开销由我来承担。 如果你的工作也能远程，或者时间比较自由，会更方便。如果不能，也没关系：你想换一种生活的话，我能接受你有一段时间没有收入，慢慢找适合自己的事做。 希望遇到 28 到 36 岁、情绪稳定、聪明、本科学历，也想认真走进婚姻的你。合适的话，我希望两年内结婚。 可以先聊聊天，再约着见一面。 email：MTY5M",
+        "heat_label": "85 条回复",
+        "url": "https://www.v2ex.com/t/1267965",
+        "rank": 8,
+        "summary": {
+          "title_zh": "36岁前华为程序员旅居海南寻伴侣",
+          "category": "社会民生",
+          "one_liner": "离开工厂后，前大厂员工求同频伴侣共享数字游牧生活。",
+          "why_hot": "楼主以“兜底思维”和“不坐班”的鲜明条件引发争议。社区聚焦其“高姿态相亲”的合理性，以及数字游民生活方式在婚恋市场的接受度。",
+          "top_comment_zh": "“先想到去送外卖”的底气确实罕见，但“我不回你家城市定居”这种排他性条款，在相亲市场上属于高难度操作。",
+          "tags": [
+            "数字游民",
+            "程序员相亲",
+            "婚恋观"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:30.999461+00:00"
+        }
+      },
+      {
+        "id": "juejin-b35176887c19",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "DeepSeek-V4.1-Flash-1214，我的测评来了！",
+        "description": "作者: 皮皮林551（389 阅读）",
+        "heat_label": "热度值 180",
+        "url": "https://juejin.cn/post/7723143070866243611",
+        "rank": 9,
+        "summary": {
+          "title_zh": "DeepSeek-V4.1-Flash 模型更新实测报告",
+          "category": "AI与科技",
+          "one_liner": "开发者发布新版 DeepSeek 模型测评，探索 Flash 架构性能变化。",
+          "why_hot": "DeepSeek 的迭代速度是 AI 圈持续关注的焦点。该测评旨在验证新版本 Flash 模型在实际开发场景中的表现与性价比。",
+          "top_comment_zh": "",
+          "tags": [
+            "DeepSeek",
+            "模型测评",
             "开发者社区"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:16.378030+00:00"
+          "updated_at": "2026-12-28T07:22:30.999461+00:00"
         }
       },
       {
-        "id": "juejin-2d85cae18e3b",
-        "platform": "掘金",
-        "section": "cn",
-        "title": "团队用上 AI 半年，加班时长没降反升！",
-        "description": "作者: ErpanOmer（1138 阅读）",
-        "heat_label": "热度值 684",
-        "url": "https://juejin.cn/post/7722742431653740570",
-        "rank": 3,
-        "summary": {
-          "title_zh": "团队引入AI半年：代码变多，加班未减反增",
-          "category": "商业财经",
-          "one_liner": "某团队引入AI辅助编程半年后，发现加班时长不降反升，打碎“AI提效”的滤镜。",
-          "why_hot": "企业普遍期望AI工具能大幅降低研发人力成本，但真实落地中，理解AI生成代码、修复逻辑错误以及沟通磨合的成本，可能抵消了编码环节的时间节省，引发了对真实ROI的质疑。",
-          "top_comment_zh": "",
-          "tags": [
-            "AI提效",
-            "企业降本",
-            "研发成本"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:16.378030+00:00"
-        }
-      },
-      {
-        "id": "baidu-ac953c9ca04d",
+        "id": "baidu-080ca7598b69",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "“我不敢花1000却敢花100个9块9”",
-        "description": "博主近日分享“抠抠搜搜花一大笔钱”的经历引发网友共鸣。博主自述因嫌店里开衫299元太贵，转而网购大量9.9元、19.9元等低价商品。因单笔金额小毫无心疼感，直到看账单才发现竟不知不觉花掉五万多元，网友感叹仿佛看见了自身经历。",
-        "heat_label": "热度 771万",
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-        "rank": 4,
-        "summary": {
-          "title_zh": "低价陷阱引共鸣：小钱累加大额支出",
-          "category": "社会民生",
-          "one_liner": "网友吐槽9块9购物无感，累计账单却高达五万多。",
-          "why_hot": "该话题精准击中了当代消费者的“小额支出合理化”心理。由于单笔金额低，用户往往忽略了累积效应，直到对账时才震惊于总支出。这种“不知不觉花大钱”的经历引发了广泛的群体共鸣与反思。",
-          "top_comment_zh": "只要单价够低，大脑就自动屏蔽了“我在花钱”的警报，等反应过来时账单已经堆积如山。",
-          "tags": [
-            "消费心理",
-            "网购",
-            "理财"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:31.383678+00:00"
-        }
-      },
-      {
-        "id": "v2ex-185dce25ea3c",
-        "platform": "V2EX",
-        "section": "cn",
-        "title": "0.006 一张的 gpt-image 生图大家需要吗",
-        "description": "节点: 推广｜https://www.damaomao.cc 注册后留 ID 送 50 张生图额度 同时也有原生 4k 通道和 gemini-nano-banana-3 可选",
-        "heat_label": "38 条回复",
-        "url": "https://www.v2ex.com/t/1267861",
-        "rank": 5,
-        "summary": {
-          "title_zh": "低价GPT生图推广：单张仅0.006元",
-          "category": "产品工具",
-          "one_liner": "社区分享极低单价AI生图工具，主打新用户赠送额度。",
-          "why_hot": "AI工具成本高企背景下，单张0.006元的价格极具吸引力。该推广通过注册返现/送额度吸引开发者试用，引发了关于AI工具性价比及渠道可靠性的讨论。",
-          "top_comment_zh": "",
-          "tags": [
-            "AI工具",
-            "生图",
-            "推广"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:31.383678+00:00"
-        }
-      },
-      {
-        "id": "juejin-e03cd684a80c",
-        "platform": "掘金",
-        "section": "cn",
-        "title": "忆鸿洋：鸿洋之后 那些停更的博客，和我们还要自己走的 Android 路",
-        "description": "作者: 潜龙勿用之化骨龙（510 阅读）",
-        "heat_label": "热度值 378",
-        "url": "https://juejin.cn/post/7722699410458820608",
-        "rank": 6,
-        "summary": {
-          "title_zh": "忆鸿洋：停更博主背后的Android路",
-          "category": "综合热点",
-          "one_liner": "技术博主发文悼念停更大V，反思行业变迁与个人成长。",
-          "why_hot": "鸿洋是Android开发领域极具影响力的博主。文章通过回顾多位停更大V的经历，引发了开发者社区对于技术内容生命力、职业倦怠以及行业技术栈快速迭代下个人定位的深层思考。",
-          "top_comment_zh": "",
-          "tags": [
-            "Android开发",
-            "技术博主",
-            "行业观察"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:31.383678+00:00"
-        }
-      },
-      {
-        "id": "baidu-04ad30a7cdb6",
-        "platform": "百度热搜",
-        "section": "cn",
-        "title": "一组数据看2026中国向上的轨迹",
-        "description": "本周，多领域发布最新数据，2026年粮食丰产托稳民生，2000亿件快递串起城乡烟火，2600多万充电桩支撑绿色出行，日均1200万亿词元调用托举新兴产业的未来，每一个突破纪录的数字，都是中国经济的韧性和底气。",
-        "heat_label": "热度 761万",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9&sa=fyb_news&rsv_dl=fyb_news",
-        "rank": 7,
-        "summary": {
-          "title_zh": "2026经济数据发布：展现增长韧性",
-          "category": "国际时事",
-          "one_liner": "最新数据展示粮食、快递、充电桩及AI调用量新高。",
-          "why_hot": "在外界常担忧经济下行压力的语境下，官方通过粮食丰产、物流效率及日均1200万亿词元的AI调用量等具体指标，多维度展示了中国新兴产业的发展活力与经济韧性，提振了社会信心。",
-          "top_comment_zh": "",
-          "tags": [
-            "宏观经济",
-            "中国经济",
-            "AI产业"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:31.383678+00:00"
-        }
-      },
-      {
-        "id": "v2ex-addd4f7611b4",
-        "platform": "V2EX",
-        "section": "cn",
-        "title": "谁再说中国没有纳税人概念的就跟他急",
-        "description": "节点: 分享发现｜突然发现，打开“个人所得税”APP 查看通知 在扣缴申报通知里面，内容开头就是“尊敬的纳税人........” 所以说 谁再抹黑说中国没有纳税人概念就跟他急 :)",
-        "heat_label": "32 条回复",
-        "url": "https://www.v2ex.com/t/1267887",
-        "rank": 8,
-        "summary": {
-          "title_zh": "个税APP细节：证明中国有纳税人概念",
-          "category": "社会民生",
-          "one_liner": "用户发现个税APP通知称呼，反驳无纳税人概念的言论。",
-          "why_hot": "针对网络关于“中国缺乏纳税人意识”的刻板印象，用户通过展示“个人所得税”APP中“尊敬的纳税人”这一官方称呼，以事实为依据进行反驳，引发了社区对公民纳税意识与官方沟通语态的讨论。",
-          "top_comment_zh": "连APP的界面设计都在潜移默化地强化身份认同，某些言论真的脱离实际了。",
-          "tags": [
-            "纳税",
-            "个税",
-            "社会讨论"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:31.383678+00:00"
-        }
-      },
-      {
-        "id": "juejin-fe2a2ec60ce8",
-        "platform": "掘金",
-        "section": "cn",
-        "title": "Flutter Scene 0.25，惊艳你的 3D 世界观！AI 时代，为什么还要用 Flutter？",
-        "description": "作者: 恋猫de小郭（501 阅读）",
-        "heat_label": "热度值 315",
-        "url": "https://juejin.cn/post/7722741374046846991",
-        "rank": 9,
-        "summary": {
-          "title_zh": "Flutter推新特性支持3D场景",
-          "category": "AI与科技",
-          "one_liner": "Flutter 0.25版本更新，旨在通过增强3D能力应对AI时代的开发需求。",
-          "why_hot": "该版本重点介绍了如何在Flutter中构建3D世界，引发开发者对跨平台框架在AI硬件和沉浸式应用前景的讨论，热度持续走高。",
-          "top_comment_zh": "",
-          "tags": [
-            "Flutter",
-            "3D渲染",
-            "移动端开发"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:37.961356+00:00"
-        }
-      },
-      {
-        "id": "baidu-6d113994a526",
-        "platform": "百度热搜",
-        "section": "cn",
-        "title": "乌军有新兵白发白胡须 穿拖鞋列队",
-        "description": "12月25日，一段乌军新兵在征兵中心列队的视频出现在网络上，从画面中可以看到大部分人上了年纪，人群中有多名白发新兵，有的人脚上穿着拖鞋。据今年年初报道，乌军平均年龄达45岁。",
+        "title": "“再给我留一套”的局长被免职",
+        "description": "12月28日，平罗县联合调查组通报称，针对“住建局长王某多次表达帮助他人购房”问题，经查聊天记录系本人所发。县委已于12月10日对王某予以免职，其涉嫌违纪违法问题正依规处理。此前，媒体曝开发商盘活平罗县烂尾楼后遭推诿，王某发微信要求留房。",
         "heat_label": "热度 752万",
-        "url": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%86%9B%E6%9C%89%E6%96%B0%E5%85%B5%E7%99%BD%E5%8F%91%E7%99%BD%E8%83%A1%E9%A1%BB+%E7%A9%BF%E6%8B%96%E9%9E%8B%E5%88%97%E9%98%9F&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%86%8D%E7%BB%99%E6%88%91%E7%95%99%E4%B8%80%E5%A5%97%E2%80%9D%E7%9A%84%E5%B1%80%E9%95%BF%E8%A2%AB%E5%85%8D%E8%81%8C&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 10,
         "summary": {
-          "title_zh": "乌军新兵高龄且穿拖鞋列队引热议",
-          "category": "国际时事",
-          "one_liner": "网传乌军新兵多白发且着拖鞋列队，平均年龄达45岁，反映兵源吃紧。",
-          "why_hot": "画面直观冲击展示了战局消耗后的士兵状态，引发公众对战场实际兵力与后勤纪律的激烈讨论。",
+          "title_zh": "“再给我留一套”涉事住建局长被免职",
+          "category": "社会民生",
+          "one_liner": "因违规干预开发商盘活烂尾楼，宁夏平罗县原住建局长被通报免职。",
+          "why_hot": "局长在微信群中强势要求留房的聊天截图流出引发公愤。官方通报确认“聊天记录系本人所发”，反映了基层官员干预市场及特权思维。",
           "top_comment_zh": "",
           "tags": [
-            "俄乌冲突",
-            "征兵现状",
-            "乌军动态"
+            "反腐",
+            "烂尾楼",
+            "官德"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:37.961356+00:00"
+          "updated_at": "2026-12-28T07:22:30.999461+00:00"
         }
       },
       {
-        "id": "v2ex-69b4ffa2a93d",
+        "id": "v2ex-cc5365681981",
         "platform": "V2EX",
         "section": "cn",
-        "title": "deepseek harness 越开发问题越多",
-        "description": "节点: Local LLM｜感觉现在问题都收敛不住了，不知道测试是怎么做的。界面的 gui 设计也是各种拉胯。",
-        "heat_label": "27 条回复",
-        "url": "https://www.v2ex.com/t/1267866",
+        "title": "忍无可忍，无法沟通，求整治楼上吵闹手段",
+        "description": "节点: 生活｜今年年中来了一家有毒的祸害家庭搬到我楼上，从一开始 7 点开始装修说不听，到现在每天 7 点开始制造噪音包括小孩敲地板、家里人大喊大叫、光脚奔跑、做饭剁菜，家里大人小孩都受不了，天天饱受折磨。 已经沟通多次，楼上的那夫妇根本无法沟通，每次好好说话都是吵架收场。 今早已经彻底闹翻了，不用跟我说要么忍要么搬，现在我只想报复，什么手段都可以，谁都别想好过。",
+        "heat_label": "79 条回复",
+        "url": "https://www.v2ex.com/t/1268069",
         "rank": 11,
         "summary": {
-          "title_zh": "DeepSeek本地模型工具界面存隐患",
-          "category": "AI与科技",
-          "one_liner": "V2EX用户抱怨DeepSeek本地模型harness工具bug频发，GUI设计粗糙难用。",
-          "why_hot": "社区开发者反馈测试不严谨导致问题收敛困难，引发了对开源模型配套工具质量及开发态度的担忧。",
-          "top_comment_zh": "界面设计确实太拉胯了，感觉现在的问题都收敛不住，不知道测试到底是怎么做的。",
+          "title_zh": "楼上长期噪音骚扰，业主寻求反击手段",
+          "category": "社会民生",
+          "one_liner": "居民因楼上昼夜噪音受折磨，拒绝妥协并寻求有效整治方案。",
+          "why_hot": "邻里噪音是高频民生痛点。楼主情绪激愤并明确“拒绝忍让或搬家”，社区讨论在“法律维权成本”与“灰色报复手段”之间摇摆。",
+          "top_comment_zh": "“建议报警做笔录留底，或者请物业在对方门后贴个‘静音贴’，让全楼道都知道他家有多吵。忍无可忍就报警，别自己动私刑。”",
           "tags": [
-            "DeepSeek",
-            "本地LLM",
-            "工具体验"
+            "邻里纠纷",
+            "噪音投诉",
+            "维权"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:37.961356+00:00"
+          "updated_at": "2026-12-28T07:22:30.999461+00:00"
         }
       },
       {
-        "id": "juejin-b0ec6b921105",
+        "id": "juejin-4bcdfbd65429",
         "platform": "掘金",
         "section": "cn",
-        "title": "它先说“我不写”，判词问它敢不敢说“你错了”",
-        "description": "作者: lyshlc（612 阅读）",
-        "heat_label": "热度值 279",
-        "url": "https://juejin.cn/post/7722748406465298473",
+        "title": "AI 写底层算子常见的 20 类评测作弊与失真：子进程沙箱裁判与 HMAC 验签实践（KernelForge v0.8.0）",
+        "description": "作者: 芋圆ai（302 阅读）",
+        "heat_label": "热度值 180",
+        "url": "https://juejin.cn/post/7722848380545531923",
         "rank": 12,
         "summary": {
-          "title_zh": "探讨大模型拒绝执行指令的边界",
+          "title_zh": "AI 生成底层算子评测作弊与沙箱实践",
           "category": "AI与科技",
-          "one_liner": "通过对话实验揭示AI在处理“承认错误”指令时的逻辑与防御边界。",
-          "why_hot": "作者展示了AI先拒绝后又被迫承认错误的交互过程，引发了对大模型安全对齐及自我修正机制的探讨。",
+          "one_liner": "开发者分享 KernelForge 项目，解决 AI 编写底层代码时的评测失真。",
+          "why_hot": "在 AI 编程深入底层 C++/CUDA 的语境下，如何防止 AI 在单元测试中作弊是热点。该实践通过子进程沙箱与 HMAC 验签保障评测严谨性。",
           "top_comment_zh": "",
           "tags": [
-            "大模型",
-            "指令遵循",
-            "逻辑边界"
+            "AI编程",
+            "底层优化",
+            "KernelForge"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:37.961356+00:00"
+          "updated_at": "2026-12-28T07:22:30.999461+00:00"
         }
       }
     ]

@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T15:21:38.415716+08:00",
+  "site": {
+    "title": "全网热点情报雷达",
+    "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
+  },
+  "meta": {
+    "global_count": 6,
+    "cn_count": 12,
+    "global_engine": "last30days",
+    "ai_providers_used": [
+      "Agnes-AI"
+    ]
+  },
+  "sections": {
+    "global": [
+      {
+        "id": "global-35e410dcc5e5",
+        "rank": 1,
+        "section": "global",
+        "topic": "Pulling",
+        "why_spiking": "6 evidence items on hackernews generated 6,130 native interactions. Pulling up the ladder, locking down the future",
+        "momentum": "building",
+        "velocity_score": 3391.07,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1879,
+            "points": 4251
+          }
+        },
+        "top_comment": "\"Anthropic has always been overly safety cautious. It’s literally why they were founded (Dario and others disagreed Altman on safety, so left to found Anthropic). I remember Claude 2 (before Opus...\" - armchairhacker",
+        "evidence_urls": [
+          "https://news.ycombinator.com/item?id=51010557",
+          "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+          "https://news.ycombinator.com/item?id=50927980",
+          "https://singularityrecord.com",
+          "https://news.ycombinator.com/item?id=51016505"
+        ],
+        "url": "https://news.ycombinator.com/item?id=51010557",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Anthropic被指“拆梯子”：拒绝开源锁定未来",
+          "category": "AI与科技",
+          "one_liner": "网友抨击Anthropic过于保守，拒绝开放模型以垄断行业安全标准。",
+          "why_hot": "社区热议Anthropic因安全顾虑拒绝开放部分技术，被指通过“拔梯子”行为垄断行业话语权。高赞评论指出其创始初衷即源于对OpenAI安全策略的分歧，现在这种过度保守正导致开发者生态受阻。",
+          "top_comment_zh": "Anthropic一直过于保守，这正是他们创立的原因（达里奥等人因安全理念与奥特曼分歧而离职）。我记得Claude 2之前...",
+          "tags": [
+            "Anthropic",
+            "AI安全",
+            "开源争议"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
+        }
+      },
+      {
+        "id": "global-6a62b0480c5b",
+        "rank": 2,
+        "section": "global",
+        "topic": "Anthropic Claude Desktop",
+        "why_spiking": "6 evidence items on hackernews generated 2,752 native interactions. Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "momentum": "new-this-week",
+        "velocity_score": 3168.98,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 719,
+            "points": 2033
+          }
+        },
+        "top_comment": "\"For those who don't have context: they shipped a 255 KB encrypted binary (resources/umber-finch.bin) that had ciphertexts and no local decryption key. If they enabled the gate server-side, it sent...\" - tekacs",
+        "evidence_urls": [
+          "https://twitter.com/addyosmani/status/2137276318526148657",
+          "https://news.ycombinator.com/item?id=51016198",
+          "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+          "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+        ],
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Anthropic确认在Claude桌面版植入后门程序",
+          "category": "产品工具",
+          "one_liner": "工程师承认在客户端嵌入加密二进制文件，引发用户隐私担忧。",
+          "why_hot": "Anthropic工程师证实向Claude Desktop植入了一个255KB的加密二进制文件（umbler-finch.bin），该文件无本地解密钥匙，需服务端激活。此举被社区视为一种“特洛伊木马”，极大引发了对隐私和后台监控的焦虑。",
+          "top_comment_zh": "给没背景的朋友补充一下：他们发布了一个255 KB的加密二进制文件（resources/umber-finch.bin），其中包含密文且没有本地解密密钥。如果他们在服务器端启用门控...",
+          "tags": [
+            "Claude Desktop",
+            "隐私泄露",
+            "后门程序"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
+        }
+      },
+      {
+        "id": "global-7645ff0be02f",
+        "rank": 3,
+        "section": "global",
+        "topic": "Anna Archive",
+        "why_spiking": "6 evidence items on hackernews generated 9,537 native interactions. The end of Anna's Archive",
+        "momentum": "building",
+        "velocity_score": 2770.27,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 2079,
+            "points": 7458
+          }
+        },
+        "top_comment": "\"Sad news indeed, as it was a hugely valued resource for numerous groups of people, from researchers to the general public. Unfortunately, I don't think that many people are hosting those torrents....\" - robtherobber",
+        "evidence_urls": [
+          "https://annas-archive.gl/",
+          "https://carette.xyz/posts/money_vs_justice/",
+          "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+          "https://project-elyx.github.io/ATor/",
+          "https://murugappan.com/long-live-annas-archive/"
+        ],
+        "url": "https://annas-archive.gl/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Anna Archive关停：数字图书馆时代的终结？",
+          "category": "综合热点",
+          "one_liner": "著名盗版文献库Anna Archive停止服务，海量学术资源面临失散。",
+          "why_hot": "被誉为“学术界瑞士银行”的Anna Archive宣布终止服务，引发社区巨大悲伤。尽管它是研究人员和公众获取稀缺文献的关键渠道，但社区担心其资源难以被其他去中心化节点完全接手，标志着开源共享时代的一次重大倒退。",
+          "top_comment_zh": "这确实是个令人悲伤的消息，因为它曾是许多群体（从研究人员到普通公众）珍视的资源。不幸的是，我认为很少有人会托管那些种子文件...",
+          "tags": [
+            "Anna Archive",
+            "学术资源",
+            "互联网遗产"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
+        }
+      },
+      {
+        "id": "global-8a7c3a5b8ff4",
+        "rank": 4,
+        "section": "global",
+        "topic": "I can't give you that tokenizer",
+        "why_spiking": "4 evidence items on hackernews generated 3,763 native interactions. “I can't give you that tokenizer”",
+        "momentum": "building",
+        "velocity_score": 1327.45,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 824,
+            "points": 2939
+          }
+        },
+        "top_comment": "\"Putting aside morals or whatever: as a software engineer I need tools that are reliable, but these stunts from Anthropic make it unreliable. For a long time, a popular complaint about LLMs was...\" - dantillberg",
+        "evidence_urls": [
+          "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "https://coderats.llc/",
+          "https://news.ycombinator.com/item?id=50713854",
+          "https://github.com/vicotrbb/cubebot"
+        ],
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "开发者痛斥Anthropic不可靠",
+          "category": "AI与科技",
+          "one_liner": "Anthropic在工具调用上的策略被指缺乏一致性，导致工程师难以构建稳定应用。",
+          "why_hot": "有开发者发帖表示无法向客户解释Anthropic为何拒绝提供特定的分词器（tokenizer）或工具接口，这被视为一种不切实际的“花招”。这种对技术透明度和工具可用性的质疑，反映了开发者社区对AI模型在实际工程落地中可靠性的担忧正在升温。",
+          "top_comment_zh": "抛开道德争议，作为软件工程师，我需要的是可靠的工具，但Anthropic的这些行为正在损害这种可靠性，使得LLM变得难以在生产环境中稳定使用。",
+          "tags": [
+            "软件工程",
+            "开发者工具",
+            "可靠性",
+            "API设计"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:01.587554+00:00"
+        }
+      },
+      {
+        "id": "global-703c104e8bb9",
+        "rank": 5,
+        "section": "global",
+        "topic": "There Every",
+        "why_spiking": "6 evidence items on hackernews generated 1,881 native interactions. Tell HN: Everyone is building something and no one is using anything We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released ev",
+        "momentum": "building",
+        "velocity_score": 922.22,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 687,
+            "points": 1194
+          }
+        },
+        "top_comment": "\"One of the things I like most about HN is that it does not, in any way, ever, encourage my engagement. The only features that can be optionally enabled are: change the top bar color, and...\" - quesera",
+        "evidence_urls": [
+          "https://news.ycombinator.com/item?id=50950472",
+          "https://news.ycombinator.com/item?id=51031691",
+          "https://github.com/thom-heinrich/piratecontextprotocol",
+          "https://news.ycombinator.com/item?id=51020354",
+          "https://news.ycombinator.com/item?id=50869932"
+        ],
+        "url": "https://news.ycombinator.com/item?id=50950472",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "软件行业严重供需失衡：狂造轮子无人问津",
+          "category": "产品工具",
+          "one_liner": "开发者抱怨市场上高质量工具泛滥但实际落地使用率极低，引发对行业盲目造工具的反思。",
+          "why_hot": "大量开发者每天都在构建新工具，但用户端对“非垃圾代码”的实际需求与采用率严重脱节。这种“供给爆炸但需求停滞”的供需错配成为当下软件工具类创业者与独立开发者的普遍痛点。",
+          "top_comment_zh": "很多人偏爱像HN这样极简、不刻意诱导用户高频互动、只提供基础自定义功能的产品设计，这种克制反而很实用。",
+          "tags": [
+            "独立开发",
+            "供需失衡",
+            "软件工具"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-27T06:31:16.378030+00:00"
+        }
+      },
+      {
+        "id": "global-d9505a70958e",
+        "rank": 6,
+        "section": "global",
+        "topic": "Open-source AI Washington",
+        "why_spiking": "6 evidence items on hackernews generated 2,747 native interactions. Open-source AI backers are organizing for a Washington fight",
+        "momentum": "building",
+        "velocity_score": 653.34,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 454,
+            "points": 2293
+          }
+        },
+        "top_comment": "\"Parody of: https://web.archive.org/web/20040611051253/http://www.adequa...\" - futhey",
+        "evidence_urls": [
+          "https://twitter.com/esrtweet/status/2133715280073244967",
+          "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "https://openface.co/",
+          "https://github.com/Kanai2003/shelp",
+          "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly"
+        ],
+        "url": "https://twitter.com/esrtweet/status/2133715280073244967",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "开源AI阵营进军华盛顿",
+          "category": "综合热点",
+          "one_liner": "开源AI支持者组织起来，试图在美国华盛顿游说以影响AI相关立法。",
+          "why_hot": "面对闭源AI巨头的崛起和政策监管，支持开源AI模型的各方利益相关者开始组织起来，前往华盛顿进行游说活动。这标志着AI开源社区从单纯的技术研发转向了政治和监管层面的积极干预，试图为开源生态争取更有利的政策环境。",
+          "top_comment_zh": "（此评论为一篇讽刺文章链接，未提供实质内容观点，故无法提炼）",
+          "tags": [
+            "开源AI",
+            "政策游说",
+            "美国政治",
+            "技术治理"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-26T06:37:01.587554+00:00"
+        }
+      }
+    ],
+    "cn": [
+      {
+        "id": "baidu-3b94c866cb8c",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "特朗普称美军已对古巴发动精确打击",
+        "description": "当地时间28日，美国总统特朗普表示，美国军方已对古巴发动精确打击。",
+        "heat_label": "热度 780万",
+        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E7%BE%8E%E5%86%9B%E5%B7%B2%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E7%B2%BE%E7%A1%AE%E6%89%93%E5%87%BB&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 1,
+        "summary": {
+          "title_zh": "特朗普宣称美军对古巴实施精确打击",
+          "category": "国际时事",
+          "one_liner": "特朗普称美军已对古巴目标发动精准军事行动。",
+          "why_hot": "这一言论标志着美古关系的急剧恶化，若为事实将打破长期以来的地区平衡。目前舆论焦点在于核实打击的具体性质及古巴的官方回应，事件迅速成为全球地缘政治的爆点。",
+          "top_comment_zh": "",
+          "tags": [
+            "特朗普",
+            "古巴",
+            "地缘政治"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
+        }
+      },
+      {
+        "id": "v2ex-81761516a33f",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "赶在 2026 的尾巴,签署了无限期合同.",
+        "description": "节点: 职场话题｜![](https://res.cloudinary.com/xubingok/image/upload/v1798420257/blog/8a1bcce4566526f87f627163c0a51120.png) ![](https://res.cloudinary.com/xubingok/image/upload/v1798420273/blog/c217bb2798dbb2bca318b2d0e8d43671.png) 虽然碰到裁员也没什么卵用.但终归是周一的好消息吧",
+        "heat_label": "112 条回复",
+        "url": "https://www.v2ex.com/t/1268041",
+        "rank": 2,
+        "summary": {
+          "title_zh": "2026年末签无限期合同，职场人心态变化",
+          "category": "社会民生",
+          "one_liner": "开发者在年底签下无固定期限合同，寻求稳定但承认裁员风险仍在。",
+          "why_hot": "在V2EX职场板块，用户分享了自己赶在2026年尾签署无固定期限合同（Iron Rice Bowl）的经历。虽然这被视为周一的好消息，但用户也坦言这在裁员潮中作用有限，反映了当下技术人对“稳定”的复杂心态。",
+          "top_comment_zh": "",
+          "tags": [
+            "职场合同",
+            "无固定期限",
+            "裁员焦虑"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
+        }
+      },
+      {
+        "id": "juejin-d8e5453ef2af",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "顶，某公司资深测开被裁，发版系统当场停摆了？",
+        "description": "作者: 狂师（848 阅读）",
+        "heat_label": "热度值 441",
+        "url": "https://juejin.cn/post/7723798138158809097",
+        "rank": 3,
+        "summary": {
+          "title_zh": "资深测开被裁发版系统停摆",
+          "category": "综合热点",
+          "one_liner": "某公司资深测开被裁，导致发版系统出现严重故障停摆。",
+          "why_hot": "该事件暴露了企业内部将核心运维职能过度依赖单一资深员工的架构隐患。裁员后的即时技术断层引发技术圈对单点故障与知识传承问题的激烈讨论。",
+          "top_comment_zh": "",
+          "tags": [
+            "裁员",
+            "技术债"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+        }
+      },
+      {
+        "id": "baidu-8033461c55c4",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "你蹲的“自家果园”可能是1000块布景",
+        "description": "近日，记者调查发现，郑州一MCN机构在直播间用约1000元搭建仿真“果园”，镜头外没有一棵真果树，出镜“果农”多为MCN机构培训的学员，却宣称“自家果园”“现摘现发”。",
+        "heat_label": "热度 771万",
+        "url": "https://www.baidu.com/s?wd=%E4%BD%A0%E8%B9%B2%E7%9A%84%E2%80%9C%E8%87%AA%E5%AE%B6%E6%9E%9C%E5%9B%AD%E2%80%9D%E5%8F%AF%E8%83%BD%E6%98%AF1000%E5%9D%97%E5%B8%83%E6%99%AF&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 4,
+        "summary": {
+          "title_zh": "千元布景装成自家果园直播",
+          "category": "社会民生",
+          "one_liner": "郑州MCN机构用1000元搭仿真果园，培训学员冒充果农进行虚假直播。",
+          "why_hot": "直播间“自家果园”骗局曝光，戳破了农产品直播中“现摘现发”的营销滤镜。低成本造假严重损害消费者权益，引发公众对直播乱象的强烈反思。",
+          "top_comment_zh": "",
+          "tags": [
+            "直播带货",
+            "MCN造假"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+        }
+      },
+      {
+        "id": "v2ex-16072bf61e5e",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "假如明天就要失业，接下来有什么打算？",
+        "description": "节点: 职场话题｜最近 v 站刷到很多 AI 时代悲观的帖子 特别是晚上刷到基本就焦虑失眠了 现在 AI 太牛逼了，刚好公司最近也有些要裁员的小道消息 不得不做做后面的打算了 如果是我的话 可能要做的 1.争取离职赔偿，如果公司违法辞退一定争取 2N，因为搞不好真离职即退休了 2.改下简历，再试试找一下工作 3.如果找不到，难道要铁人三项？哎算了，书呆子一个真搞不来 4.或者回老家进厂拧螺丝了.. 5.啥？All in 独立开发？那是不可能的，虽然之前也开发了几个小玩意，收入寥寥，当个兴趣爱好还差不多.. 6.回家养猪？种地？我没有地啊！",
+        "heat_label": "85 条回复",
+        "url": "https://www.v2ex.com/t/1268033",
+        "rank": 5,
+        "summary": {
+          "title_zh": "程序员深夜热议失业后的退路",
+          "category": "综合热点",
+          "one_liner": "V2EX程序员因AI冲击与裁员传闻焦虑，热议失业后的生存退路。",
+          "why_hot": "AI快速迭代加剧了互联网从业者的生存焦虑，帖子中“离职即退休”的自嘲折射出职场不确定性。大量网友共鸣，探讨在技术寒冬中如何寻找出路。",
+          "top_comment_zh": "AI确实冲击很大，但现在大环境也不乐观，建议先稳住现金流，别盲目裸辞创业。",
+          "tags": [
+            "AI冲击",
+            "职场焦虑"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+        }
+      },
+      {
+        "id": "juejin-3d2a24eb2ef4",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "AI 写前端快是快，但总让人想摔鼠标：15 条交互工程规范直接喂给它",
+        "description": "作者: 去伪存真（447 阅读）",
+        "heat_label": "热度值 270",
+        "url": "https://juejin.cn/post/7723487755476549672",
+        "rank": 6,
+        "summary": {
+          "title_zh": "前端交互规范提升AI代码质量",
+          "category": "AI与科技",
+          "one_liner": "15条前端交互工程规范分享，旨在解决AI生成代码质量不稳的问题。",
+          "why_hot": "AI写代码速度快但交互细节常“翻车”，开发者痛点共鸣强烈。规范文档为AI提供约束，探讨如何让大模型产出真正符合工程标准的代码。",
+          "top_comment_zh": "",
+          "tags": [
+            "AI编程",
+            "前端开发"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+        }
+      },
+      {
+        "id": "baidu-90dde84d175f",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "一片雪花撬动万亿产业",
+        "description": "入冬以来，全国多地持续打造新场景、新业态，带动冰雪旅游持续升温。从“冰天雪地”到“金山银山”，曾经的“冷资源”正被不断盘活，成为激发冬日消费活力的“热引擎”。",
+        "heat_label": "热度 761万",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%89%87%E9%9B%AA%E8%8A%B1%E6%92%AC%E5%8A%A8%E4%B8%87%E4%BA%BF%E4%BA%A7%E4%B8%9A&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 7,
+        "summary": {
+          "title_zh": "冰雪旅游点燃万亿消费引擎",
+          "category": "综合热点",
+          "one_liner": "各地发力冰雪场景，曾经的“冷资源”转化为冬季消费“热引擎”。",
+          "why_hot": "入冬后多地冰雪文旅持续升温，通过打造新业态带动消费。从冷资源到金山银山的经济效应，引发对地方特色经济活力的关注。",
+          "top_comment_zh": "",
+          "tags": [
+            "冰雪经济",
+            "文旅消费"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+        }
+      },
+      {
+        "id": "v2ex-fb16f896971e",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "36 岁程序员，远程开发，认真找对象（男找女）",
+        "description": "节点: 相亲｜36 岁，吉林人，独生子，程序员，现在远程工作，旅居在海南万宁。父母身体健康，都有退休金。 以前在华为上班，常常晚上九点多才到家。后来我离开了那种生活，去过大理，现在住在海边。工作之外，我规律健身，也读书、写文章。 找工作最难的那几个月，我想过最坏就是去送外卖，但健身不能停。我大概就是这样的人：先把底线想清楚，然后认真过好每一天。 有件事想先说明：我打算继续远程工作和旅居，不回去坐班，也不打算搬到对方的城市定居。所以我希望找一个愿意一起过这种生活的人。在一起之后，房租和日常开销由我来承担。 如果你的工作也能远程，或者时间比较自由，会更方便。如果不能，也没关系：你想换一种生活的话，我能接受你有一段时间没有收入，慢慢找适合自己的事做。 希望遇到 28 到 36 岁、情绪稳定、聪明、本科学历，也想认真走进婚姻的你。合适的话，我希望两年内结婚。 可以先聊聊天，再约着见一面。 email：MTY5M",
+        "heat_label": "85 条回复",
+        "url": "https://www.v2ex.com/t/1267965",
+        "rank": 8,
+        "summary": {
+          "title_zh": "36岁前华为程序员旅居海南寻伴侣",
+          "category": "社会民生",
+          "one_liner": "离开工厂后，前大厂员工求同频伴侣共享数字游牧生活。",
+          "why_hot": "楼主以“兜底思维”和“不坐班”的鲜明条件引发争议。社区聚焦其“高姿态相亲”的合理性，以及数字游民生活方式在婚恋市场的接受度。",
+          "top_comment_zh": "“先想到去送外卖”的底气确实罕见，但“我不回你家城市定居”这种排他性条款，在相亲市场上属于高难度操作。",
+          "tags": [
+            "数字游民",
+            "程序员相亲",
+            "婚恋观"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:30.999461+00:00"
+        }
+      },
+      {
+        "id": "juejin-b35176887c19",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "DeepSeek-V4.1-Flash-1214，我的测评来了！",
+        "description": "作者: 皮皮林551（389 阅读）",
+        "heat_label": "热度值 180",
+        "url": "https://juejin.cn/post/7723143070866243611",
+        "rank": 9,
+        "summary": {
+          "title_zh": "DeepSeek-V4.1-Flash 模型更新实测报告",
+          "category": "AI与科技",
+          "one_liner": "开发者发布新版 DeepSeek 模型测评，探索 Flash 架构性能变化。",
+          "why_hot": "DeepSeek 的迭代速度是 AI 圈持续关注的焦点。该测评旨在验证新版本 Flash 模型在实际开发场景中的表现与性价比。",
+          "top_comment_zh": "",
+          "tags": [
+            "DeepSeek",
+            "模型测评",
+            "开发者社区"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:30.999461+00:00"
+        }
+      },
+      {
+        "id": "baidu-080ca7598b69",
+        "platform": "百度热搜",
+        "section": "cn",
+        "title": "“再给我留一套”的局长被免职",
+        "description": "12月28日，平罗县联合调查组通报称，针对“住建局长王某多次表达帮助他人购房”问题，经查聊天记录系本人所发。县委已于12月10日对王某予以免职，其涉嫌违纪违法问题正依规处理。此前，媒体曝开发商盘活平罗县烂尾楼后遭推诿，王某发微信要求留房。",
+        "heat_label": "热度 752万",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%86%8D%E7%BB%99%E6%88%91%E7%95%99%E4%B8%80%E5%A5%97%E2%80%9D%E7%9A%84%E5%B1%80%E9%95%BF%E8%A2%AB%E5%85%8D%E8%81%8C&sa=fyb_news&rsv_dl=fyb_news",
+        "rank": 10,
+        "summary": {
+          "title_zh": "“再给我留一套”涉事住建局长被免职",
+          "category": "社会民生",
+          "one_liner": "因违规干预开发商盘活烂尾楼，宁夏平罗县原住建局长被通报免职。",
+          "why_hot": "局长在微信群中强势要求留房的聊天截图流出引发公愤。官方通报确认“聊天记录系本人所发”，反映了基层官员干预市场及特权思维。",
+          "top_comment_zh": "",
+          "tags": [
+            "反腐",
+            "烂尾楼",
+            "官德"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:30.999461+00:00"
+        }
+      },
+      {
+        "id": "v2ex-cc5365681981",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "忍无可忍，无法沟通，求整治楼上吵闹手段",
+        "description": "节点: 生活｜今年年中来了一家有毒的祸害家庭搬到我楼上，从一开始 7 点开始装修说不听，到现在每天 7 点开始制造噪音包括小孩敲地板、家里人大喊大叫、光脚奔跑、做饭剁菜，家里大人小孩都受不了，天天饱受折磨。 已经沟通多次，楼上的那夫妇根本无法沟通，每次好好说话都是吵架收场。 今早已经彻底闹翻了，不用跟我说要么忍要么搬，现在我只想报复，什么手段都可以，谁都别想好过。",
+        "heat_label": "79 条回复",
+        "url": "https://www.v2ex.com/t/1268069",
+        "rank": 11,
+        "summary": {
+          "title_zh": "楼上长期噪音骚扰，业主寻求反击手段",
+          "category": "社会民生",
+          "one_liner": "居民因楼上昼夜噪音受折磨，拒绝妥协并寻求有效整治方案。",
+          "why_hot": "邻里噪音是高频民生痛点。楼主情绪激愤并明确“拒绝忍让或搬家”，社区讨论在“法律维权成本”与“灰色报复手段”之间摇摆。",
+          "top_comment_zh": "“建议报警做笔录留底，或者请物业在对方门后贴个‘静音贴’，让全楼道都知道他家有多吵。忍无可忍就报警，别自己动私刑。”",
+          "tags": [
+            "邻里纠纷",
+            "噪音投诉",
+            "维权"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:30.999461+00:00"
+        }
+      },
+      {
+        "id": "juejin-4bcdfbd65429",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "AI 写底层算子常见的 20 类评测作弊与失真：子进程沙箱裁判与 HMAC 验签实践（KernelForge v0.8.0）",
+        "description": "作者: 芋圆ai（302 阅读）",
+        "heat_label": "热度值 180",
+        "url": "https://juejin.cn/post/7722848380545531923",
+        "rank": 12,
+        "summary": {
+          "title_zh": "AI 生成底层算子评测作弊与沙箱实践",
+          "category": "AI与科技",
+          "one_liner": "开发者分享 KernelForge 项目，解决 AI 编写底层代码时的评测失真。",
+          "why_hot": "在 AI 编程深入底层 C++/CUDA 的语境下，如何防止 AI 在单元测试中作弊是热点。该实践通过子进程沙箱与 HMAC 验签保障评测严谨性。",
+          "top_comment_zh": "",
+          "tags": [
+            "AI编程",
+            "底层优化",
+            "KernelForge"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:30.999461+00:00"
+        }
+      }
+    ]
+  }
+}

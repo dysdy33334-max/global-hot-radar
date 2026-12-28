@@ -1,435 +1,4 @@
 {
-  "global-7645ff0be02f": {
-    "title_zh": "影子图书馆Anna Archive关闭引全球知识公平担忧",
-    "category": "综合热点",
-    "one_liner": "著名学术资源平台Anna Archive停止服务，引发对全球知识获取不平等的激烈讨论。",
-    "why_hot": "Anna Archive长期为发展中国家提供难以买到的学术书籍，其关闭被视为知识壁垒加高的标志。Hacker News用户大量互动，认为这加剧了全球教育不平等。",
-    "top_comment_zh": "每座消失的影子图书馆都让全球不平等加剧一步。我成长于连世界首富都买不到我想读的书的国家。",
-    "tags": [
-      "知识公平",
-      "Anna Archive",
-      "学术资源"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:41:53.857389+00:00"
-  },
-  "global-ccf70c4eb60e": {
-    "title_zh": "Opus 5.5拒绝处理生物医学代码引争议",
-    "category": "AI与科技",
-    "one_liner": "Anthropic旗下Opus 5.5模型拒绝执行生物相关代码，被指限制商业能力。",
-    "why_hot": "生物医学研究员投诉Opus 5.5拒绝运行血液细胞分析代码。社区猜测Anthropic在测试通过锁定关键生物制药能力来创造新的商业模式。",
-    "top_comment_zh": "Anthropic正在测试一种商业模式，他们继续提供前沿模型访问权限，但锁定生物制药等特定高价值能力。",
-    "tags": [
-      "Anthropic",
-      "AI伦理",
-      "生物计算"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:41:53.857389+00:00"
-  },
-  "baidu-1b4fbf2524da": {
-    "title_zh": "山西化工厂爆炸曾求助警方培训员工",
-    "category": "社会民生",
-    "one_liner": "山西新绛化工厂爆炸致5人失联，该厂半年前曾因员工不懂安全求助警方。",
-    "why_hot": "爆炸事故造成人员伤亡。调查显示该厂半年前曾向当地警方求助培训一线员工安全知识，暴露出企业安全培训长期缺失的系统性问题。",
-    "top_comment_zh": "",
-    "tags": [
-      "安全生产",
-      "山西爆炸",
-      "化工事故"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:41:53.857389+00:00"
-  },
-  "v2ex-8a7bd761c6ce": {
-    "title_zh": "Astra 6.3推理档位选择与额度消耗争议",
-    "category": "产品工具",
-    "one_liner": "用户抱怨重置后OpenAI高推理档位额度消耗过快，难以为继。",
-    "why_hot": "V2EX用户反馈Astra 6.3在重置后，高推理档位一天消耗30%额度，导致用户频繁耗尽免费或付费资源，引发对性价比和档位选择的讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "OpenAI",
-      "推理成本",
-      "Astra"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:41:53.857389+00:00"
-  },
-  "juejin-580e5e07855f": {
-    "title_zh": "掘金热文探讨2026年AI编码最佳实践",
-    "category": "AI与科技",
-    "one_liner": "技术博主发布2026年AI编程最佳实践指南，引发开发者关注。",
-    "why_hot": "随着AI编程工具普及，开发者开始总结下一阶段的实践规范。该文章在掘金获得较高热度，聚焦于如何更高效地利用AI辅助编码。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI Coding",
-      "编程效率",
-      "技术趋势"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:41:53.857389+00:00"
-  },
-  "baidu-e9b681a8b3bf": {
-    "title_zh": "住建部定调：2027年前稳住楼市",
-    "category": "商业财经",
-    "one_liner": "住建部明确2027年目标，通过“一项目一策”去库存并支持好房子建设。",
-    "why_hot": "全国住建工作会议释放强烈信号，未来两年政策重心从单纯救市转向精细化处置库存与提升住房品质。这预示着房地产调控将进入更深层次的结构性调整期，引发市场各方对房价走势及政策落地的密切关注。",
-    "top_comment_zh": "",
-    "tags": [
-      "房地产",
-      "住建部",
-      "楼市调控",
-      "库存去化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:42:01.553542+00:00"
-  },
-  "v2ex-a308ce90fee1": {
-    "title_zh": "用户吐槽靠看广告换汽水音乐VIP",
-    "category": "产品工具",
-    "one_liner": "V2EX用户抱怨通过观看广告获取汽水音乐会员资格体验屈辱，引发共鸣。",
-    "why_hot": "该话题直击当下“免费换特权”模式的痛点，反映了普通用户对免费音乐服务中日益繁重的广告任务的不耐烦。这种“穷鬼”自嘲引发了大量拥有类似经历的听众共鸣，讨论了流媒体音乐平台订阅模式与用户忠诚度之间的平衡。",
-    "top_comment_zh": "",
-    "tags": [
-      "汽水音乐",
-      "用户体验",
-      "免费模式",
-      "互联网吐槽"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:42:01.553542+00:00"
-  },
-  "baidu-294a40346a7f": {
-    "title_zh": "新能源车出口占比过半成主力军",
-    "category": "商业财经",
-    "one_liner": "前11月新能源出口517万辆，占总出口50.2%，全链路协同推动出海。",
-    "why_hot": "最新数据揭示了中国汽车出口的结构性巨变，新能源车已取代燃油车成为出口半壁江山。这不仅是销量增长，更标志着从单纯产品输出向零部件组装、售后服务等全链路服务出海的产业升级，凸显了中国在全球汽车市场的新地位。",
-    "top_comment_zh": "",
-    "tags": [
-      "新能源汽车",
-      "汽车出海",
-      "出口数据",
-      "产业升级"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:42:01.553542+00:00"
-  },
-  "v2ex-8d7a14b1f176": {
-    "title_zh": "程序员反思：AI时代开源代码失效",
-    "category": "AI与科技",
-    "one_liner": "热议称AI使软件定制化普及，通用工具类项目开源已无意义，应分享思路。",
-    "why_hot": "帖子提出AI改变了软件价值逻辑，通用效率工具因易被AI替代而失去开源价值。这一观点打破了传统开源社区“分享代码”的共识，引发了开发者对职业生存、核心竞争力及知识共享形式的深刻辩论。",
-    "top_comment_zh": "",
-    "tags": [
-      "开源",
-      "人工智能",
-      "软件开发",
-      "程序员生存"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:42:01.553542+00:00"
-  },
-  "juejin-c2b1cdf3b84a": {
-    "title_zh": "大厂前端降维打击小公司为何失效",
-    "category": "AI与科技",
-    "one_liner": "探讨大厂前端人才在小公司因技术栈差异及落地能力不足而难以适应的原因。",
-    "why_hot": "文章揭示了前端行业的人才流动困境，大厂强调的规范、架构在小公司往往因业务规模受限而“水土不服”。讨论聚焦于“大厂光环”背后的实际落地能力与业务理解的脱节，引发了从业者对职业发展路径的焦虑。",
-    "top_comment_zh": "",
-    "tags": [
-      "前端开发",
-      "职场生存",
-      "大厂 vs 小厂",
-      "技术落地"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:42:01.553542+00:00"
-  },
-  "baidu-aa2ad3d61d33": {
-    "title_zh": "女子中1800万彩票月内被骗227万",
-    "category": "社会民生",
-    "one_liner": "彩民中奖后遭朋友以虚假原始股诱骗，巨款短期损失惨重。",
-    "why_hot": "该事件因巨额反差与熟人作案引发广泛关注，折射出大额财富持有者的信息壁垒与社交风险。法院判决既是对诈骗行为的严惩，也为公众理财安全敲响了警钟。",
-    "top_comment_zh": "",
-    "tags": [
-      "彩票诈骗",
-      "熟人犯罪",
-      "理财风险"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:42:04.848697+00:00"
-  },
-  "v2ex-f0cec887ebe3": {
-    "title_zh": "网友热议水果纯甜化缺乏层次感",
-    "category": "综合热点",
-    "one_liner": "电商文案主推纯甜度，消费者怀念酸甜口的丰富风味。",
-    "why_hot": "现代商业推广常将单一维度的“纯甜”作为营销卖点，导致水果风味同质化，引发消费者对传统复杂口感流失的怀旧共鸣与讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "消费体验",
-      "食品营销",
-      "口味变迁"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:42:04.848697+00:00"
-  },
-  "juejin-f501002761c4": {
-    "title_zh": "Kimi推Flash模型百万Token仅需2元",
-    "category": "AI与科技",
-    "one_liner": "Kimi发布Flash模型，将1M上下文的调用成本大幅压低。",
-    "why_hot": "长上下文一直是限制AI规模化应用的关键因素，极致成本的突破能显著降低开发者使用门槛，让海量数据处理场景更易落地。",
-    "top_comment_zh": "",
-    "tags": [
-      "大模型",
-      "调用成本",
-      "长上下文"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-24T06:42:04.848697+00:00"
-  },
-  "global-b8acd8d66908": {
-    "title_zh": "荷兰法院禁售Meta智能眼镜",
-    "category": "国际时事",
-    "one_liner": "荷兰法院下令Meta停止销售智能眼镜，理由是普通眼镜可能被误认为监控设备。",
-    "why_hot": "这起案件的核心在于对隐私边界的司法认定。法院认为智能眼镜在公共场合使用会给他人带来持续被监控的心理压力。该判决被视为对AI可穿戴设备监管的重要先例，引发科技圈热议。",
-    "top_comment_zh": "法官基于保护公众隐私的考量作出判决，指出当智能眼镜在日常生活普及后，人们将不得不面对“普通眼镜可能是监控设备”的隐忧，必须时刻提防。",
-    "tags": [
-      "隐私保护",
-      "智能硬件",
-      "法律监管",
-      "Meta"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:07.461263+00:00"
-  },
-  "global-16dff704d587": {
-    "title_zh": "黄仁勋宣布英伟达将成前沿AI公司",
-    "category": "AI与科技",
-    "one_liner": "英伟达CEO黄仁勋在播客中宣布，公司将从单纯卖芯片转型为前沿AI模型开发公司。",
-    "why_hot": "这一战略转型意味着英伟达可能将自身开发的Nemotron等大模型推向市场，甚至挑战现有AI大厂的地位。社区对消息的准确性和后续影响充满好奇，探讨其是否意味着算力与模型的深度绑定。",
-    "top_comment_zh": "评论区对信息的真实性提出质疑，指出文章引用缺乏实际时间戳证据，并猜测这种“模型公司”的说法可能意味着未来硬件将绑定特定模型，或者是对现有算力架构的新定义。",
-    "tags": [
-      "英伟达",
-      "大模型",
-      "AI芯片",
-      "企业战略"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:07.461263+00:00"
-  },
-  "global-26d6e9ec764a": {
-    "title_zh": "程序员逆向1980年代圣诞音乐芯片",
-    "category": "综合热点",
-    "one_liner": "资深程序员Ken Shirriff成功逆向工程了一款1980年代的圣诞旋律芯片，并在网上分享。",
-    "why_hot": "这属于极客圈的怀旧与硬核技术结合。作者通过“暴力”手段解析出6位数据编码方式，还原了这首老歌。在年底圣诞氛围下，技术博主亲自出马逆向老芯片的故事，在开发者社区引发了共鸣与节日欢乐。",
-    "top_comment_zh": "芯片作者Ken Shirriff亲自现身回复：他本来没预料到自己的旋律芯片会在这个程序员社区引起这么大的轰动，在此祝大家在节假日里过得开心快乐。",
-    "tags": [
-      "逆向工程",
-      "程序员文化",
-      "怀旧科技",
-      "逆向芯片"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:07.461263+00:00"
-  },
-  "baidu-c4ca3aa20481": {
-    "title_zh": "研究生推行“学位+专项”联合培养",
-    "category": "社会民生",
-    "one_liner": "国务院学位委员会新规：研究生将试点跨学科联合企业培养，毕业获专项证书，精准响应国家战略。",
-    "why_hot": "政策打破了学科壁垒，将人才定向输送至行业领军企业，这改变了传统学术型研究生的培养路径。这关乎考研学生和高校未来的方向，引发公众对学术与就业关系以及“专才”培养的广泛讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "教育改革",
-      "人才培养",
-      "跨学科",
-      "研究生培养"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:07.461263+00:00"
-  },
-  "v2ex-dbb886221c6c": {
-    "title_zh": "未婚妻嫌我Gap做Agent没赚钱",
-    "category": "社会民生",
-    "one_liner": "未婚妻吵架，男方Gap期研究AI智能体找工作，被质问没有实际赚到钱，引发婚姻探讨。",
-    "why_hot": "该帖直击当下年轻人“Gap Year”期间面临的婚恋压力与价值观碰撞。男方试图通过AI（Agent）提升工作效率或创业，但在女方眼里“没赚到钱”就是没本事，引发社区对“实用主义”与“自我提升”的热烈讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "婚恋观",
-      "未婚夫妻",
-      "Gap Year",
-      "AI应用"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:07.461263+00:00"
-  },
-  "baidu-bf9b3a9376c2": {
-    "title_zh": "义乌捏捏工厂海外爆单两月赚千万",
-    "category": "商业财经",
-    "one_liner": "义乌小商品捏捏出海走红，工厂两月营收破千万，靠转型稳住市场。",
-    "why_hot": "“捏捏”玩具意外成为出海爆款，义乌商人阿杰工厂因订单暴增两月进账千万，引发对“小生意大机遇”的关注。随后行业陷入价格战，阿杰通过研发新品和包装升级解决痛点，展现了传统制造业快速迭代、应对内卷的生存智慧。",
-    "top_comment_zh": "",
-    "tags": [
-      "义乌制造",
-      "出海",
-      "小商品",
-      "创业故事"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:32.985044+00:00"
-  },
-  "v2ex-1e111aa7a158": {
-    "title_zh": "V2EX热议：让AI用脏话吐槽你的提示词",
-    "category": "综合热点",
-    "one_liner": "程序员分享恶搞AI提示词，要求其用中文脏话无情吐槽用户，引发趣味讨论。",
-    "why_hot": "该话题提供了一个反向使用AI的娱乐思路，通过“Roast Me”指令让AI打破礼貌边界，用激烈的中文俚语吐槽用户。这种带有黑色幽默和宣泄感的玩法，在紧张的职场和开发环境中迅速引发程序员的共鸣与玩梗。",
-    "top_comment_zh": "心脏大点的可以试试，AI骂得比老板还准，听完感觉豁然开朗，虽然有点想报警。",
-    "tags": [
-      "AI提示词",
-      "程序员玩梗",
-      "娱乐",
-      "V2EX"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:32.985044+00:00"
-  },
-  "baidu-8aae1ea34933": {
-    "title_zh": "2026年将实施近4.8万个城市更新项目",
-    "category": "社会民生",
-    "one_liner": "全国住建工作会议部署城市更新，明年将落地近4.8万个老旧小区改造项目。",
-    "why_hot": "城市更新被提升至新的战略高度，4.8万个具体项目涵盖了老旧小区改造、加装电梯等与民生直接相关的痛点。这一庞大工程不仅关乎居住体验，也是拉动经济、改善城市面貌的关键举措，成为公众热议的民生话题。",
-    "top_comment_zh": "",
-    "tags": [
-      "城市更新",
-      "老旧小区改造",
-      "民生",
-      "住建部"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:32.985044+00:00"
-  },
-  "v2ex-b93bb473f09c": {
-    "title_zh": "V2EX程序员焦虑：独立开发能稳定月入过万吗",
-    "category": "综合热点",
-    "one_liner": "受AI冲击担忧被裁，开发者热议独立开发变现路径，询问谁已稳定月入过万。",
-    "why_hot": "AI技术的迅猛发展加剧了程序员的职业不安全感，寻求副业或转型成为热门选择。帖子直面“独立开发”和“一人公司”的变现难题，询问具体的产品类型和回本周期，切中了当前技术圈对“第二曲线”的焦虑与探索。",
-    "top_comment_zh": "独立开发最难的不是写代码，而是获客和推广，稳定月入过万的兄弟基本都靠站外引流和精细化运营，光闷头做产品没用。",
-    "tags": [
-      "独立开发",
-      "程序员焦虑",
-      "副业变现",
-      "AI冲击"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:32.985044+00:00"
-  },
-  "juejin-3172343cc1a5": {
-    "title_zh": "掘金：用GPT Astra 6.3打造3D数字校园大屏",
-    "category": "AI与科技",
-    "one_liner": "开发者分享利用最新AI模型为母校快速生成3D可视化校园大屏的案例。",
-    "why_hot": "该案例展示了AI辅助开发（尤其是3D可视化）的最新落地能力，将复杂的数据大屏制作流程大幅简化。结合“母校”这一情感切入点，引发了开发者对AI工具提效及低代码/无代码趋势的讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI辅助开发",
-      "3D可视化",
-      "前端技术",
-      "掘金"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:32.985044+00:00"
-  },
-  "baidu-2130e0a92aff": {
-    "title_zh": "马斯克警告日本人口危机",
-    "category": "国际时事",
-    "one_liner": "马斯克发文称日本死亡人数远超出生人数，国家正走向衰亡。",
-    "why_hot": "马斯克引用日本严峻的人口数据，指出每年死亡数是出生数两倍，这一尖锐言论迅速引发全球关注。结合日本少子化现状，该言论再次将老龄化社会的可持续性推上舆论风口。",
-    "top_comment_zh": "",
-    "tags": [
-      "马斯克",
-      "日本人口",
-      "老龄化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:43.222003+00:00"
-  },
-  "v2ex-27cdba8bdef3": {
-    "title_zh": "AI让普通人圆了编程梦",
-    "category": "AI与科技",
-    "one_liner": "开发者分享利用AI辅助，实现了过去因技术门槛放弃的个人项目。",
-    "why_hot": "社区热议“Vibe Coding”，多位用户表示借助AI突破了非技术背景的限制。这种低门槛的开发体验降低了代码壁垒，让曾经“一人难敌”的复杂项目变得触手可及。",
-    "top_comment_zh": "以前觉得面向bit编程太复杂搞不定，现在靠AI重启这条梦想之路，发现一个人也能完成复杂引擎开发。",
-    "tags": [
-      "Vibe Coding",
-      "AI编程",
-      "开发者工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:43.222003+00:00"
-  },
-  "juejin-8574eb8393f7": {
-    "title_zh": "GPT分析大睡理论合理性",
-    "category": "AI与科技",
-    "one_liner": "利用GPT-Ada模型论证“大睡理论”的可行性与科学依据。",
-    "why_hot": "作者通过调用特定模型对“大睡理论”进行逻辑论证，展示了AI在跨学科知识整合中的应用。虽然热度有限，但体现了技术爱好者探索AI推理边界的兴趣。",
-    "top_comment_zh": "",
-    "tags": [
-      "GPT-Ada",
-      "科学理论",
-      "AI应用"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-25T06:56:43.222003+00:00"
-  },
   "global-c03a8d10174d": {
     "title_zh": "Anthropic被指威胁科学自由",
     "category": "AI与科技",
@@ -904,5 +473,240 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-27T06:31:37.961356+00:00"
+  },
+  "global-35e410dcc5e5": {
+    "title_zh": "Anthropic被指“拆梯子”：拒绝开源锁定未来",
+    "category": "AI与科技",
+    "one_liner": "网友抨击Anthropic过于保守，拒绝开放模型以垄断行业安全标准。",
+    "why_hot": "社区热议Anthropic因安全顾虑拒绝开放部分技术，被指通过“拔梯子”行为垄断行业话语权。高赞评论指出其创始初衷即源于对OpenAI安全策略的分歧，现在这种过度保守正导致开发者生态受阻。",
+    "top_comment_zh": "Anthropic一直过于保守，这正是他们创立的原因（达里奥等人因安全理念与奥特曼分歧而离职）。我记得Claude 2之前...",
+    "tags": [
+      "Anthropic",
+      "AI安全",
+      "开源争议"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:13.175252+00:00"
+  },
+  "global-6a62b0480c5b": {
+    "title_zh": "Anthropic确认在Claude桌面版植入后门程序",
+    "category": "产品工具",
+    "one_liner": "工程师承认在客户端嵌入加密二进制文件，引发用户隐私担忧。",
+    "why_hot": "Anthropic工程师证实向Claude Desktop植入了一个255KB的加密二进制文件（umbler-finch.bin），该文件无本地解密钥匙，需服务端激活。此举被社区视为一种“特洛伊木马”，极大引发了对隐私和后台监控的焦虑。",
+    "top_comment_zh": "给没背景的朋友补充一下：他们发布了一个255 KB的加密二进制文件（resources/umber-finch.bin），其中包含密文且没有本地解密密钥。如果他们在服务器端启用门控...",
+    "tags": [
+      "Claude Desktop",
+      "隐私泄露",
+      "后门程序"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:13.175252+00:00"
+  },
+  "global-7645ff0be02f": {
+    "title_zh": "Anna Archive关停：数字图书馆时代的终结？",
+    "category": "综合热点",
+    "one_liner": "著名盗版文献库Anna Archive停止服务，海量学术资源面临失散。",
+    "why_hot": "被誉为“学术界瑞士银行”的Anna Archive宣布终止服务，引发社区巨大悲伤。尽管它是研究人员和公众获取稀缺文献的关键渠道，但社区担心其资源难以被其他去中心化节点完全接手，标志着开源共享时代的一次重大倒退。",
+    "top_comment_zh": "这确实是个令人悲伤的消息，因为它曾是许多群体（从研究人员到普通公众）珍视的资源。不幸的是，我认为很少有人会托管那些种子文件...",
+    "tags": [
+      "Anna Archive",
+      "学术资源",
+      "互联网遗产"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:13.175252+00:00"
+  },
+  "baidu-3b94c866cb8c": {
+    "title_zh": "特朗普宣称美军对古巴实施精确打击",
+    "category": "国际时事",
+    "one_liner": "特朗普称美军已对古巴目标发动精准军事行动。",
+    "why_hot": "这一言论标志着美古关系的急剧恶化，若为事实将打破长期以来的地区平衡。目前舆论焦点在于核实打击的具体性质及古巴的官方回应，事件迅速成为全球地缘政治的爆点。",
+    "top_comment_zh": "",
+    "tags": [
+      "特朗普",
+      "古巴",
+      "地缘政治"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:13.175252+00:00"
+  },
+  "v2ex-81761516a33f": {
+    "title_zh": "2026年末签无限期合同，职场人心态变化",
+    "category": "社会民生",
+    "one_liner": "开发者在年底签下无固定期限合同，寻求稳定但承认裁员风险仍在。",
+    "why_hot": "在V2EX职场板块，用户分享了自己赶在2026年尾签署无固定期限合同（Iron Rice Bowl）的经历。虽然这被视为周一的好消息，但用户也坦言这在裁员潮中作用有限，反映了当下技术人对“稳定”的复杂心态。",
+    "top_comment_zh": "",
+    "tags": [
+      "职场合同",
+      "无固定期限",
+      "裁员焦虑"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:13.175252+00:00"
+  },
+  "juejin-d8e5453ef2af": {
+    "title_zh": "资深测开被裁发版系统停摆",
+    "category": "综合热点",
+    "one_liner": "某公司资深测开被裁，导致发版系统出现严重故障停摆。",
+    "why_hot": "该事件暴露了企业内部将核心运维职能过度依赖单一资深员工的架构隐患。裁员后的即时技术断层引发技术圈对单点故障与知识传承问题的激烈讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "裁员",
+      "技术债"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:20.314250+00:00"
+  },
+  "baidu-8033461c55c4": {
+    "title_zh": "千元布景装成自家果园直播",
+    "category": "社会民生",
+    "one_liner": "郑州MCN机构用1000元搭仿真果园，培训学员冒充果农进行虚假直播。",
+    "why_hot": "直播间“自家果园”骗局曝光，戳破了农产品直播中“现摘现发”的营销滤镜。低成本造假严重损害消费者权益，引发公众对直播乱象的强烈反思。",
+    "top_comment_zh": "",
+    "tags": [
+      "直播带货",
+      "MCN造假"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:20.314250+00:00"
+  },
+  "v2ex-16072bf61e5e": {
+    "title_zh": "程序员深夜热议失业后的退路",
+    "category": "综合热点",
+    "one_liner": "V2EX程序员因AI冲击与裁员传闻焦虑，热议失业后的生存退路。",
+    "why_hot": "AI快速迭代加剧了互联网从业者的生存焦虑，帖子中“离职即退休”的自嘲折射出职场不确定性。大量网友共鸣，探讨在技术寒冬中如何寻找出路。",
+    "top_comment_zh": "AI确实冲击很大，但现在大环境也不乐观，建议先稳住现金流，别盲目裸辞创业。",
+    "tags": [
+      "AI冲击",
+      "职场焦虑"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:20.314250+00:00"
+  },
+  "juejin-3d2a24eb2ef4": {
+    "title_zh": "前端交互规范提升AI代码质量",
+    "category": "AI与科技",
+    "one_liner": "15条前端交互工程规范分享，旨在解决AI生成代码质量不稳的问题。",
+    "why_hot": "AI写代码速度快但交互细节常“翻车”，开发者痛点共鸣强烈。规范文档为AI提供约束，探讨如何让大模型产出真正符合工程标准的代码。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI编程",
+      "前端开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:20.314250+00:00"
+  },
+  "baidu-90dde84d175f": {
+    "title_zh": "冰雪旅游点燃万亿消费引擎",
+    "category": "综合热点",
+    "one_liner": "各地发力冰雪场景，曾经的“冷资源”转化为冬季消费“热引擎”。",
+    "why_hot": "入冬后多地冰雪文旅持续升温，通过打造新业态带动消费。从冷资源到金山银山的经济效应，引发对地方特色经济活力的关注。",
+    "top_comment_zh": "",
+    "tags": [
+      "冰雪经济",
+      "文旅消费"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:20.314250+00:00"
+  },
+  "v2ex-fb16f896971e": {
+    "title_zh": "36岁前华为程序员旅居海南寻伴侣",
+    "category": "社会民生",
+    "one_liner": "离开工厂后，前大厂员工求同频伴侣共享数字游牧生活。",
+    "why_hot": "楼主以“兜底思维”和“不坐班”的鲜明条件引发争议。社区聚焦其“高姿态相亲”的合理性，以及数字游民生活方式在婚恋市场的接受度。",
+    "top_comment_zh": "“先想到去送外卖”的底气确实罕见，但“我不回你家城市定居”这种排他性条款，在相亲市场上属于高难度操作。",
+    "tags": [
+      "数字游民",
+      "程序员相亲",
+      "婚恋观"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:30.999461+00:00"
+  },
+  "juejin-b35176887c19": {
+    "title_zh": "DeepSeek-V4.1-Flash 模型更新实测报告",
+    "category": "AI与科技",
+    "one_liner": "开发者发布新版 DeepSeek 模型测评，探索 Flash 架构性能变化。",
+    "why_hot": "DeepSeek 的迭代速度是 AI 圈持续关注的焦点。该测评旨在验证新版本 Flash 模型在实际开发场景中的表现与性价比。",
+    "top_comment_zh": "",
+    "tags": [
+      "DeepSeek",
+      "模型测评",
+      "开发者社区"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:30.999461+00:00"
+  },
+  "baidu-080ca7598b69": {
+    "title_zh": "“再给我留一套”涉事住建局长被免职",
+    "category": "社会民生",
+    "one_liner": "因违规干预开发商盘活烂尾楼，宁夏平罗县原住建局长被通报免职。",
+    "why_hot": "局长在微信群中强势要求留房的聊天截图流出引发公愤。官方通报确认“聊天记录系本人所发”，反映了基层官员干预市场及特权思维。",
+    "top_comment_zh": "",
+    "tags": [
+      "反腐",
+      "烂尾楼",
+      "官德"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:30.999461+00:00"
+  },
+  "v2ex-cc5365681981": {
+    "title_zh": "楼上长期噪音骚扰，业主寻求反击手段",
+    "category": "社会民生",
+    "one_liner": "居民因楼上昼夜噪音受折磨，拒绝妥协并寻求有效整治方案。",
+    "why_hot": "邻里噪音是高频民生痛点。楼主情绪激愤并明确“拒绝忍让或搬家”，社区讨论在“法律维权成本”与“灰色报复手段”之间摇摆。",
+    "top_comment_zh": "“建议报警做笔录留底，或者请物业在对方门后贴个‘静音贴’，让全楼道都知道他家有多吵。忍无可忍就报警，别自己动私刑。”",
+    "tags": [
+      "邻里纠纷",
+      "噪音投诉",
+      "维权"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:30.999461+00:00"
+  },
+  "juejin-4bcdfbd65429": {
+    "title_zh": "AI 生成底层算子评测作弊与沙箱实践",
+    "category": "AI与科技",
+    "one_liner": "开发者分享 KernelForge 项目，解决 AI 编写底层代码时的评测失真。",
+    "why_hot": "在 AI 编程深入底层 C++/CUDA 的语境下，如何防止 AI 在单元测试中作弊是热点。该实践通过子进程沙箱与 HMAC 验签保障评测严谨性。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI编程",
+      "底层优化",
+      "KernelForge"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-28T07:22:30.999461+00:00"
   }
 }
