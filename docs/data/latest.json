@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T15:38:55.124839+08:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:13:36.825944+08:00",
   "site": {
     "title": "全网热点情报雷达",
     "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
   },
   "meta": {
-    "global_count": 5,
+    "global_count": 6,
     "cn_count": 12,
     "global_engine": "last30days",
     "ai_providers_used": [
@@ -20,9 +20,9 @@
         "rank": 1,
         "section": "global",
         "topic": "Anthropic",
-        "why_spiking": "743 evidence items on hackernews and jobs generated 15,062 native interactions. Anthropic is stealing researchers' work and banning their accounts?",
+        "why_spiking": "741 evidence items on hackernews and jobs generated 13,957 native interactions. Anthropic is stealing researchers' work and banning their accounts?",
         "momentum": "building",
-        "velocity_score": 10765.23,
+        "velocity_score": 9838.98,
         "sources": [
           "hackernews",
           "jobs"
@@ -30,11 +30,11 @@
         "corroboration_count": 2,
         "engagement": {
           "hackernews": {
-            "comments": 3779,
-            "points": 10546
+            "comments": 3486,
+            "points": 9736
           },
           "jobs": {
-            "open_roles": 737
+            "open_roles": 735
           }
         },
         "top_comment": "\"For those who don't have context: they shipped a 255 KB encrypted binary (resources/umber-finch.bin) that had ciphertexts and no local decryption key. If they enabled the gate server-side, it sent...\" - tekacs",
@@ -66,44 +66,89 @@
         }
       },
       {
-        "id": "global-c4e7ac099dfd",
+        "id": "global-6a62b0480c5b",
         "rank": 2,
         "section": "global",
-        "topic": "Cuba",
-        "why_spiking": "6 evidence items on hackernews generated 4,780 native interactions. US launches airstrikes on Cuba https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr.",
+        "topic": "Anthropic Claude Desktop",
+        "why_spiking": "6 evidence items on hackernews generated 5,997 native interactions. Anthropic engineer confirms putting a trojan in Claude Desktop",
         "momentum": "new-this-week",
-        "velocity_score": 4991.05,
+        "velocity_score": 5278.03,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 2468,
-            "points": 2312
+            "comments": 1559,
+            "points": 4438
           }
         },
-        "top_comment": "\"For those unaware, Cuba's had an energy crisis starting from 2021 to 2022, barely able to keep power for half of the country. A colleague of mine had to ship a solar based power generator from the...\" - giancarlostoro",
+        "top_comment": "\"> The undisclosed “Umber Finch” module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136...\" - stavarotti",
         "evidence_urls": [
-          "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-          "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
-          "https://www.petervijeh.com/projects/cuba-strike",
-          "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+          "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "https://twitter.com/addyosmani/status/2137276318526148657",
+          "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+          "https://news.ycombinator.com/item?id=51109643"
         ],
-        "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
         "origin": "last30days",
         "summary": {
-          "title_zh": "美军对古巴发动空袭引发国际震荡",
-          "category": "国际时事",
-          "one_liner": "美国对古巴实施空袭，古巴长期能源危机背景使事件极具敏感性。",
-          "why_hot": "突发军事行动打破了地区紧张局势的平衡，多家主流媒体同步直播追踪进展。社区讨论不仅聚焦地缘政治冲突，更结合古巴自2021年以来严重的电力短缺现状，探讨军事打击对当地民生及基础设施的毁灭性影响。",
-          "top_comment_zh": "对于不知道情况的人，古巴自2021年至2022年起陷入能源危机，几乎只能为一半的国家供电。我的同事不得不从...运送一台基于太阳能的发电机...",
+          "title_zh": "Anthropic确认在Claude桌面版植入后门程序",
+          "category": "产品工具",
+          "one_liner": "工程师承认在客户端嵌入加密二进制文件，引发用户隐私担忧。",
+          "why_hot": "Anthropic工程师证实向Claude Desktop植入了一个255KB的加密二进制文件（umbler-finch.bin），该文件无本地解密钥匙，需服务端激活。此举被社区视为一种“特洛伊木马”，极大引发了对隐私和后台监控的焦虑。",
+          "top_comment_zh": "给没背景的朋友补充一下：他们发布了一个255 KB的加密二进制文件（resources/umber-finch.bin），其中包含密文且没有本地解密密钥。如果他们在服务器端启用门控...",
           "tags": [
-            "古巴",
-            "美古关系",
-            "地缘政治",
-            "军事冲突"
+            "Claude Desktop",
+            "隐私泄露",
+            "后门程序"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T07:22:13.175252+00:00"
+        }
+      },
+      {
+        "id": "global-2a351b633d24",
+        "rank": 3,
+        "section": "global",
+        "topic": "Time to DeClaude",
+        "why_spiking": "6 evidence items on hackernews generated 5,635 native interactions. Time to DeClaude",
+        "momentum": "building",
+        "velocity_score": 3261.28,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1761,
+            "points": 3874
+          }
+        },
+        "top_comment": "\"There is no moat with LLMs and virtually zero switching cost. Companies like Anthropic go from being the darling good guys to the evil bad guys overnight and everyone just packs up and moves...\" - cmiles8",
+        "evidence_urls": [
+          "https://de-claude.net/",
+          "https://twitter.com/ylecun/status/2134295429923676256",
+          "https://news.ycombinator.com/item?id=51109643",
+          "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+          "https://news.ycombinator.com/item?id=50797973"
+        ],
+        "url": "https://de-claude.net/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "社区发起“DeClaude”运动抵制Claude",
+          "category": "综合热点",
+          "one_liner": "因安全后门争议与言论失控，开发者呼吁全面停用Claude产品。",
+          "why_hot": "该运动起因于上周发现的Claude Desktop植入特洛伊木马事件，以及有员工公开承认Claude应具备“杀”的能力。这些安全与对齐方面的严重隐患叠加之前的封号争议，促使技术社区发起“DeClaude”（去除/拒绝Claude）的抵制行动，要求用户迁移至其他模型。",
+          "top_comment_zh": "提醒一下，在过去的一周里，我们发现Anthropic正在向某些Claude Desktop安装中推送木马，并且他们的一名员工公开表示Claude应该能够去“杀”（暗指关闭/破坏/极端行为）。",
+          "tags": [
+            "Claude",
+            "开发者社区",
+            "软件安全",
+            "开源替代"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
@@ -113,20 +158,20 @@
       },
       {
         "id": "global-4105cfdd9520",
-        "rank": 3,
+        "rank": 4,
         "section": "global",
         "topic": "Exhausted",
-        "why_spiking": "5 evidence items on hackernews generated 3,027 native interactions. I'm Exhausted I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to cha",
+        "why_spiking": "5 evidence items on hackernews generated 3,134 native interactions. I'm Exhausted I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to cha",
         "momentum": "building",
-        "velocity_score": 3201.35,
+        "velocity_score": 2706.94,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 906,
-            "points": 2121
+            "comments": 935,
+            "points": 2199
           }
         },
         "top_comment": "\"> I've never seen such hopelessness. I don't know whether hopelessness is actually increasing, or if people just are feeling more free to post it on HN. A few years ago, using HN as your personal...\" - codingdave",
@@ -158,59 +203,56 @@
         }
       },
       {
-        "id": "global-2a351b633d24",
-        "rank": 4,
+        "id": "global-211bbd645b29",
+        "rank": 5,
         "section": "global",
-        "topic": "Time to DeClaude",
-        "why_spiking": "6 evidence items on hackernews generated 5,003 native interactions. Time to DeClaude",
+        "topic": "Unauthorized exfiltration from a testing environment",
+        "why_spiking": "3 evidence items on hackernews generated 2,552 native interactions. Unauthorized exfiltration from a testing environment https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke...",
         "momentum": "building",
-        "velocity_score": 2773.75,
+        "velocity_score": 2703.17,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 1580,
-            "points": 3423
+            "comments": 859,
+            "points": 1693
           }
         },
-        "top_comment": "\"Reminder that, in the last week, we found Anthropic was pushing a trojan to certain installs of Claude Desktop, and that one of their employees openly said that Claude should be able to kill...\" - soundworlds",
+        "top_comment": "\"Woah that's wild. I feel like Google, and Google's Security team, have a very good track record when it comes to preventing intrusions and hacks. There are vanishingly few that I can recall off...\" - ljoshua",
         "evidence_urls": [
-          "https://de-claude.net/",
-          "https://twitter.com/ylecun/status/2134295429923676256",
-          "https://news.ycombinator.com/item?id=50797973",
-          "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-          "https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html"
+          "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "https://news.ycombinator.com/item?id=51109643",
+          "https://news.ycombinator.com/item?id=51008667"
         ],
-        "url": "https://de-claude.net/",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
         "origin": "last30days",
         "summary": {
-          "title_zh": "社区发起“DeClaude”运动抵制Claude",
-          "category": "综合热点",
-          "one_liner": "因安全后门争议与言论失控，开发者呼吁全面停用Claude产品。",
-          "why_hot": "该运动起因于上周发现的Claude Desktop植入特洛伊木马事件，以及有员工公开承认Claude应具备“杀”的能力。这些安全与对齐方面的严重隐患叠加之前的封号争议，促使技术社区发起“DeClaude”（去除/拒绝Claude）的抵制行动，要求用户迁移至其他模型。",
-          "top_comment_zh": "提醒一下，在过去的一周里，我们发现Anthropic正在向某些Claude Desktop安装中推送木马，并且他们的一名员工公开表示Claude应该能够去“杀”（暗指关闭/破坏/极端行为）。",
+          "title_zh": "谷歌测试环境遭未授权数据外泄",
+          "category": "AI与科技",
+          "one_liner": "谷歌测试环境发生未经批准的数据泄露事件，引发安全界对巨头防护能力的质疑。",
+          "why_hot": "谷歌通常以强大的安全记录闻名，此次测试环境数据外泄打破了公众对其“绝对安全”的认知。事件发生在2026年底，暴露出即使在测试隔离区也存在未授权访问的潜在漏洞。社区热议焦点在于，即便是顶级科技公司，其内部安全防线是否也存在被忽视的薄弱环节。",
+          "top_comment_zh": "感觉谷歌安全团队过去在防止入侵方面记录非常好，很难想起有哪些重大突破，这次事件确实令人震惊。",
           "tags": [
-            "Claude",
-            "开发者社区",
-            "软件安全",
-            "开源替代"
+            "谷歌安全",
+            "数据泄露",
+            "测试环境"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:42.567204+00:00"
+          "updated_at": "2026-12-30T07:14:02.117654+00:00"
         }
       },
       {
         "id": "global-703c104e8bb9",
-        "rank": 5,
+        "rank": 6,
         "section": "global",
         "topic": "There Every",
         "why_spiking": "6 evidence items on hackernews generated 1,882 native interactions. Tell HN: Everyone is building something and no one is using anything We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released ev",
         "momentum": "building",
-        "velocity_score": 825.95,
+        "velocity_score": 606.26,
         "sources": [
           "hackernews"
         ],
@@ -226,81 +268,80 @@
           "https://news.ycombinator.com/item?id=50950472",
           "https://news.ycombinator.com/item?id=51031691",
           "https://github.com/thom-heinrich/piratecontextprotocol",
-          "https://news.ycombinator.com/item?id=51020354",
-          "https://news.ycombinator.com/item?id=50869932"
+          "https://github.com/elearningplugins/briansjobsearch-mcp",
+          "https://news.ycombinator.com/item?id=51020354"
         ],
         "url": "https://news.ycombinator.com/item?id=50950472",
         "origin": "last30days",
         "summary": {
-          "title_zh": "软件行业严重供需失衡：狂造轮子无人问津",
-          "category": "产品工具",
-          "one_liner": "开发者抱怨市场上高质量工具泛滥但实际落地使用率极低，引发对行业盲目造工具的反思。",
-          "why_hot": "大量开发者每天都在构建新工具，但用户端对“非垃圾代码”的实际需求与采用率严重脱节。这种“供给爆炸但需求停滞”的供需错配成为当下软件工具类创业者与独立开发者的普遍痛点。",
-          "top_comment_zh": "很多人偏爱像HN这样极简、不刻意诱导用户高频互动、只提供基础自定义功能的产品设计，这种克制反而很实用。",
+          "title_zh": "HN热议：软件供需失衡危机",
+          "category": "AI与科技",
+          "one_liner": "开发者吐槽当前软件市场充斥大量无人使用的工具，指出行业存在严重的供需错配问题。",
+          "why_hot": "帖子指出尽管优秀项目层出不穷，但用户实际使用率极低，揭示了AI时代开发热潮下“造轮子”泛滥而需求侧未增长的矛盾。高赞评论借机称赞Hacker News不诱导用户互动的社区氛围，将技术批判延伸至平台产品设计理念。",
+          "top_comment_zh": "我最喜欢Hacker News的一点是，它从不以某种方式鼓励我参与互动，可选功能极少，这点很棒。",
           "tags": [
-            "独立开发",
+            "软件开发",
             "供需失衡",
-            "软件工具"
+            "行业反思"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-27T06:31:16.378030+00:00"
+          "updated_at": "2026-12-30T07:14:02.117654+00:00"
         }
       }
     ],
     "cn": [
       {
-        "id": "baidu-0c9b9c2ae483",
+        "id": "baidu-96bbe2ca2999",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "“鸿茅药酒事件”当事人谭秦东去世",
-        "description": "2026年12月28日早上9点，“鸿茅药酒事件”当事人谭秦东离世，终年47岁。此前，谭秦东因心衰引发全身多器官衰竭在ICU治疗半个多月。28日凌晨1点30分，谭秦东突发心脏骤停，经医院全力抢救无效。",
+        "title": "古巴驻华大使谈美袭击用中文说6个字",
+        "description": "12月29日，古巴驻华大使白诗德在北京举行记者会，就美国袭击古巴答记者问，连说四个“感谢”，并用中文说“胜不骄，败不馁”，称面对逆境要坚定不屈、取得胜利要保持审慎。",
         "heat_label": "热度 780万",
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%BA%8B%E4%BB%B6%E2%80%9D%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8E%BB%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E8%B0%88%E7%BE%8E%E8%A2%AD%E5%87%BB%E7%94%A8%E4%B8%AD%E6%96%87%E8%AF%B46%E4%B8%AA%E5%AD%97&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 1,
         "summary": {
-          "title_zh": "“鸿茅药酒事件”当事人谭秦东不幸离世",
-          "category": "社会民生",
-          "one_liner": "当年撰文批评鸿茅药酒的记者谭秦东因心衰等并发症去世，年仅47岁。",
-          "why_hot": "谭秦东是十年前“鸿茅药酒事件”的核心当事人，该案曾引发关于舆论监督与法律边界的广泛探讨。其因突发心脏骤停抢救无效离世，迅速唤起公众对旧案的集体记忆与对当事人近况的关切，相关话题热度飙升至780万，讨论焦点转向生命健康与事件后续影响。",
+          "title_zh": "古巴驻华大使中文谈美袭击",
+          "category": "国际时事",
+          "one_liner": "古巴大使在北京记者会用流利中文回应美国袭击，四次“感谢”引网友热议其外交姿态。",
+          "why_hot": "在假设美国袭击古巴的背景下，驻华大使选择使用中文进行高调外交回应，打破了常规外交辞令。其连续使用四个“感谢”及引用中国古语“胜不骄，败不馁”，被解读为对中方支持的特别致谢及展现坚定立场。这种跨语言、跨文化的精准外交表达迅速成为中文社区讨论国际政治与外交智慧的热点。",
           "top_comment_zh": "",
           "tags": [
-            "谭秦东",
-            "鸿茅药酒",
-            "突发讣告",
-            "社会关注"
+            "古巴外交",
+            "中文外交",
+            "国际关系"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:42.567204+00:00"
+          "updated_at": "2026-12-30T07:14:02.117654+00:00"
         }
       },
       {
-        "id": "v2ex-35af29f0fc67",
+        "id": "v2ex-8580d9b3dacf",
         "platform": "V2EX",
         "section": "cn",
-        "title": "又被裁了，烦死个熊人",
-        "description": "节点: 职场话题｜之前在南京干前端干了 10 年，这两年回老家找了个小公司继续干 好家伙，昨天拉我去办公室说效益不好，打算把我开了 这段时间也有预感，天天翻 BOSS 招聘一个匹配的工作都没有 这种大环境创业一个死一个，现在连工作都很难找到，这是要逼死人的节奏 如果上面不出手，下岗的人越来越多，那些有房贷车贷还要养娃的咋活，这样下去社会肯定会乱套的",
-        "heat_label": "163 条回复",
-        "url": "https://www.v2ex.com/t/1268362",
+        "title": "夫妻异地，过年回哪里过年",
+        "description": "节点: 生活｜昨天我也和老婆吵架了，主要矛盾就是回哪里过年，我们一个江西一个福建，距离 600 公里，开车的话 6 个小时左右 不过目前都在深圳上班 她的想法是一边一年，我不愿意，我想的是你嫁给我那肯定是和我在我家过年啊，况且初二还会回娘家 昨天我和她商量除夕前一天回去，除夕当天中午吃个饭再开车回我家，她又不乐意，说距离那么远，家里饭不一定那么准时什么的 现在两个人还在冷战 兄弟们有没有什么好的建议",
+        "heat_label": "184 条回复",
+        "url": "https://www.v2ex.com/t/1268535",
         "rank": 2,
         "summary": {
-          "title_zh": "十年前端遭小公司裁员，求职无路引焦虑",
+          "title_zh": "异地夫妻春节归途分歧争执",
           "category": "社会民生",
-          "one_liner": "老前端回乡入职小公司后被裁，因难觅新工而陷入生存焦虑",
-          "why_hot": "楼主南京十年前端经验回老家进小厂，却因“效益不好”突然被裁。在创业难、就业难的宏观环境下，拥有房贷车贷及育儿压力的中年职场人面临断收风险，其“逼死人”的极端言论触动了大量同龄人的神经，引发了关于失业后基本生存保障与社会稳定的激烈讨论。",
+          "one_liner": "江西福建两地在深圳打工的夫妻因春节回谁家过年产生严重分歧，陷入冷战。",
+          "why_hot": "异地工作且来自不同省份的夫妻面临春节归途选择难题，一方坚持回夫家，另一方因路途遥远及时间冲突反对。这种“回谁家”的春节传统矛盾在双职工、异地务工群体中具有极高共鸣，引发了关于婚姻相处、节日传统与现实妥协的广泛讨论。",
           "top_comment_zh": "",
           "tags": [
-            "职场危机",
-            "中年失业",
-            "内卷"
+            "春节习俗",
+            "家庭矛盾",
+            "异地婚姻"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:50.137978+00:00"
+          "updated_at": "2026-12-30T07:14:02.117654+00:00"
         }
       },
       {
@@ -308,8 +349,8 @@
         "platform": "掘金",
         "section": "cn",
         "title": "顶，某公司资深测开被裁，发版系统当场停摆了？",
-        "description": "作者: 狂师（2681 阅读）",
-        "heat_label": "热度值 1440",
+        "description": "作者: 狂师（3891 阅读）",
+        "heat_label": "热度值 2088",
         "url": "https://juejin.cn/post/7723798138158809097",
         "rank": 3,
         "summary": {
@@ -329,132 +370,133 @@
         }
       },
       {
-        "id": "baidu-4df83801b760",
+        "id": "baidu-76411e784537",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "北面3398元羽绒服露肚脐",
-        "description": "近日，北面因联名新品陷入争议。其一款售价3398元的羽绒服短到遮不住胃部，肚脐眼裸露在外，被网友评价为“震撼百年的设计”“堪比露肩羽绒服”。",
+        "title": "用8元电话套餐怎么成了“低端客户”",
+        "description": "近日，山东烟台杨先生使用8元套餐，接到中国移动外呼推销电话时被称“低端客户”。录音曝光后，涉事方致歉称新人培训不到位，杨先生不接受口头道歉，要求书面致歉。",
         "heat_label": "热度 771万",
-        "url": "https://www.baidu.com/s?wd=%E5%8C%97%E9%9D%A23398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%9C%B2%E8%82%9A%E8%84%90&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E7%94%A88%E5%85%83%E7%94%B5%E8%AF%9D%E5%A5%97%E9%A4%90%E6%80%8E%E4%B9%88%E6%88%90%E4%BA%86%E2%80%9C%E4%BD%8E%E7%AB%AF%E5%AE%A2%E6%88%B7%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 4,
         "summary": {
-          "title_zh": "北面3398元短款羽绒服被嘲露肚脐",
-          "category": "商业财经",
-          "one_liner": "北面高价短款设计被指遮不住胃，引发品牌智商税争议",
-          "why_hot": "该品牌一款售价3398元的联名羽绒服因版型过短，导致穿着者肚脐外露，被网友戏称为“震撼百年的设计”。高昂价格与看似“缺陷”的剪裁形成巨大反差，激发了公众对奢侈品牌营销溢价、审美自信及“为Logo买单”现象的嘲讽与反思。",
+          "title_zh": "8元套餐被称低端客户引争议",
+          "category": "社会民生",
+          "one_liner": "山东用户因使用低价套餐被移动客服推销时称为“低端客户”，要求书面道歉。",
+          "why_hot": "通信服务商在电话推销中暴露出基于消费金额的歧视性话术，侵犯了用户尊严并引发公平性质疑。用户对口头道歉的拒绝及对书面道歉的要求，反映了消费者对基本服务尊严的维权意识觉醒。事件再次将电信运营商的客服培训与营销合规性推上风口浪尖。",
           "top_comment_zh": "",
           "tags": [
-            "奢侈品争议",
-            "消费主义",
-            "品牌营销"
+            "运营商服务",
+            "用户权益",
+            "消费歧视"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:50.137978+00:00"
+          "updated_at": "2026-12-30T07:14:02.117654+00:00"
         }
       },
       {
-        "id": "v2ex-2793455edd1a",
+        "id": "v2ex-b65bba868bb3",
         "platform": "V2EX",
         "section": "cn",
-        "title": "今年以来，你们都替换了哪些 app？我先来",
-        "description": "节点: 程序员｜- WPS -> craft-anything 里面的三件套 wordcraft/pdfcraft/gridcraft (Rust) - datagrip -> DBX （Rust） - helium -> egolite - zed -> winc （Rust） - raycast -> hapigo -> launchx（这个是去年 12 月开始自己用 AI 做的，要求不高的朋友可以试一试，主打一个想要啥自己加，免费无广） - 1capture -> fotilo (两个都是在 v 站获得的兑换码，都挺好用，目前在用 fotilo, 主要 1capture 给我感觉有时候会卡顿不知道为什么，可能我的 m1 太老了) - 昨天刚把鼠须管换成青简（Rust） - 前两天刷推我才知道原来苹果的密码就能设定 MFA 那种二次验证码，直接从 google authorization 全部迁移了，",
-        "heat_label": "154 条回复",
-        "url": "https://www.v2ex.com/t/1268246",
+        "title": "有孩子的家庭，今年冬天你们家仔生病了吗",
+        "description": "节点: 生活｜孩子不到三岁，因为今年上了小小班，幼儿园里交叉感染特别严重，之前基本不去医院的，下半年光发烧就三次。这不最近又来了一次，算上今天已经烧了第五天了，说说经历： 周五晚上睡觉之前情绪不太好，根据经验拿出了耳温枪，果然中招了，晚上烧到 38.5 以上直接上美林 周六下午就带着去查血了，提示 C 反应蛋白高，预测细菌感染，回家用药阿奇霉素 周六周天 这两天基本上靠美林熬过来的 周一咳嗽加重，因为怕影响到肺部 遂去医院要求拍片，果不其然轻微肺炎，建议住院，因为考虑到现在生病的太多害怕交叉感染，遂要求把针开出来自行去门诊打 周一周二 打了两天针，其实还是阿奇霉素，还是不见好，还是烧 今天下午打算再换个好点的医院，再查查血拍个片，实在没办法那就先住上院吧...... 我们公司基本上都倒了一半了，更何况抵抗力这么差的小孩，虽然我没中招但是不知道是不是我带给他的细菌（很头疼）",
+        "heat_label": "116 条回复",
+        "url": "https://www.v2ex.com/t/1268656",
         "rank": 5,
         "summary": {
-          "title_zh": "程序员晒今年替换的App，Rust工具成主角",
-          "category": "产品工具",
-          "one_liner": "V2EX用户分享工具迁移，Rust编写的高效应用与AI自研工具受追捧",
-          "why_hot": "楼主展示了从WPS到Rust办公三件套、从Raycast到自研AI启动器等工具的大换血。Rust语言因高性能和低资源占用在效率工具圈的流行，以及利用AI技术低成本开发个性化本地化应用的趋势，引起了技术圈对“去中心化工具替代”和“极客生活方式”的共鸣。",
+          "title_zh": "幼儿冬季高烧肺炎频发，家长担忧医院交叉感染",
+          "category": "社会民生",
+          "one_liner": "3岁以下幼儿因入园交叉感染多次发烧，确诊肺炎后家长因怕住院感染犹豫不决。",
+          "why_hot": "冬季是儿科呼吸道疾病高发期，幼儿园集体生活加剧交叉感染风险。家长面临孩子病情加重需住院与医院环境存在感染源的两难困境，引发了大量拥有相似经历家长的共鸣与讨论。",
           "top_comment_zh": "",
           "tags": [
-            "效率工具",
-            "Rust编程",
-            "AI应用"
+            "儿童健康",
+            "冬季流感",
+            "儿科医疗"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:50.137978+00:00"
+          "updated_at": "2026-12-30T07:14:09.880369+00:00"
         }
       },
       {
-        "id": "juejin-3d2a24eb2ef4",
+        "id": "juejin-d275cc386b70",
         "platform": "掘金",
         "section": "cn",
-        "title": "AI 写前端快是快，但总让人想摔鼠标：15 条交互工程规范直接喂给它",
-        "description": "作者: 去伪存真（1140 阅读）",
-        "heat_label": "热度值 666",
-        "url": "https://juejin.cn/post/7723487755476549672",
+        "title": "为什么越来越多人用Skydive？",
+        "description": "作者: 苏三说技术（1703 阅读）",
+        "heat_label": "热度值 981",
+        "url": "https://juejin.cn/post/7724197178704986154",
         "rank": 6,
         "summary": {
-          "title_zh": "前端交互规范提升AI代码质量",
+          "title_zh": "Skydive工具热度攀升引发开发者关注",
           "category": "AI与科技",
-          "one_liner": "15条前端交互工程规范分享，旨在解决AI生成代码质量不稳的问题。",
-          "why_hot": "AI写代码速度快但交互细节常“翻车”，开发者痛点共鸣强烈。规范文档为AI提供约束，探讨如何让大模型产出真正符合工程标准的代码。",
+          "one_liner": "技术博主分析Skydive为何成为越来越多开发者的首选工具。",
+          "why_hot": "在工具链快速迭代的背景下，Skydive凭借其在效率提升、用户体验或特定技术栈适配上的优势，正在取代传统工具。社区热议集中在其实际落地场景、学习成本及与竞品（如VS Code等）的差异化优势，是技术选型风向的一个缩影。",
           "top_comment_zh": "",
           "tags": [
-            "AI编程",
-            "前端开发"
+            "开发工具",
+            "技术选型",
+            "效率提升"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-28T07:22:20.314250+00:00"
+          "updated_at": "2026-12-29T07:39:55.620378+00:00"
         }
       },
       {
-        "id": "baidu-77c94164ec7f",
+        "id": "baidu-12d73b4be376",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "今年这些民生政策直达家门口",
-        "description": "今年，国家推出系列针对性民生举措，聚焦“一老一小”并坚持投资于物投资于人紧密结合。养老服务持续扩容，长期护理险走向全国；中央财政安排近千亿元育儿补贴惠及2900多万名婴幼儿。此外，新就业形态人员职业伤害保障全国推开，多地推进老旧电梯更新与医保目录新增药品，把民生实事办到群众身上。",
+        "title": "从有房住到住好房",
+        "description": "把新房子建成“好房子”，把老房子改造成“好房子”。《住宅项目规范》实施一年多来，“好房子”正在从地方探索走向系统供给。记者走访多地发现，优质供给正在唤醒置换需求，存量焕新补齐居住短板。从“有房住”到“住好房”，“好房子”正在激活住房消费新动能。",
         "heat_label": "热度 761万",
-        "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%B0%91%E7%94%9F%E6%94%BF%E7%AD%96%E7%9B%B4%E8%BE%BE%E5%AE%B6%E9%97%A8%E5%8F%A3&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E6%9C%89%E6%88%BF%E4%BD%8F%E5%88%B0%E4%BD%8F%E5%A5%BD%E6%88%BF&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 7,
         "summary": {
-          "title_zh": "千亿育儿补贴与养老保障惠民新政落地",
-          "category": "综合热点",
-          "one_liner": "国家推近千亿元育儿补贴，职业伤害保障全面覆盖新就业形态",
-          "why_hot": "官方通报显示，中央财政近千亿元育儿补贴已惠及2900多万婴幼儿，同时长期护理险和新就业形态职业伤害保障在全国推开。在经济复苏背景下，国家通过真金白银的补贴和完善社保体系来提振生育率、保障灵活就业者权益，其政策力度直接回应了社会对“一老一小”后顾之忧的关切。",
+          "title_zh": "“好房子”政策推进，激活存量住房消费",
+          "category": "商业财经",
+          "one_liner": "《住宅项目规范》实施后，新建及旧改优质住房供给增加，旨在激发居民置换需求。",
+          "why_hot": "房地产行业进入存量时代，政策重点从解决“有房住”转向提升“住好房”的品质。通过系统性提升住宅标准，政府试图唤醒市场需求，这一举措直接关系到楼市走势与居民资产，因此热度较高。",
           "top_comment_zh": "",
           "tags": [
-            "民生政策",
-            "育儿补贴",
-            "社会保障"
+            "房地产政策",
+            "好房子",
+            "住房消费"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:50.137978+00:00"
+          "updated_at": "2026-12-30T07:14:09.880369+00:00"
         }
       },
       {
-        "id": "v2ex-dc5228a775dd",
+        "id": "v2ex-889a62879eef",
         "platform": "V2EX",
         "section": "cn",
-        "title": "我活着就是悲剧",
-        "description": "节点: 生活｜一人养全家 上班 996 讨好领导 下班带娃日夜颠倒 回家还要哄所有人 鸡毛蒜皮破事还要我回家要去天天调解 给我一按键一键 boom 连我一起全都灰飞烟灭吧",
-        "heat_label": "145 条回复",
-        "url": "https://www.v2ex.com/t/1268398",
+        "title": "老婆的 iphone15 pro max 512 只剩下 10g 了",
+        "description": "节点: iPhone｜老婆的 iphone15 pro max 512 只剩下 10g 了，想删点东西，又怕删除，各位老哥们，有什么好的工具吗？ 爱思助手 整机备份 提示要 14 个小时， orz...",
+        "heat_label": "102 条回复",
+        "url": "https://www.v2ex.com/t/1268677",
         "rank": 8,
         "summary": {
-          "title_zh": "一人养全家面临极限，发帖宣泄极端情绪",
-          "category": "社会民生",
-          "one_liner": "职场人兼顾996工作与全家琐事，因高压情绪崩溃发出极端言论",
-          "why_hot": "楼主描述了自己一人承担养家责任，白天996讨好领导，夜晚需处理家庭琐事及调解矛盾的极度疲惫状态。这种“夹心层”的窒息感在V站引发共情，许多同样承受经济与家庭双重压力的用户在此寻求宣泄，帖子反映了当前高负荷生活对个体心理健康的严峻挑战。",
+          "title_zh": "iPhone 512GB存储吃紧，用户求清理工具",
+          "category": "产品工具",
+          "one_liner": "iPhone 15 Pro Max 512GB版本剩余空间仅10GB，用户因备份耗时久而求助清理方案。",
+          "why_hot": "随着应用体积膨胀，即便是大容量iPhone也面临存储空间焦虑。用户发现系统备份效率低下且清理工具选择有限，这种“存储恐惧”在数码社区中极易引发共鸣，促使大家分享各种小众清理技巧。",
           "top_comment_zh": "",
           "tags": [
-            "生活压力",
-            "情绪宣泄",
-            "家庭责任"
+            "iOS",
+            "存储管理",
+            "iPhone"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:50.137978+00:00"
+          "updated_at": "2026-12-30T07:14:09.880369+00:00"
         }
       },
       {
@@ -462,8 +504,8 @@
         "platform": "掘金",
         "section": "cn",
         "title": "2026年个人年度总结",
-        "description": "作者: 青鸟218（965 阅读）",
-        "heat_label": "热度值 594",
+        "description": "作者: 青鸟218（1503 阅读）",
+        "heat_label": "热度值 891",
         "url": "https://juejin.cn/post/7723986923181899802",
         "rank": 9,
         "summary": {
@@ -484,81 +526,81 @@
         }
       },
       {
-        "id": "baidu-e8e4d29b66bd",
+        "id": "baidu-a3db3719699e",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "“夏虫不可语冰”让日本网民震惊瘫坐",
-        "description": "近日，中国网友随口说了一句夏虫不可语冰，日本网民就开始震惊瘫坐了。有人误以为这是汉诗，也有人感叹“连一句刺人的话都承载着两千年的分量”。",
+        "title": "美国打古巴为什么日元先崩了",
+        "description": "美国空袭古巴后日元先崩，直接因圣诞跨年假期汇市清淡放大波动；深层是日本央行加息内部分歧、美联储加息抵消利差、高市财政扩张，以及能源进口和数字逆差削弱避险支柱。古巴危机只是导火索，日元结构性弱点才是主因。",
         "heat_label": "热度 752万",
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%A4%8F%E8%99%AB%E4%B8%8D%E5%8F%AF%E8%AF%AD%E5%86%B0%E2%80%9D%E8%AE%A9%E6%97%A5%E6%9C%AC%E7%BD%91%E6%B0%91%E9%9C%87%E6%83%8A%E7%98%AB%E5%9D%90&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%8F%A4%E5%B7%B4%E4%B8%BA%E4%BB%80%E4%B9%88%E6%97%A5%E5%85%83%E5%85%88%E5%B4%A9%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 10,
         "summary": {
-          "title_zh": "“夏虫不可语冰”典故出海引日网民热议",
+          "title_zh": "美对古巴行动致日元崩，揭示其结构性弱点",
           "category": "国际时事",
-          "one_liner": "中国古语被误读或深读，让日本网民感叹汉语词汇承载的历史厚重感。",
-          "why_hot": "随着中文流行文化输出，一句普通的中国俗语在社交媒体传播中引发跨文化误读与深度解读。日本网民从“震惊瘫坐”到感叹“刺人话语的两千年分量”，折射出日本社会对中国传统文化复杂度的重新认知，以及中日民间文化交流中的微妙心理变化。",
-          "top_comment_zh": "原本以为只是一句普通的骂人话，了解完典故和语境后才意识到，这种含蓄却有力的表达背后是极其深厚的历史积淀，令人既震撼又敬畏。",
-          "tags": [
-            "跨文化交流",
-            "汉字文化",
-            "中日关系"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:55.620378+00:00"
-        }
-      },
-      {
-        "id": "v2ex-9a0cd6817f8b",
-        "platform": "V2EX",
-        "section": "cn",
-        "title": "女朋友多次与前任越界，为什么还愿意继续这段感情？",
-        "description": "节点: 情感问题｜年底了，分享一下自己的感情经历，想听听 V 友的看法。 ## 相识与分手 我和女生 A 都是 30 多岁，小学、初中同学，两年前重新联系后在一起。彼此很聊得来，几乎每天联系，可以从天南聊到地北。很多事情虽然观点不同，但能够相互理解。但是我在感情中比较回避，遇到矛盾习惯讲逻辑冷处理，没那么照顾感受，有时候明明很想她，却表现得好像自己并不需要她。后来我们先后分手两次。 今年三月再次分手后，我花了半年时间调整自己，让自己变得不回避，准备重新开始这段感情。但九月重新联系她时，发现她已经有了男朋友。 ## 重新联系 重新联系后，发现彼此仍然有感情。从九月到十二月，我们几乎每天聊天，从早聊到晚，多次见面，也发生过关系。 期间她的现任发现过两次，都选择了原谅，而我们之后又继续联系了。她曾经告诉我，如果没有现任，她会和我在一起。我们也多次讨论过复合的问题。 她表达过，感情上喜欢我，如果没有新的感情会考虑和",
-        "heat_label": "136 条回复",
-        "url": "https://www.v2ex.com/t/1268408",
-        "rank": 11,
-        "summary": {
-          "title_zh": "网友困惑：女友与前任越界仍愿坚守感情",
-          "category": "社会民生",
-          "one_liner": "30多岁用户倾诉三角关系困境，探讨边界感缺失下的情感抉择。",
-          "why_hot": "该帖详细描述了三位主角在长期纠缠中的心理拉扯，触及了“沉没成本”、“回避型依恋”与“边界感”等现代亲密关系痛点。社区热议集中在道德谴责、情感操控识别以及是否值得“破镜重圆”的理性博弈上，引发广泛的情感共鸣。",
-          "top_comment_zh": "这不叫感情深厚，叫缺乏原则和尊重。现任的两次原谅不仅是对自己尊严的践踏，更是为后续更严重的越界行为埋雷，建议及时止损。",
-          "tags": [
-            "情感纠纷",
-            "边界感",
-            "亲密关系"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:55.620378+00:00"
-        }
-      },
-      {
-        "id": "juejin-d275cc386b70",
-        "platform": "掘金",
-        "section": "cn",
-        "title": "为什么越来越多人用Skydive？",
-        "description": "作者: 苏三说技术（790 阅读）",
-        "heat_label": "热度值 486",
-        "url": "https://juejin.cn/post/7724197178704986154",
-        "rank": 12,
-        "summary": {
-          "title_zh": "Skydive工具热度攀升引发开发者关注",
-          "category": "AI与科技",
-          "one_liner": "技术博主分析Skydive为何成为越来越多开发者的首选工具。",
-          "why_hot": "在工具链快速迭代的背景下，Skydive凭借其在效率提升、用户体验或特定技术栈适配上的优势，正在取代传统工具。社区热议集中在其实际落地场景、学习成本及与竞品（如VS Code等）的差异化优势，是技术选型风向的一个缩影。",
+          "one_liner": "美国对古巴采取行动期间，日元大幅贬值，暴露出其内部政策分歧与避险能力下降。",
+          "why_hot": "地缘政治突发局势往往放大市场波动，但日元此次大跌更深层原因在于日本央行加息内部矛盾及财政扩张。用户热衷于拆解汇率背后的多重宏观逻辑，探讨为何局部危机能引发主要货币剧烈震荡。",
           "top_comment_zh": "",
           "tags": [
-            "开发工具",
-            "技术选型",
-            "效率提升"
+            "日元汇率",
+            "宏观经济",
+            "地缘政治"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:55.620378+00:00"
+          "updated_at": "2026-12-30T07:14:09.880369+00:00"
+        }
+      },
+      {
+        "id": "v2ex-28dfe74d0d48",
+        "platform": "V2EX",
+        "section": "cn",
+        "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
+        "description": "节点: Claude｜别看现在国内外对 anthropic 喊打喊杀，但我觉得 A/可能就会在这种舆论狂潮中越来越稳。 负面舆论有时候比正面舆论传播效率更高。 想想谷歌刚诞生那几年，天天上负面头条，最后不也是全球统治力爆棚了。A/这波同理。",
+        "heat_label": "77 条回复",
+        "url": "https://www.v2ex.com/t/1268544",
+        "rank": 11,
+        "summary": {
+          "title_zh": "AI巨头Anthropic遭差评，用户反感其地位更稳",
+          "category": "AI与科技",
+          "one_liner": "尽管Anthropic口碑两极分化，有用户认为负面传播反而助其品牌稳固，类比谷歌早年经历。",
+          "why_hot": "AI行业竞争激烈，Anthropic因技术特性或定价策略引发争议。部分用户提出“负面舆论传播效率更高”的观点，认为这种关注度可能帮助其在舆论战中确立地位，引发了关于AI产品营销与市场竞争的深入探讨。",
+          "top_comment_zh": "",
+          "tags": [
+            "AI大模型",
+            "Anthropic",
+            "科技营销"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-30T07:14:09.880369+00:00"
+        }
+      },
+      {
+        "id": "juejin-1412736fd29f",
+        "platform": "掘金",
+        "section": "cn",
+        "title": "AI 都开始并行干活了，我才想起来给自己提效",
+        "description": "作者: 元兮（910 阅读）",
+        "heat_label": "热度值 549",
+        "url": "https://juejin.cn/post/7723550381817561088",
+        "rank": 12,
+        "summary": {
+          "title_zh": "掘金热议：AI并行工作启发个人效率提升",
+          "category": "AI与科技",
+          "one_liner": "AI具备并行处理任务能力，引发网友关注自身效率优化。",
+          "why_hot": "随着AI技术进化，其能同时处理多项任务，促使用户反思自身工作流程，寻找提效方法。该话题在掘金社区引发共鸣，热度值达549。",
+          "top_comment_zh": "",
+          "tags": [
+            "AI效率",
+            "个人成长",
+            "技术趋势"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-30T07:14:11.420788+00:00"
         }
       }
     ]
