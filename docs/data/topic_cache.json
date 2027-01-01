@@ -1,239 +1,4 @@
 {
-  "global-35e410dcc5e5": {
-    "title_zh": "Anthropic被指“拆梯子”：拒绝开源锁定未来",
-    "category": "AI与科技",
-    "one_liner": "网友抨击Anthropic过于保守，拒绝开放模型以垄断行业安全标准。",
-    "why_hot": "社区热议Anthropic因安全顾虑拒绝开放部分技术，被指通过“拔梯子”行为垄断行业话语权。高赞评论指出其创始初衷即源于对OpenAI安全策略的分歧，现在这种过度保守正导致开发者生态受阻。",
-    "top_comment_zh": "Anthropic一直过于保守，这正是他们创立的原因（达里奥等人因安全理念与奥特曼分歧而离职）。我记得Claude 2之前...",
-    "tags": [
-      "Anthropic",
-      "AI安全",
-      "开源争议"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:13.175252+00:00"
-  },
-  "global-6a62b0480c5b": {
-    "title_zh": "Anthropic确认在Claude桌面版植入后门程序",
-    "category": "产品工具",
-    "one_liner": "工程师承认在客户端嵌入加密二进制文件，引发用户隐私担忧。",
-    "why_hot": "Anthropic工程师证实向Claude Desktop植入了一个255KB的加密二进制文件（umbler-finch.bin），该文件无本地解密钥匙，需服务端激活。此举被社区视为一种“特洛伊木马”，极大引发了对隐私和后台监控的焦虑。",
-    "top_comment_zh": "给没背景的朋友补充一下：他们发布了一个255 KB的加密二进制文件（resources/umber-finch.bin），其中包含密文且没有本地解密密钥。如果他们在服务器端启用门控...",
-    "tags": [
-      "Claude Desktop",
-      "隐私泄露",
-      "后门程序"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:13.175252+00:00"
-  },
-  "global-7645ff0be02f": {
-    "title_zh": "Anna Archive关停：数字图书馆时代的终结？",
-    "category": "综合热点",
-    "one_liner": "著名盗版文献库Anna Archive停止服务，海量学术资源面临失散。",
-    "why_hot": "被誉为“学术界瑞士银行”的Anna Archive宣布终止服务，引发社区巨大悲伤。尽管它是研究人员和公众获取稀缺文献的关键渠道，但社区担心其资源难以被其他去中心化节点完全接手，标志着开源共享时代的一次重大倒退。",
-    "top_comment_zh": "这确实是个令人悲伤的消息，因为它曾是许多群体（从研究人员到普通公众）珍视的资源。不幸的是，我认为很少有人会托管那些种子文件...",
-    "tags": [
-      "Anna Archive",
-      "学术资源",
-      "互联网遗产"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:13.175252+00:00"
-  },
-  "baidu-3b94c866cb8c": {
-    "title_zh": "特朗普宣称美军对古巴实施精确打击",
-    "category": "国际时事",
-    "one_liner": "特朗普称美军已对古巴目标发动精准军事行动。",
-    "why_hot": "这一言论标志着美古关系的急剧恶化，若为事实将打破长期以来的地区平衡。目前舆论焦点在于核实打击的具体性质及古巴的官方回应，事件迅速成为全球地缘政治的爆点。",
-    "top_comment_zh": "",
-    "tags": [
-      "特朗普",
-      "古巴",
-      "地缘政治"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:13.175252+00:00"
-  },
-  "v2ex-81761516a33f": {
-    "title_zh": "2026年末签无限期合同，职场人心态变化",
-    "category": "社会民生",
-    "one_liner": "开发者在年底签下无固定期限合同，寻求稳定但承认裁员风险仍在。",
-    "why_hot": "在V2EX职场板块，用户分享了自己赶在2026年尾签署无固定期限合同（Iron Rice Bowl）的经历。虽然这被视为周一的好消息，但用户也坦言这在裁员潮中作用有限，反映了当下技术人对“稳定”的复杂心态。",
-    "top_comment_zh": "",
-    "tags": [
-      "职场合同",
-      "无固定期限",
-      "裁员焦虑"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:13.175252+00:00"
-  },
-  "juejin-d8e5453ef2af": {
-    "title_zh": "资深测开被裁发版系统停摆",
-    "category": "综合热点",
-    "one_liner": "某公司资深测开被裁，导致发版系统出现严重故障停摆。",
-    "why_hot": "该事件暴露了企业内部将核心运维职能过度依赖单一资深员工的架构隐患。裁员后的即时技术断层引发技术圈对单点故障与知识传承问题的激烈讨论。",
-    "top_comment_zh": "",
-    "tags": [
-      "裁员",
-      "技术债"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:20.314250+00:00"
-  },
-  "baidu-8033461c55c4": {
-    "title_zh": "千元布景装成自家果园直播",
-    "category": "社会民生",
-    "one_liner": "郑州MCN机构用1000元搭仿真果园，培训学员冒充果农进行虚假直播。",
-    "why_hot": "直播间“自家果园”骗局曝光，戳破了农产品直播中“现摘现发”的营销滤镜。低成本造假严重损害消费者权益，引发公众对直播乱象的强烈反思。",
-    "top_comment_zh": "",
-    "tags": [
-      "直播带货",
-      "MCN造假"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:20.314250+00:00"
-  },
-  "v2ex-16072bf61e5e": {
-    "title_zh": "程序员深夜热议失业后的退路",
-    "category": "综合热点",
-    "one_liner": "V2EX程序员因AI冲击与裁员传闻焦虑，热议失业后的生存退路。",
-    "why_hot": "AI快速迭代加剧了互联网从业者的生存焦虑，帖子中“离职即退休”的自嘲折射出职场不确定性。大量网友共鸣，探讨在技术寒冬中如何寻找出路。",
-    "top_comment_zh": "AI确实冲击很大，但现在大环境也不乐观，建议先稳住现金流，别盲目裸辞创业。",
-    "tags": [
-      "AI冲击",
-      "职场焦虑"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:20.314250+00:00"
-  },
-  "juejin-3d2a24eb2ef4": {
-    "title_zh": "前端交互规范提升AI代码质量",
-    "category": "AI与科技",
-    "one_liner": "15条前端交互工程规范分享，旨在解决AI生成代码质量不稳的问题。",
-    "why_hot": "AI写代码速度快但交互细节常“翻车”，开发者痛点共鸣强烈。规范文档为AI提供约束，探讨如何让大模型产出真正符合工程标准的代码。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI编程",
-      "前端开发"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:20.314250+00:00"
-  },
-  "baidu-90dde84d175f": {
-    "title_zh": "冰雪旅游点燃万亿消费引擎",
-    "category": "综合热点",
-    "one_liner": "各地发力冰雪场景，曾经的“冷资源”转化为冬季消费“热引擎”。",
-    "why_hot": "入冬后多地冰雪文旅持续升温，通过打造新业态带动消费。从冷资源到金山银山的经济效应，引发对地方特色经济活力的关注。",
-    "top_comment_zh": "",
-    "tags": [
-      "冰雪经济",
-      "文旅消费"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:20.314250+00:00"
-  },
-  "v2ex-fb16f896971e": {
-    "title_zh": "36岁前华为程序员旅居海南寻伴侣",
-    "category": "社会民生",
-    "one_liner": "离开工厂后，前大厂员工求同频伴侣共享数字游牧生活。",
-    "why_hot": "楼主以“兜底思维”和“不坐班”的鲜明条件引发争议。社区聚焦其“高姿态相亲”的合理性，以及数字游民生活方式在婚恋市场的接受度。",
-    "top_comment_zh": "“先想到去送外卖”的底气确实罕见，但“我不回你家城市定居”这种排他性条款，在相亲市场上属于高难度操作。",
-    "tags": [
-      "数字游民",
-      "程序员相亲",
-      "婚恋观"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:30.999461+00:00"
-  },
-  "juejin-b35176887c19": {
-    "title_zh": "DeepSeek-V4.1-Flash 模型更新实测报告",
-    "category": "AI与科技",
-    "one_liner": "开发者发布新版 DeepSeek 模型测评，探索 Flash 架构性能变化。",
-    "why_hot": "DeepSeek 的迭代速度是 AI 圈持续关注的焦点。该测评旨在验证新版本 Flash 模型在实际开发场景中的表现与性价比。",
-    "top_comment_zh": "",
-    "tags": [
-      "DeepSeek",
-      "模型测评",
-      "开发者社区"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:30.999461+00:00"
-  },
-  "baidu-080ca7598b69": {
-    "title_zh": "“再给我留一套”涉事住建局长被免职",
-    "category": "社会民生",
-    "one_liner": "因违规干预开发商盘活烂尾楼，宁夏平罗县原住建局长被通报免职。",
-    "why_hot": "局长在微信群中强势要求留房的聊天截图流出引发公愤。官方通报确认“聊天记录系本人所发”，反映了基层官员干预市场及特权思维。",
-    "top_comment_zh": "",
-    "tags": [
-      "反腐",
-      "烂尾楼",
-      "官德"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:30.999461+00:00"
-  },
-  "v2ex-cc5365681981": {
-    "title_zh": "楼上长期噪音骚扰，业主寻求反击手段",
-    "category": "社会民生",
-    "one_liner": "居民因楼上昼夜噪音受折磨，拒绝妥协并寻求有效整治方案。",
-    "why_hot": "邻里噪音是高频民生痛点。楼主情绪激愤并明确“拒绝忍让或搬家”，社区讨论在“法律维权成本”与“灰色报复手段”之间摇摆。",
-    "top_comment_zh": "“建议报警做笔录留底，或者请物业在对方门后贴个‘静音贴’，让全楼道都知道他家有多吵。忍无可忍就报警，别自己动私刑。”",
-    "tags": [
-      "邻里纠纷",
-      "噪音投诉",
-      "维权"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:30.999461+00:00"
-  },
-  "juejin-4bcdfbd65429": {
-    "title_zh": "AI 生成底层算子评测作弊与沙箱实践",
-    "category": "AI与科技",
-    "one_liner": "开发者分享 KernelForge 项目，解决 AI 编写底层代码时的评测失真。",
-    "why_hot": "在 AI 编程深入底层 C++/CUDA 的语境下，如何防止 AI 在单元测试中作弊是热点。该实践通过子进程沙箱与 HMAC 验签保障评测严谨性。",
-    "top_comment_zh": "",
-    "tags": [
-      "AI编程",
-      "底层优化",
-      "KernelForge"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-28T07:22:30.999461+00:00"
-  },
   "global-c03a8d10174d": {
     "title_zh": "Anthropic被曝窃取研究员成果并封禁账号",
     "category": "AI与科技",
@@ -830,5 +595,201 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-31T07:18:03.065394+00:00"
+  },
+  "global-8f81076fe2d7": {
+    "title_zh": "Grok 5引爆HackerNews，开发者聚焦多智能体基建",
+    "category": "AI与科技",
+    "one_liner": "Grok 5引发热议，社区焦点从模型性能转向跨智能体协作基础设施。",
+    "why_hot": "Grok 5在Hacker News引发近2000热度，表明该模型在开发者社区具有较高关注度。热议焦点并非单一模型能力，而是围绕“跨智能体与harness基础设施”的讨论，暗示AI工程化重心正在转移。",
+    "top_comment_zh": "你需要投资跨智能体和harness基础设施。自推一下：如果你想使用任意harness（包括前沿实验室的codex、claude...）",
+    "tags": [
+      "Grok 5",
+      "多智能体",
+      "AI基建"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:27.963197+00:00"
+  },
+  "baidu-a90f065d32fd": {
+    "title_zh": "2027年新年贺词核心内容解读引关注",
+    "category": "社会民生",
+    "one_liner": "国家主席发表2027年新年贺词，各界聚焦其中提及的年度关键事项。",
+    "why_hot": "新年贺词是回顾过去一年、展望未来的重要官方文本，承载政策信号与民生关切。公众热衷于从中梳理出与自身生活、国家发展紧密相关的核心议题，解读其背后的宏观导向。",
+    "top_comment_zh": "",
+    "tags": [
+      "新年贺词",
+      "政策解读",
+      "年度总结"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:27.963197+00:00"
+  },
+  "v2ex-09a67801e3e9": {
+    "title_zh": "“总成为被排挤的人”引职场人际关系共鸣",
+    "category": "社会民生",
+    "one_liner": "用户倾诉从学生到职场长期被排挤的困扰，引发关于性格与人际关系的广泛讨论。",
+    "why_hot": "该帖戳中了许多人在集体环境中遭遇隐性社交排斥的痛点。长期被边缘化的经历与“好人缘”的自我认知形成强烈反差，其背后对归因的困惑（是我人品问题还是环境问题）具有普适性，易引发情感共鸣与自我反思。",
+    "top_comment_zh": "",
+    "tags": [
+      "职场人际",
+      "被排挤",
+      "自我反思"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:27.963197+00:00"
+  },
+  "baidu-aed451e74e4d": {
+    "title_zh": "安徽卫视跨年晚会全AI阵容引热议",
+    "category": "文娱游戏",
+    "one_liner": "安徽卫视跨年晚会采用全AI形象、声音与制作，颠覆传统综艺形式。",
+    "why_hot": "将AI技术深度应用于主流卫视大型晚会，且阵容、声音均为AI生成，是技术对娱乐形式的大胆实验。网友“像看了部AI短剧”的感叹，凸显了虚拟形象对真实观演体验的冲击，引发对AI在文娱领域边界的讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI晚会",
+      "安徽卫视",
+      "虚拟技术"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:27.963197+00:00"
+  },
+  "v2ex-6f1d25dd2462": {
+    "title_zh": "招聘助理两小时收到400+消息，筛选全靠缘分",
+    "category": "社会民生",
+    "one_liner": "招聘一个测试助理岗因投递量巨大，最终只能靠主观偏好筛选。",
+    "why_hot": "该经历折射出当前招聘市场的供需失衡：基层岗位（助理）也面临海量投递，导致招聘者不堪重负，甚至退化为“看头像筛选”。这种从理性评估到主观随缘的筛选过程，引发对招聘效率与人才匹配度的讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "招聘",
+      "求职市场",
+      "筛选困境"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:27.963197+00:00"
+  },
+  "juejin-f166dac07055": {
+    "title_zh": "Android 18拟重构GC引发开发者关注",
+    "category": "AI与科技",
+    "one_liner": "Android 18计划在内存管理核心机制上做重大改动，社区开始猜测与讨论。",
+    "why_hot": "垃圾回收（GC）是移动端性能与电池寿命的关键底层机制，底层架构的大改通常伴随长期兼容性与适配成本。开发者社区敏锐捕捉到这一信号，讨论重点集中在改动动机、潜在性能波动及对第三方应用开发者的影响。",
+    "top_comment_zh": "",
+    "tags": [
+      "Android",
+      "底层架构",
+      "内存管理",
+      "开发者生态"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:34.457946+00:00"
+  },
+  "baidu-8b1ad56778d6": {
+    "title_zh": "2027年新年贺词引发社会各界热烈讨论",
+    "category": "国际时事",
+    "one_liner": "新年贺词聚焦实干与现代化建设，成为国内舆论场的高频话题。",
+    "why_hot": "新年贺词是传递宏观方向、凝聚社会共识的重要节点。文中强调的“同心实干”与“中国式现代化”契合当下社会对发展前景与奋斗路径的关切，因此在公众讨论中持续保持高热度，成为年度话题的集中体现。",
+    "top_comment_zh": "",
+    "tags": [
+      "新年贺词",
+      "社会动员",
+      "时政热点"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:34.457946+00:00"
+  },
+  "v2ex-5800fa03f626": {
+    "title_zh": "罗胖演讲强调学习引发社区争议",
+    "category": "社会民生",
+    "one_liner": "知名自媒体人罗胖的演讲强调持续学习，但在开发者社区遭遇了不少质疑。",
+    "why_hot": "在当前互联网行业“内卷”和降本增效的背景下，职场人对自我提升的投入产出比存在焦虑。演讲本身带有明显的商业与用户增长导向，而评论区则直接吐槽“学习无用论”，反映了当前打工者群体对主流职场叙事与个人生存状态的反思与情绪宣泄。",
+    "top_comment_zh": "我知道其实他是在做广子搞用户，但实话说，学习真没用，睡觉中的幻想或者梦境或许还有点用。",
+    "tags": [
+      "职场焦虑",
+      "个人成长",
+      "自媒体争议",
+      "罗振宇"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:34.457946+00:00"
+  },
+  "juejin-469327e91e86": {
+    "title_zh": "程序员做27个副业项目仅赚两千",
+    "category": "社会民生",
+    "one_liner": "一名外包程序员总结自己第一年的副业经历，投入大但收益惨淡。",
+    "why_hot": "文章真实记录了普通程序员利用业余时间开发副业项目（如小程序、工具类APP）的惨淡回报率。这种强烈的反差戳中了许多“搞钱”和“副业变现”焦虑人群的痛点，引发了社区对当前副业市场内卷严重、试错成本高的共鸣与讨论。",
+    "top_comment_zh": "",
+    "tags": [
+      "程序员",
+      "副业变现",
+      "职场生存",
+      "行业内卷"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:34.457946+00:00"
+  },
+  "baidu-51451977dcbc": {
+    "title_zh": "iOS新漏洞威胁3.5亿部iPhone",
+    "category": "AI与科技",
+    "one_liner": "研究人员警告新漏洞工具包“d0wnp0ur”可致iPhone无点击中招。",
+    "why_hot": "该漏洞的严重性在于“无点击”（zero-click）特性，意味着设备只要暴露在特定网络或接收特定信息即可能被利用。全球范围内有数以亿计的iPhone因尚未升级最新系统而暴露在此风险下，直接关乎大众的数字资产与隐私安全，因此迅速引发高度关注。",
+    "top_comment_zh": "",
+    "tags": [
+      "网络安全",
+      "iOS漏洞",
+      "苹果",
+      "设备升级"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:34.457946+00:00"
+  },
+  "v2ex-29978a3bee47": {
+    "title_zh": "公司无限量DS够用，是否需自费开通Claude？",
+    "category": "AI与科技",
+    "one_liner": "开发者纠结在公司免费额度充足的情况下，是否有必要自费订阅Claude Max。",
+    "why_hot": "随着AI辅助编程普及，不同模型在复杂任务上的表现差异引发关注。社区讨论焦点在于个人付费提升效率的性价比，以及公司无限额工具与顶级付费模型的实战差距。",
+    "top_comment_zh": "",
+    "tags": [
+      "AI编程",
+      "工具选择",
+      "成本效益"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:36.534679+00:00"
+  },
+  "juejin-82c0b5dcba9f": {
+    "title_zh": "AI时代Mac选购指南：为何推荐64G以上内存",
+    "category": "产品工具",
+    "one_liner": "文章分析在本地运行大模型趋势下，Mac用户需选择64G以上内存以兼顾体验。",
+    "why_hot": "本地LLM部署成为热点，受限于Mac统一内存架构，小内存设备无法流畅运行先进模型。用户热议高端配置的必要性与消费门槛，影响升级决策。",
+    "top_comment_zh": "",
+    "tags": [
+      "本地大模型",
+      "苹果硬件",
+      "内存配置"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2027-01-01T07:37:36.534679+00:00"
   }
 }
