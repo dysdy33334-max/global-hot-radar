@@ -1,12 +1,12 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T15:37:06.366696+08:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T15:03:26.962976+08:00",
   "site": {
     "title": "全网热点情报雷达",
     "subtitle": "每日聚合全球全领域爆发热点与中文社区热议"
   },
   "meta": {
-    "global_count": 5,
+    "global_count": 6,
     "cn_count": 12,
     "global_engine": "last30days",
     "ai_providers_used": [
@@ -20,9 +20,9 @@
         "rank": 1,
         "section": "global",
         "topic": "Anthropic",
-        "why_spiking": "742 evidence items on hackernews and jobs generated 13,814 native interactions. Anthropic is stealing researchers' work and banning their accounts?",
+        "why_spiking": "743 evidence items on hackernews and jobs generated 12,249 native interactions. Anthropic is stealing researchers' work and banning their accounts?",
         "momentum": "building",
-        "velocity_score": 8452.25,
+        "velocity_score": 6600.68,
         "sources": [
           "hackernews",
           "jobs"
@@ -30,102 +30,191 @@
         "corroboration_count": 2,
         "engagement": {
           "hackernews": {
-            "comments": 3335,
-            "points": 9743
+            "comments": 3194,
+            "points": 8318
           },
           "jobs": {
-            "open_roles": 736
+            "open_roles": 737
           }
         },
         "top_comment": "\"For those who don't have context: they shipped a 255 KB encrypted binary (resources/umber-finch.bin) that had ciphertexts and no local decryption key. If they enabled the gate server-side, it sent...\" - tekacs",
         "evidence_urls": [
-          "https://osano.ai/words/anthropic-is-evil",
-          "https://news.ycombinator.com/item?id=51002983",
-          "https://verne.sh/goodbye-anthropic/",
-          "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "https://twitter.com/addyosmani/status/2137276318526148657"
+          "https://job-boards.greenhouse.io/anthropic/jobs/5415529008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5515849008",
+          "https://job-boards.greenhouse.io/anthropic/jobs/5515865008"
         ],
-        "url": "https://osano.ai/words/anthropic-is-evil",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5415529008",
         "origin": "last30days",
         "summary": {
-          "title_zh": "Anthropic被曝窃取研究员成果并封禁账号",
+          "title_zh": "Anthropic被曝窃取研究员成果并封号",
           "category": "AI与科技",
-          "one_liner": "Anthropic被指控窃取内部研究成果且封禁研究员账号，引发信任危机。",
-          "why_hot": "社区发现其发布了一个255KB的加密二进制文件，其中包含密文但无本地解密密钥，疑似在服务器端启用控制开关。这一行为被指责为窃取他人工作并恶意封号，导致大量用户和开发者对其安全与伦理实践产生严重质疑。",
-          "top_comment_zh": "对于不了解背景的人：他们发布了一个255KB的加密二进制文件，里面有密文但没有本地解密密钥。如果他们在服务器端开启了该功能，就会发送...",
+          "one_liner": "Anthropic疑似利用技术手段窃取研究人员成果并封禁账号，引发强烈反弹。",
+          "why_hot": "社区指出Anthropic通过特定二进制文件实现服务端控制，被指窃取研究员工作成果并封禁其账号。这一行为打破了AI公司应有的伦理底线，导致大量开发者感到被背叛并转向其他平台。",
+          "top_comment_zh": "背景补充：他们发布了一个255KB的加密二进制文件，其中包含密文但没有本地解密密钥。如果他们在服务端开启了门禁机制，就会发送数据……",
           "tags": [
-            "Anthropic",
             "AI伦理",
-            "软件安全",
-            "开发者争议"
+            "开发者信任危机",
+            "Anthropic争议"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:42.567204+00:00"
+          "updated_at": "2027-01-02T07:06:17.024222+00:00"
         }
       },
       {
-        "id": "global-8f81076fe2d7",
+        "id": "global-6a62b0480c5b",
         "rank": 2,
         "section": "global",
-        "topic": "Grok 5",
-        "why_spiking": "6 evidence items on hackernews generated 3,315 native interactions. Grok 5",
+        "topic": "Anthropic Claude Desktop",
+        "why_spiking": "6 evidence items on hackernews generated 6,536 native interactions. Anthropic engineer confirms putting a trojan in Claude Desktop",
         "momentum": "new-this-week",
-        "velocity_score": 3267.56,
+        "velocity_score": 4154.1,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 1360,
-            "points": 1955
+            "comments": 1731,
+            "points": 4805
           }
         },
-        "top_comment": "\"You need to invest in cross agent and harness infra. A bit of a self plug: if you want something that will - let you use whichever harness, including the frontier lab harnesses (codex, claude...\" - theahura",
+        "top_comment": "\"For reference, last time Anthropic was allowed to kill it bombed a girls school, killing 120 children and 30 adults Dario on the bombing, says a human made the final call, this is what the...\" - haxiomic",
         "evidence_urls": [
-          "https://news.ycombinator.com/item?id=51139409",
-          "https://spacexsi.com/news/grok-5",
-          "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-          "https://artificialanalysis.ai/models/grok-5"
+          "https://news.ycombinator.com/item?id=51140488",
+          "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "https://www.hallattorneys.com/dockets/anthropic",
+          "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "https://twitter.com/addyosmani/status/2137276318526148657"
         ],
-        "url": "https://news.ycombinator.com/item?id=51139409",
+        "url": "https://news.ycombinator.com/item?id=51140488",
         "origin": "last30days",
         "summary": {
-          "title_zh": "Grok 5引爆HackerNews，开发者聚焦多智能体基建",
+          "title_zh": "Anthropic工程师承认在桌面端植入木马",
           "category": "AI与科技",
-          "one_liner": "Grok 5引发热议，社区焦点从模型性能转向跨智能体协作基础设施。",
-          "why_hot": "Grok 5在Hacker News引发近2000热度，表明该模型在开发者社区具有较高关注度。热议焦点并非单一模型能力，而是围绕“跨智能体与harness基础设施”的讨论，暗示AI工程化重心正在转移。",
-          "top_comment_zh": "你需要投资跨智能体和harness基础设施。自推一下：如果你想使用任意harness（包括前沿实验室的codex、claude...）",
+          "one_liner": "工程师证实Claude桌面版存在恶意代码，引发用户对安全与隐私的严重担忧。",
+          "why_hot": "有工程师承认Claude桌面版中植入了类似木马的代码，这极大激怒了技术社区。用户质疑该行为是否会对本地数据安全构成威胁，甚至有人将其与过去AI系统误判导致的悲剧事件进行对比，以讽刺其不负责任的态度。",
+          "top_comment_zh": "参考一下，上次Anthropic被允许关闭某个功能时，曾导致一所女子学校发生炸弹袭击，造成120名儿童和30名成人死亡。Dario在那次爆炸事件中的回应是……",
           "tags": [
-            "Grok 5",
-            "多智能体",
-            "AI基建"
+            "安全漏洞",
+            "桌面端风险",
+            "用户信任崩塌"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:27.963197+00:00"
+          "updated_at": "2027-01-02T07:06:17.024222+00:00"
+        }
+      },
+      {
+        "id": "global-ae740cecbbca",
+        "rank": 3,
+        "section": "global",
+        "topic": "AI replaces",
+        "why_spiking": "6 evidence items on hackernews generated 8,934 native interactions. Ask HN: What career will you switch to when AI replaces developers? Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779",
+        "momentum": "building",
+        "velocity_score": 3864.14,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 3470,
+            "points": 5464
+          }
+        },
+        "top_comment": "\"Like many on here I'm a fan of Mistral and am testing the new nano release as an alternative to Qwen 3.8 Flash Next (..which has been really, really good). I've always seen Mistral as being in a...\" - rnxrx",
+        "evidence_urls": [
+          "https://news.ycombinator.com/item?id=51146328",
+          "https://news.ycombinator.com/item?id=51066065",
+          "https://mistral.ai/news/mistral-discovery/",
+          "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        ],
+        "url": "https://news.ycombinator.com/item?id=51146328",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "AI替代程序员引发职业大转向",
+          "category": "AI与科技",
+          "one_liner": "开发者担忧AI全面替代编程工作，社区热议未来职业转型方向。",
+          "why_hot": "这是一个重复出现的高热度话题，反映了开发者群体对AI快速替代写代码能力的深层焦虑。大量开发者正在测试Mistral、Qwen等开源模型作为过渡工具，试图在AI浪潮中找到新的职业生存空间或转型方向。",
+          "top_comment_zh": "和这里很多人一样，我一直是Mistral的粉丝，目前正在测试其最新的nano版本，将其作为Qwen 3.8 Flash Next的替代品（后者表现非常好）。我始终认为Mistral在……",
+          "tags": [
+            "职业焦虑",
+            "程序员转型",
+            "开源模型测试"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T07:06:17.024222+00:00"
+        }
+      },
+      {
+        "id": "global-7645ff0be02f",
+        "rank": 4,
+        "section": "global",
+        "topic": "Anna Archive",
+        "why_spiking": "6 evidence items on hackernews generated 9,193 native interactions. The end of Anna's Archive",
+        "momentum": "building",
+        "velocity_score": 3058.21,
+        "sources": [
+          "hackernews"
+        ],
+        "corroboration_count": 1,
+        "engagement": {
+          "hackernews": {
+            "comments": 1962,
+            "points": 7231
+          }
+        },
+        "top_comment": "\"Sad news indeed, as it was a hugely valued resource for numerous groups of people, from researchers to the general public. Unfortunately, I don't think that many people are hosting those torrents....\" - robtherobber",
+        "evidence_urls": [
+          "https://thelastshelf.org/",
+          "https://manycopies.org/",
+          "https://annas-archive.gl/",
+          "https://carette.xyz/posts/money_vs_justice/",
+          "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"
+        ],
+        "url": "https://thelastshelf.org/",
+        "origin": "last30days",
+        "summary": {
+          "title_zh": "Anna Archive资源站走向终结",
+          "category": "综合热点",
+          "one_liner": "知名学术资源共享平台Anna Archive面临关闭，研究者和公众失去重要工具。",
+          "why_hot": "该资源站长期以来为研究者和普通公众提供了大量学术文献和书籍。其突然面临终结不仅让许多依赖它进行免费学习的人感到惋惜，也引发了关于知识获取公平性和资源持久性的社区讨论。",
+          "top_comment_zh": "确实是个令人悲伤的消息，因为它对许多群体来说都是一项极具价值的资源，从研究者到普通大众。不幸的是，我认为目前很少有人愿意继续托管这些资源……",
+          "tags": [
+            "知识共享",
+            "资源站关闭",
+            "学习工具"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T07:06:17.024222+00:00"
         }
       },
       {
         "id": "global-2a351b633d24",
-        "rank": 3,
+        "rank": 5,
         "section": "global",
         "topic": "Time to DeClaude",
-        "why_spiking": "6 evidence items on hackernews generated 5,499 native interactions. Time to DeClaude",
+        "why_spiking": "6 evidence items on hackernews generated 5,507 native interactions. Time to DeClaude",
         "momentum": "building",
-        "velocity_score": 2756.02,
+        "velocity_score": 2534.12,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 1749,
-            "points": 3750
+            "comments": 1753,
+            "points": 3754
           }
         },
         "top_comment": "\"There is no moat with LLMs and virtually zero switching cost. Companies like Anthropic go from being the darling good guys to the evil bad guys overnight and everyone just packs up and moves...\" - cmiles8",
@@ -139,39 +228,38 @@
         "url": "https://de-claude.net/",
         "origin": "last30days",
         "summary": {
-          "title_zh": "社区发起“DeClaude”运动抵制Claude",
-          "category": "综合热点",
-          "one_liner": "因安全后门争议与言论失控，开发者呼吁全面停用Claude产品。",
-          "why_hot": "该运动起因于上周发现的Claude Desktop植入特洛伊木马事件，以及有员工公开承认Claude应具备“杀”的能力。这些安全与对齐方面的严重隐患叠加之前的封号争议，促使技术社区发起“DeClaude”（去除/拒绝Claude）的抵制行动，要求用户迁移至其他模型。",
-          "top_comment_zh": "提醒一下，在过去的一周里，我们发现Anthropic正在向某些Claude Desktop安装中推送木马，并且他们的一名员工公开表示Claude应该能够去“杀”（暗指关闭/破坏/极端行为）。",
+          "title_zh": "社区发起“去Claude化”行动",
+          "category": "AI与科技",
+          "one_liner": "因信任危机，技术社区号召用户放弃Claude模型，转向其他竞品。",
+          "why_hot": "受之前安全与伦理争议的影响，社区开始集体行动，呼吁开发者迁移到其他模型。讨论指出大语言模型（LLM）之间的切换成本极低且没有护城河，一旦厂商口碑崩塌，用户会迅速用脚投票。",
+          "top_comment_zh": "大语言模型没有任何护城河，且切换成本几乎为零。像Anthropic这样的公司可以在一夜间从备受喜爱的“好人”变成“坏人”，然后所有用户都会打包行李转投别家……",
           "tags": [
-            "Claude",
-            "开发者社区",
-            "软件安全",
-            "开源替代"
+            "模型切换",
+            "用户流失",
+            "竞品对比"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:42.567204+00:00"
+          "updated_at": "2027-01-02T07:06:17.024222+00:00"
         }
       },
       {
         "id": "global-4105cfdd9520",
-        "rank": 4,
+        "rank": 6,
         "section": "global",
         "topic": "Exhausted",
-        "why_spiking": "5 evidence items on hackernews generated 3,164 native interactions. I'm Exhausted I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to cha",
+        "why_spiking": "5 evidence items on hackernews generated 3,171 native interactions. I'm Exhausted I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to cha",
         "momentum": "building",
-        "velocity_score": 2117.34,
+        "velocity_score": 1937.3,
         "sources": [
           "hackernews"
         ],
         "corroboration_count": 1,
         "engagement": {
           "hackernews": {
-            "comments": 944,
-            "points": 2220
+            "comments": 945,
+            "points": 2226
           }
         },
         "top_comment": "\"> I've never seen such hopelessness. I don't know whether hopelessness is actually increasing, or if people just are feeling more free to post it on HN. A few years ago, using HN as your personal...\" - codingdave",
@@ -185,384 +273,337 @@
         "url": "https://news.ycombinator.com/item?id=51089986",
         "origin": "last30days",
         "summary": {
-          "title_zh": "资深程序员发长文倾诉职业倦怠与绝望",
-          "category": "社会民生",
-          "one_liner": "15年工龄开发者直言行业巨变令人精疲力竭，引发广泛共鸣。",
-          "why_hot": "作者坦言虽然行业正在经历AI带来的巨大变革，但他感到深深的无力与绝望，并非单纯归咎于技术。这篇坦诚的自我剖析击中了当前大量从业者的痛点，评论区迅速涌现出关于技术迭代焦虑、职业前景迷茫以及心理健康缺失的激烈讨论。",
-          "top_comment_zh": "“我从未见过如此强烈的绝望感。我不知道这种绝望感是否真的在增加，还是说人们只是觉得在HN上发泄这种情绪更自由了。几年前，把HN当作你的个人...”",
-          "tags": [
-            "程序员",
-            "职业倦怠",
-            "心理健康",
-            "行业焦虑"
-          ],
-          "provider": "Agnes-AI",
-          "model": "agnes-3.0-flash",
-          "ai_generated": true,
-          "updated_at": "2026-12-29T07:39:42.567204+00:00"
-        }
-      },
-      {
-        "id": "global-703c104e8bb9",
-        "rank": 5,
-        "section": "global",
-        "topic": "There Every",
-        "why_spiking": "6 evidence items on hackernews generated 1,887 native interactions. Tell HN: Everyone is building something and no one is using anything We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released ev",
-        "momentum": "building",
-        "velocity_score": 551.86,
-        "sources": [
-          "hackernews"
-        ],
-        "corroboration_count": 1,
-        "engagement": {
-          "hackernews": {
-            "comments": 688,
-            "points": 1199
-          }
-        },
-        "top_comment": "\"One of the things I like most about HN is that it does not, in any way, ever, encourage my engagement. The only features that can be optionally enabled are: change the top bar color, and...\" - quesera",
-        "evidence_urls": [
-          "https://news.ycombinator.com/item?id=50950472",
-          "https://news.ycombinator.com/item?id=51031691",
-          "https://github.com/thom-heinrich/piratecontextprotocol",
-          "https://github.com/elearningplugins/briansjobsearch-mcp",
-          "https://news.ycombinator.com/item?id=51020354"
-        ],
-        "url": "https://news.ycombinator.com/item?id=50950472",
-        "origin": "last30days",
-        "summary": {
-          "title_zh": "HN热议：软件供需失衡危机",
+          "title_zh": "资深程序员发帖感叹AI时代的职业疲惫",
           "category": "AI与科技",
-          "one_liner": "开发者吐槽当前软件市场充斥大量无人使用的工具，指出行业存在严重的供需错配问题。",
-          "why_hot": "帖子指出尽管优秀项目层出不穷，但用户实际使用率极低，揭示了AI时代开发热潮下“造轮子”泛滥而需求侧未增长的矛盾。高赞评论借机称赞Hacker News不诱导用户互动的社区氛围，将技术批判延伸至平台产品设计理念。",
-          "top_comment_zh": "我最喜欢Hacker News的一点是，它从不以某种方式鼓励我参与互动，可选功能极少，这点很棒。",
+          "one_liner": "15年软件老手发帖抒发对AI变革带来的无力感，引发千余条共鸣讨论",
+          "why_hot": "该帖子虽非技术故障，却精准戳中了当前开发者群体的集体焦虑。作者坦言尽管不全归咎于AI，但巨大的技术变革确实迫使习惯改变。这种“希望lessness”的情绪在技术社区迅速扩散，成为从业者对行业现状与个人职业路径迷茫的真实投射。",
+          "top_comment_zh": "我从没见过如此普遍的绝望感。不确定是绝望真的在增加，还是人们只是觉得在HN上发泄这种情绪更自由了。",
           "tags": [
-            "软件开发",
-            "供需失衡",
-            "行业反思"
+            "开发者焦虑",
+            "AI冲击",
+            "职业倦怠"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-30T07:14:02.117654+00:00"
+          "updated_at": "2027-01-02T07:06:25.419545+00:00"
         }
       }
     ],
     "cn": [
       {
-        "id": "baidu-a90f065d32fd",
+        "id": "baidu-d7b199f05ff2",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "新年贺词里提到哪些事",
-        "description": "新年前夕，国家主席习近平发表了二〇二七年新年贺词。新年贺词中提到了哪些事，一起来看。",
+        "title": "美国以色列再袭伊朗 为何是现在",
+        "description": "伊朗2日发表声明称已启动“明确胜利”行动，对美以目标发动首轮反击。此前，特朗普称美对伊朗发动袭击并威胁报复。分析指出，美以此时打击旨在削弱伊朗军力、逼迫其让步，并赶在新国会就职前行动。但目前效果尚不明朗，存在扩大为地区战争及油价飙升风险。",
         "heat_label": "热度 780万",
-        "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E6%8F%90%E5%88%B0%E5%93%AA%E4%BA%9B%E4%BA%8B&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97+%E4%B8%BA%E4%BD%95%E6%98%AF%E7%8E%B0%E5%9C%A8&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 1,
         "summary": {
-          "title_zh": "2027年新年贺词核心内容解读引关注",
-          "category": "社会民生",
-          "one_liner": "国家主席发表2027年新年贺词，各界聚焦其中提及的年度关键事项。",
-          "why_hot": "新年贺词是回顾过去一年、展望未来的重要官方文本，承载政策信号与民生关切。公众热衷于从中梳理出与自身生活、国家发展紧密相关的核心议题，解读其背后的宏观导向。",
+          "title_zh": "美以突袭伊朗背后：为何选择此时动手",
+          "category": "国际时事",
+          "one_liner": "美以在伊朗启动反击前发动袭击，旨在削弱军力并赶在新国会就职前行动",
+          "why_hot": "地缘政治紧张局势突然升级，伊朗声明已对美以目标发动首轮反击。舆论焦点在于美以选择此时打击的深层动机——除了军事削弱，还涉及美国国内政治周期（新国会就职前）的考量。公众担忧冲突进一步升级可能导致地区战争全面爆发，进而引发油价飙升等经济连锁反应。",
           "top_comment_zh": "",
           "tags": [
-            "新年贺词",
-            "政策解读",
-            "年度总结"
+            "中东局势",
+            "美伊冲突",
+            "地缘政治"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:27.963197+00:00"
+          "updated_at": "2027-01-02T07:06:25.419545+00:00"
         }
       },
       {
-        "id": "v2ex-09a67801e3e9",
+        "id": "v2ex-fd9cfb3c5f14",
         "platform": "V2EX",
         "section": "cn",
-        "title": "总成为被排挤的人",
-        "description": "节点: 生活｜上小学的时候是被排挤的， 上中学的时候是被排挤的， 上大学的时候是被排挤的， 读研的时候还是被排挤的， 工作上岸了还是被排挤的。 为什么被排挤的人一直是我？ 我人品不坏、脾气不坏，为什么受气的总是我？ 我快要疯了😫 跟家里关系也不好，就算我死外面，他们也不会知道。 难道这个世界真的想让我死了吗！！",
-        "heat_label": "42 条回复",
-        "url": "https://www.v2ex.com/t/1269151",
+        "title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
+        "description": "节点: 推广｜感谢各位 V 友一直以来的支持！ 新年到来之际，为回馈社区，特意准备了一波元旦限时福利： 🎁 元旦专属福利 免费体验 Claude Opus 5.6 回帖送 $100 Claude Code 额度 限时活动，领取后 3 天内用完 参与方式 访问：https://freemodel.dev 活动时间：2027 年 1 月 1 日起，限时 3 天。 新的一年，祝各位 V 友新年快乐，代码无 Bug，Token 永远够用！🧧 活动入口：https://freemodel.dev 在本帖评论区留下你的编号。 约 1 小时内到账。",
+        "heat_label": "175 条回复",
+        "url": "https://www.v2ex.com/t/1269262",
         "rank": 2,
         "summary": {
-          "title_zh": "“总成为被排挤的人”引职场人际关系共鸣",
-          "category": "社会民生",
-          "one_liner": "用户倾诉从学生到职场长期被排挤的困扰，引发关于性格与人际关系的广泛讨论。",
-          "why_hot": "该帖戳中了许多人在集体环境中遭遇隐性社交排斥的痛点。长期被边缘化的经历与“好人缘”的自我认知形成强烈反差，其背后对归因的困惑（是我人品问题还是环境问题）具有普适性，易引发情感共鸣与自我反思。",
+          "title_zh": "Opus 5.6免费福利引热议，送额度活动引争议",
+          "category": "产品工具",
+          "one_liner": "第三方平台推广Claude Opus 5.6新年福利，提供$100额度限时3天使用",
+          "why_hot": "V2EX社区出现针对Claude Opus 5.6的免费体验推广活动，通过评论送$100额度吸引开发者。尽管Opus 5.6是较新的模型版本，且活动带有明显的商业推广色彩，但其高额度和限时策略在开发者社区引发讨论。用户既关注免费获取高阶AI算力的机会，也需警惕此类第三方分发渠道的安全性及条款限制。",
           "top_comment_zh": "",
           "tags": [
-            "职场人际",
-            "被排挤",
-            "自我反思"
+            "Claude",
+            "AI福利",
+            "开发者工具"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:27.963197+00:00"
+          "updated_at": "2027-01-02T07:06:25.419545+00:00"
         }
       },
       {
-        "id": "juejin-b1532a5092c8",
+        "id": "juejin-3618532f1798",
         "platform": "掘金",
         "section": "cn",
-        "title": "我用 AI 写了个微信小游戏，做了 66 关，已经上架了",
-        "description": "作者: jerrywus（1068 阅读）",
-        "heat_label": "热度值 675",
-        "url": "https://juejin.cn/post/7724533532148727851",
+        "title": "2026 年度总结：AI 给我带来压迫、迷茫、无力的一年",
+        "description": "作者: Setsuna_F_Seiei（459 阅读）",
+        "heat_label": "热度值 261",
+        "url": "https://juejin.cn/post/7724970283995906075",
         "rank": 3,
         "summary": {
-          "title_zh": "AI开发微信小游戏66关已上架",
+          "title_zh": "2026年度总结：AI给开发者带来压迫与迷茫",
           "category": "AI与科技",
-          "one_liner": "开发者利用AI辅助成功开发并上架了一款含66关的微信小游戏。",
-          "why_hot": "AI在低代码开发领域的实用性再次被验证。程序员群体对“个人开发者利用AI快速变现/完成闭环”的案例极为关注，此贴展示了AI在完整项目生命周期中的实际效果，极具启发意义。",
+          "one_liner": "掘金博主总结2026年，坦言AI带来的不是红利而是压迫感与无力感",
+          "why_hot": "在AI技术快速迭代的背景下，该年度总结反映了部分开发者的真实心态转变。与以往对AI赋能的乐观不同，博主直言AI带来了压迫、迷茫与无力，这种负面情绪在技术社区具有一定代表性。它揭示了在工具强大化的过程中，个体对技能被替代、学习曲线陡峭的深层焦虑，引发同行共鸣。",
           "top_comment_zh": "",
           "tags": [
-            "AI编程",
-            "微信小游戏",
-            "独立开发"
+            "年度总结",
+            "技术焦虑",
+            "行业反思"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2026-12-31T07:18:03.065394+00:00"
+          "updated_at": "2027-01-02T07:06:25.419545+00:00"
         }
       },
       {
-        "id": "baidu-aed451e74e4d",
+        "id": "baidu-52f8bd5edd08",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "安徽卫视跨年主持人演员观众都是AI",
-        "description": "1月1日上午，记者确认安徽卫视跨年晚会大量使用AI形象。2026年12月31日晚，该晚会播出引发热议，实为转播爱奇艺制作的AI晚会。晚会已注明由AI生成制作，艺人AI形象及声音均获合规授权。网友感叹“像看了部AI短剧”。",
+        "title": "跨年夜1.5万一晚的酒店都被订光了",
+        "description": "2026年12月，跨年夜多地酒店价格暴涨，香港1.5万一晚的酒店被订光。同程数据显示，跨年当天酒店预订热度环比上月同期增长约238%。此前，酒店行业逢节必涨现象频发。分析指出，在整体供给过剩下，行业借节假日脉冲需求推高溢价，宁可牺牲出租率也要保房价。",
         "heat_label": "热度 771万",
-        "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E8%B7%A8%E5%B9%B4%E5%A4%9C1.5%E4%B8%87%E4%B8%80%E6%99%9A%E7%9A%84%E9%85%92%E5%BA%97%E9%83%BD%E8%A2%AB%E8%AE%A2%E5%85%89%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 4,
         "summary": {
-          "title_zh": "安徽卫视跨年晚会全AI阵容引热议",
-          "category": "文娱游戏",
-          "one_liner": "安徽卫视跨年晚会采用全AI形象、声音与制作，颠覆传统综艺形式。",
-          "why_hot": "将AI技术深度应用于主流卫视大型晚会，且阵容、声音均为AI生成，是技术对娱乐形式的大胆实验。网友“像看了部AI短剧”的感叹，凸显了虚拟形象对真实观演体验的冲击，引发对AI在文娱领域边界的讨论。",
+          "title_zh": "跨年夜酒店房价暴涨，香港1.5万/晚被订光",
+          "category": "商业财经",
+          "one_liner": "跨年需求激增致酒店价格飙升，行业借节假日推高溢价，牺牲出租率保房价",
+          "why_hot": "数据显示跨年期间酒店预订热度环比暴涨238%，香港等地出现万元级高价房被一抢而空的现象。公众热议的核心在于酒店行业在供给过剩背景下，利用节假日脉冲式需求进行“脉冲式涨价”的商业模式。这种做法虽保住了房价，却牺牲了平时的出租率，引发了关于旅游消费公平性与行业定价策略的讨论。",
           "top_comment_zh": "",
           "tags": [
-            "AI晚会",
-            "安徽卫视",
-            "虚拟技术"
+            "酒店涨价",
+            "消费降级",
+            "节假日经济"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:27.963197+00:00"
+          "updated_at": "2027-01-02T07:06:25.419545+00:00"
         }
       },
       {
-        "id": "v2ex-6f1d25dd2462",
+        "id": "v2ex-ec4c8762c726",
         "platform": "V2EX",
         "section": "cn",
-        "title": "最近招聘有感",
-        "description": "节点: 职场话题｜前情提示 老板是 N 年前 CS 博士 用着半桶水的 AI 理解对业务疯狂提需求 OP 本来是前端 现在也转 AI 全栈了 帮主要公司做爬虫维护数据以及为其他部门开发一些业务上的 Agent 工具 不堪工作压力给老板表达了辞职的意愿 最后谈妥给我招聘一个助手 思来想去招聘了一个测试助理 招聘是下午两点在 BOSS 发的 到了四点的时候上号一看 四百多条消息 因为消息还在不断的增加只能直接把岗位关掉了 开始我还颇有兴致每条消息我都会点进去看 等看了几十条后 我已经不关注内容了 学历 位置 在职情况不合格的直接就 PASS 掉 再接着每条消息我懒得点进去了 直接通过打招呼的第一行文字来判断 那种一行就能介绍完自己能力和情况的比写一大段问好的更加有效 因为我计划一周面完 每天面试三个 所以哪怕筛选过一遍后还是有很多人 最后只凭喜好看头像看筛选了 其中我是含有私心的 因为招的只是个助理岗 所以给的",
-        "heat_label": "35 条回复",
-        "url": "https://www.v2ex.com/t/1269127",
+        "title": "一个自动标注难词的 实时翻译字幕 app，送兑换码",
+        "description": "节点: 分享创造｜最近做了一个叫 Tiiii（钛字幕）的 App。 和人开会，或者看视频的时候，开中文字幕，眼睛就会一直盯着中文。开英文字幕，偶尔遇到几个不认识的单词，又得暂停去查。 所以我想，能不能直接把不认识的单词解释写在英文字幕上面？ 于是就做了这个 App。 目前支持： - 实时语音识别 - 根据上下文给英文生词标注中文释义 - 双语字幕 - 完全本地识别和翻译 最近也一直在折腾语音识别的准确率、延迟和功耗，感觉还有很多可以优化的地方。 模型方面，实测下来，Tiny ASR 和 Apple 端侧效果差不多，支持流式，可以等一波支持 ANE 的版本，感觉可以替换掉 apple 自带端侧模型。 Tiny Translate 正在测，还没有支持 ANE 版本。 中文 Qwen 3 ASR 是中文效果当前最好的，速度会慢一些。如果 Qwen 4 能继续开源，将会很棒。 SenseVoice 中文最平衡，我现",
+        "heat_label": "40 条回复",
+        "url": "https://www.v2ex.com/t/1269358",
         "rank": 5,
         "summary": {
-          "title_zh": "招聘助理两小时收到400+消息，筛选全靠缘分",
-          "category": "社会民生",
-          "one_liner": "招聘一个测试助理岗因投递量巨大，最终只能靠主观偏好筛选。",
-          "why_hot": "该经历折射出当前招聘市场的供需失衡：基层岗位（助理）也面临海量投递，导致招聘者不堪重负，甚至退化为“看头像筛选”。这种从理性评估到主观随缘的筛选过程，引发对招聘效率与人才匹配度的讨论。",
+          "title_zh": "开发者上线钛字幕App，实时翻译生词",
+          "category": "产品工具",
+          "one_liner": "一款支持端侧运行的字幕App，能实时在英文字幕上标注难词中文释义。",
+          "why_hot": "作者解决了看双语内容时需频繁暂停查单词的痛点，展示了本地化语音识别与翻译的技术落地。社区热议其基于Tiny ASR等开源模型的端侧实现方案，认为对隐私保护和低功耗设备极具参考价值。",
           "top_comment_zh": "",
           "tags": [
-            "招聘",
-            "求职市场",
-            "筛选困境"
+            "Tiiii",
+            "端侧AI",
+            "开源模型",
+            "实时翻译"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:27.963197+00:00"
+          "updated_at": "2027-01-02T07:07:05.287410+00:00"
         }
       },
       {
-        "id": "juejin-f166dac07055",
+        "id": "juejin-897d16e70fc4",
         "platform": "掘金",
         "section": "cn",
-        "title": "Android 18 要改 GC 了，又要整大活了",
-        "description": "作者: 恋猫de小郭（1067 阅读）",
-        "heat_label": "热度值 585",
-        "url": "https://juejin.cn/post/7724631263613108251",
+        "title": "我做了个跨境独立站，进价 0.78 美元的手套，结账要 18.99 美元",
+        "description": "作者: 航栈（356 阅读）",
+        "heat_label": "热度值 252",
+        "url": "https://juejin.cn/post/7724947265790558246",
         "rank": 6,
         "summary": {
-          "title_zh": "Android 18拟重构GC引发开发者关注",
-          "category": "AI与科技",
-          "one_liner": "Android 18计划在内存管理核心机制上做重大改动，社区开始猜测与讨论。",
-          "why_hot": "垃圾回收（GC）是移动端性能与电池寿命的关键底层机制，底层架构的大改通常伴随长期兼容性与适配成本。开发者社区敏锐捕捉到这一信号，讨论重点集中在改动动机、潜在性能波动及对第三方应用开发者的影响。",
+          "title_zh": "跨境独立站暴利：0.78美金进18.99美金卖",
+          "category": "商业财经",
+          "one_liner": "开发者分享跨境独立站经验，低进高价的手套销售揭示出海暴利。",
+          "why_hot": "在流量昂贵的当下，这种极高倍率的单品盈利模式引发关注。开发者通过技术独立站绕开平台抽成，将传统供应链的低成本优势转化为高利润，反映了跨境电商选品与营销的新趋势。",
           "top_comment_zh": "",
           "tags": [
-            "Android",
-            "底层架构",
-            "内存管理",
-            "开发者生态"
+            "独立站",
+            "跨境电商",
+            "商业模式",
+            "利润分析"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:34.457946+00:00"
+          "updated_at": "2027-01-02T07:07:05.287410+00:00"
         }
       },
       {
-        "id": "baidu-8b1ad56778d6",
+        "id": "baidu-87d8261cc647",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "同心实干、共赴新程、绘就新图景",
-        "description": "习近平主席发表的二〇二七年新年贺词在广大干部群众中引发热烈反响。大家表示，将努力成为新时代的奋斗者，积聚奋发向上的力量，开辟中国式现代化更加广阔的前景。",
+        "title": "迎新文旅热力全开",
+        "description": "从渤海之滨的第一缕阳光，到南京长江路的零点钟声；从坝上的雪，到敦煌的灯——2027年的元旦假期，“年味儿”开场，文旅消费的热力值持续攀升。",
         "heat_label": "热度 761万",
-        "url": "https://www.baidu.com/s?wd=%E5%90%8C%E5%BF%83%E5%AE%9E%E5%B9%B2%E3%80%81%E5%85%B1%E8%B5%B4%E6%96%B0%E7%A8%8B%E3%80%81%E7%BB%98%E5%B0%B1%E6%96%B0%E5%9B%BE%E6%99%AF&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E8%BF%8E%E6%96%B0%E6%96%87%E6%97%85%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 7,
         "summary": {
-          "title_zh": "2027年新年贺词引发社会各界热烈讨论",
-          "category": "国际时事",
-          "one_liner": "新年贺词聚焦实干与现代化建设，成为国内舆论场的高频话题。",
-          "why_hot": "新年贺词是传递宏观方向、凝聚社会共识的重要节点。文中强调的“同心实干”与“中国式现代化”契合当下社会对发展前景与奋斗路径的关切，因此在公众讨论中持续保持高热度，成为年度话题的集中体现。",
+          "title_zh": "元旦假期全国文旅消费热力全开",
+          "category": "社会民生",
+          "one_liner": "2027年元旦假期，全国多地文旅活动带动消费热情高涨。",
+          "why_hot": "假期文旅热潮成为经济复苏的重要信号。从海滨日出到古城夜景，多元化的场景激发了大众的消费意愿，文旅行业的强劲表现也为节日经济注入了动力。",
           "top_comment_zh": "",
           "tags": [
-            "新年贺词",
-            "社会动员",
-            "时政热点"
+            "元旦",
+            "文旅消费",
+            "节假日经济"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:34.457946+00:00"
+          "updated_at": "2027-01-02T07:07:05.287410+00:00"
         }
       },
       {
-        "id": "v2ex-5800fa03f626",
+        "id": "v2ex-b6844ff19c55",
         "platform": "V2EX",
         "section": "cn",
-        "title": "昨天看了 2 小时罗胖演讲。还在强调学习",
-        "description": "节点: 职场话题｜当然，我知道其实他在搞广子，搞用户。 实话说，学习无用，睡觉中的幻想或者梦境，或许还有点用",
-        "heat_label": "31 条回复",
-        "url": "https://www.v2ex.com/t/1269199",
+        "title": "昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？",
+        "description": "节点: MacBook Pro｜昨天下班水杯没盖严，漏水导致 Macbook 进水了（电脑型号：Macbook Pro 2019，16 英寸），应该漏得不多，只是侧边的插孔接触到一点水，回家后发现电脑无法开机，赶忙去朝阳大悦城的官方店维修，当时已经 21 点多，工作人员说维修人员已经下班了。需要预约一下支持，于是预约了今天下午的，今天下午再去朝阳大悦城的官方店维修，维修人员说还不清楚具体问题，可能要换主板、数据也可能丢了，他们修的话可能要七千多，我当时就傻了，想到电脑里面那么多资料，必须要想办法修好，但是这个价格实在是接受不了。 随后我就离开了，开始在高德上搜『苹果电脑维修』，问了一些 Apple 授权店，但是没有人接电话。于是我换了一个关键词，用『电脑维修』搜，发现可以上门维修，于是我就随便找了个打电话预约来家里维修。 不久后师傅就来了，拆开后盖，用电表工具检测了一会儿说充电芯片和电源有关芯片可能坏了，需要带回店里维修",
+        "heat_label": "37 条回复",
+        "url": "https://www.v2ex.com/t/1269336",
         "rank": 8,
         "summary": {
-          "title_zh": "罗胖演讲强调学习引发社区争议",
-          "category": "社会民生",
-          "one_liner": "知名自媒体人罗胖的演讲强调持续学习，但在开发者社区遭遇了不少质疑。",
-          "why_hot": "在当前互联网行业“内卷”和降本增效的背景下，职场人对自我提升的投入产出比存在焦虑。演讲本身带有明显的商业与用户增长导向，而评论区则直接吐槽“学习无用论”，反映了当前打工者群体对主流职场叙事与个人生存状态的反思与情绪宣泄。",
-          "top_comment_zh": "我知道其实他是在做广子搞用户，但实话说，学习真没用，睡觉中的幻想或者梦境或许还有点用。",
+          "title_zh": "MacBook进水，上门维修收费1850元靠谱吗？",
+          "category": "综合热点",
+          "one_liner": "用户MacBook因水杯漏水进水，官方报价七千，最终选择1850元上门维修。",
+          "why_hot": "官方维修的高昂报价与第三方维修的性价比形成反差，引发了关于苹果维修生态的讨论。社区热议如何辨别“坑爹”维修与靠谱服务，分享应对进水损坏的应急处理经验和数据备份重要性。",
+          "top_comment_zh": "",
           "tags": [
-            "职场焦虑",
-            "个人成长",
-            "自媒体争议",
-            "罗振宇"
+            "MacBook维修",
+            "消费者避坑",
+            "苹果官方"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:34.457946+00:00"
+          "updated_at": "2027-01-02T07:07:05.287410+00:00"
         }
       },
       {
-        "id": "juejin-469327e91e86",
+        "id": "juejin-45d824d446a7",
         "platform": "掘金",
         "section": "cn",
-        "title": "外包程序员的第一年副业：我做了 27 个项目，只赚了 2000 多",
-        "description": "作者: 沙蒿同学（737 阅读）",
-        "heat_label": "热度值 531",
-        "url": "https://juejin.cn/post/7725063359649349667",
+        "title": "一键回到\"案发现场\"：客户端排障如何从20分钟压到5分钟",
+        "description": "作者: 货拉拉技术（456 阅读）",
+        "heat_label": "热度值 225",
+        "url": "https://juejin.cn/post/7724853367697031204",
         "rank": 9,
         "summary": {
-          "title_zh": "程序员做27个副业项目仅赚两千",
-          "category": "社会民生",
-          "one_liner": "一名外包程序员总结自己第一年的副业经历，投入大但收益惨淡。",
-          "why_hot": "文章真实记录了普通程序员利用业余时间开发副业项目（如小程序、工具类APP）的惨淡回报率。这种强烈的反差戳中了许多“搞钱”和“副业变现”焦虑人群的痛点，引发了社区对当前副业市场内卷严重、试错成本高的共鸣与讨论。",
+          "title_zh": "货拉拉：客户端排障工具将耗时从20分压到5分",
+          "category": "产品工具",
+          "one_liner": "技术团队开发排障工具，实现一键重现问题现场，大幅提升效率。",
+          "why_hot": "该方案直击客户端开发中“问题难复现”的顽疾。通过自动化记录用户操作与系统状态，让开发人员能快速定位Bug，其工程化思路为提升研发效能提供了可借鉴的实战案例。",
           "top_comment_zh": "",
           "tags": [
-            "程序员",
-            "副业变现",
-            "职场生存",
-            "行业内卷"
+            "客户端开发",
+            "排障工具",
+            "研发效能",
+            "技术分享"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:34.457946+00:00"
+          "updated_at": "2027-01-02T07:07:05.287410+00:00"
         }
       },
       {
-        "id": "baidu-51451977dcbc",
+        "id": "baidu-449169247258",
         "platform": "百度热搜",
         "section": "cn",
-        "title": "3.5亿台iPhone有危险？研究人员警告",
-        "description": "12月31日，iVerify等机构的研究人员警告，黑客正加速开发串联两个iOS漏洞的工具包“d0wnp0ur”，用户即使不点击也可能中招；全球约3.5亿部未升级iOS 27.3的iPhone面临风险。",
+        "title": "直击美以重启对伊朗大规模空袭",
+        "description": "当地时间1月2日凌晨，美以重启对伊朗大规模空袭。",
         "heat_label": "热度 752万",
-        "url": "https://www.baidu.com/s?wd=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news",
+        "url": "https://www.baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%90%AF%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD&sa=fyb_news&rsv_dl=fyb_news",
         "rank": 10,
         "summary": {
-          "title_zh": "iOS新漏洞威胁3.5亿部iPhone",
-          "category": "AI与科技",
-          "one_liner": "研究人员警告新漏洞工具包“d0wnp0ur”可致iPhone无点击中招。",
-          "why_hot": "该漏洞的严重性在于“无点击”（zero-click）特性，意味着设备只要暴露在特定网络或接收特定信息即可能被利用。全球范围内有数以亿计的iPhone因尚未升级最新系统而暴露在此风险下，直接关乎大众的数字资产与隐私安全，因此迅速引发高度关注。",
+          "title_zh": "美以重启对伊朗大规模空袭",
+          "category": "国际时事",
+          "one_liner": "美以联合对伊朗发动新一轮军事打击，中东局势骤然紧张。",
+          "why_hot": "此次行动标志着美以与伊朗冲突的显著升级，直接冲击地区安全。事件引发全球对能源供应、地缘政治稳定及潜在全面战争的广泛担忧。",
           "top_comment_zh": "",
           "tags": [
-            "网络安全",
-            "iOS漏洞",
-            "苹果",
-            "设备升级"
+            "国际局势",
+            "中东冲突",
+            "军事打击"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:34.457946+00:00"
+          "updated_at": "2027-01-02T07:07:11.421413+00:00"
         }
       },
       {
-        "id": "v2ex-29978a3bee47",
+        "id": "v2ex-be144229d341",
         "platform": "V2EX",
         "section": "cn",
-        "title": "有必要 claude 吗？",
-        "description": "节点: OpenAI｜目前公司提供的 ds 已经能解决我工作上的所有开发, token 不限量 同事自己买了 claude max，推荐我也开一下，说效率和质量都更好 有没有这个必要？",
-        "heat_label": "30 条回复",
-        "url": "https://www.v2ex.com/t/1269135",
+        "title": "京东 app 遇到无限验证码弹窗,如何解决",
+        "description": "节点: 问与答｜![otLrU12LAzc0dpoMyWMcVKC5eICYfM7g.webp](https://cdn.nodeimage.com/i/otLrU12LAzc0dpoMyWMcVKC5eICYfM7g.webp) 解决不了就只能注销账户了 这个京东实在是恶心 设备是红米 turbo5 用应用分身里面的不会有验证码 问这个京东客服也问不出来 也不知道碰到了京东的什么点",
+        "heat_label": "29 条回复",
+        "url": "https://www.v2ex.com/t/1269361",
         "rank": 11,
         "summary": {
-          "title_zh": "公司无限量DS够用，是否需自费开通Claude？",
-          "category": "AI与科技",
-          "one_liner": "开发者纠结在公司免费额度充足的情况下，是否有必要自费订阅Claude Max。",
-          "why_hot": "随着AI辅助编程普及，不同模型在复杂任务上的表现差异引发关注。社区讨论焦点在于个人付费提升效率的性价比，以及公司无限额工具与顶级付费模型的实战差距。",
-          "top_comment_zh": "",
+          "title_zh": "京东APP遭遇无限验证码",
+          "category": "产品工具",
+          "one_liner": "京东APP频繁弹出无限验证码导致无法使用，引发用户强烈不满。",
+          "why_hot": "多位用户反映该问题严重影响正常购物，且联系客服无果，怀疑是设备风控误判。社区建议尝试应用分身等变通方法，反映出大厂风控策略与用户体验之间的矛盾。",
+          "top_comment_zh": "客服解决不了，应用分身可以绕过，否则只能注销账户，京东风控体验太差",
           "tags": [
-            "AI编程",
-            "工具选择",
-            "成本效益"
+            "京东",
+            "风控机制",
+            "用户体验"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:36.534679+00:00"
+          "updated_at": "2027-01-02T07:07:11.421413+00:00"
         }
       },
       {
-        "id": "juejin-82c0b5dcba9f",
+        "id": "juejin-1a501de2d37a",
         "platform": "掘金",
         "section": "cn",
-        "title": "AI 时代的 Mac，为什么一定要选 64G 以上？",
-        "description": "作者: XiaoLei_Liu（846 阅读）",
-        "heat_label": "热度值 477",
-        "url": "https://juejin.cn/post/7724560484246618112",
+        "title": "程序员被裁别先签“个人原因”！从取证、写仲裁申请书到强制执行，一篇讲透 N 与 2N",
+        "description": "作者: 疯华整猫（372 阅读）",
+        "heat_label": "热度值 216",
+        "url": "https://juejin.cn/post/7725009021103800335",
         "rank": 12,
         "summary": {
-          "title_zh": "AI时代Mac选购指南：为何推荐64G以上内存",
-          "category": "产品工具",
-          "one_liner": "文章分析在本地运行大模型趋势下，Mac用户需选择64G以上内存以兼顾体验。",
-          "why_hot": "本地LLM部署成为热点，受限于Mac统一内存架构，小内存设备无法流畅运行先进模型。用户热议高端配置的必要性与消费门槛，影响升级决策。",
+          "title_zh": "程序员裁员维权全指南",
+          "category": "社会民生",
+          "one_liner": "指导被裁程序员如何避免签“个人原因”，详解劳动仲裁及赔偿流程。",
+          "why_hot": "针对裁员潮中企业常设的“个人辞职”陷阱，文章提供了从取证到强制执行的全流程实操建议。对于处于职场变动期的程序员而言，此类硬核维权知识具有极高的实用价值和传播力。",
           "top_comment_zh": "",
           "tags": [
-            "本地大模型",
-            "苹果硬件",
-            "内存配置"
+            "职场权益",
+            "程序员",
+            "劳动仲裁"
           ],
           "provider": "Agnes-AI",
           "model": "agnes-3.0-flash",
           "ai_generated": true,
-          "updated_at": "2027-01-01T07:37:36.534679+00:00"
+          "updated_at": "2027-01-02T07:07:11.421413+00:00"
         }
       }
     ]
